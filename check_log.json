@@ -3,37 +3,37 @@
  "core": {
   "EASA EDD": {
    "held": "2026/Q4 (01.10.2026)",
-   "lastChecked": "2026-11-28",
-   "status": "2026-11-28: unchanged - download PDF read: Version 2026/Q4, Date 01.10.2026",
-   "lastAttempt": "2026-11-28"
+   "lastChecked": "2026-11-29",
+   "status": "2026-11-29: unchanged - EASA page /en/examiner-differences-document links the file version_2026Q4_0 (no newer issue shown; no date on page); download PDF not opened (permission unanswered)",
+   "lastAttempt": "2026-11-29"
   },
   "UK CAA Doc 24(A)": {
    "held": "Version 6 (28-Nov-2024)",
-   "lastChecked": "2026-11-28",
-   "status": "2026-11-28: unchanged - CAA publication page (data-and-publications address) shows Current, Version 6, 28-Nov-2024; PDF not opened; our-work address fetch permission unanswered",
-   "lastAttempt": "2026-11-28"
+   "lastChecked": "2026-11-29",
+   "status": "2026-11-29: unchanged - CAA publication page (data-and-publications address) shows Current, Version 6, 28-Nov-2024; PDF not opened; our-work address permission unanswered",
+   "lastAttempt": "2026-11-29"
   },
   "FAA ATP ACS": {
    "held": "FAA-S-ACS-11A",
    "lastChecked": "2026-11-28",
-   "status": "2026-11-28: unchanged - FAA ACS listing (updated 16 Sep 2026): FAA-S-ACS-11A, April 2024, Effective May 31, 2024",
-   "lastAttempt": "2026-11-28"
+   "status": "2026-11-29: not confirmed - FAA ACS listing page permission unanswered (read on 2026-11-28); the older-address PDF atp_airplane_acs_11.pdf found by search shows FAA-S-ACS-11A dated November 2023, which does not show the current edition",
+   "lastAttempt": "2026-11-29"
   },
   "14 CFR 61.43": {
    "held": "Amdt 61-157 (Nov 21 2024)",
    "lastChecked": "2026-11-28",
-   "status": "2026-11-28: section text unchanged - eCFR copy supplied by owner (up to date as of 11/25/2026) compared with the 10/29/2026 copy: paragraphs (a)-(g), source note and Amdt 61-157 note the same; the Part 61 authority citation in the newer copy also lists Pub. L. 114-190, 115-254 and 118-63 provisions (cause not checked)",
-   "lastAttempt": "2026-11-28"
+   "status": "2026-11-29: not fully re-confirmed - govinfo annual edition (1-1-26) section 61.43 latest amendment note is Amdt 61-157; Amdt 61-161 (14 Sep 2026) does not amend 61.43; no later amendment found by search; current consolidated text not read",
+   "lastAttempt": "2026-11-29"
   },
   "14 CFR 121.424/.427/.433/.440/.441": {
-   "lastChecked": null,
-   "status": "2026-11-28: blocked: consolidated text not read (ecfr.gov refuses automated fetch, not attempted again); federalregister.gov refused; FAA rules pages fetch permission unanswered",
-   "lastAttempt": "2026-11-28"
+   "lastChecked": "2026-11-29",
+   "status": "2026-11-29: partial - held quotations of 121.433(c)(2) (govinfo annual 1-1-26) and 121.440(a), 121.441(a)(1), (b)(2), (c), (e) (govinfo annual 1-1-25) match; latest amendment notes seen Amdt 121-392 (18 Jun 2024); later amendments and current consolidated text not checked (ecfr.gov blocked, not attempted)",
+   "lastAttempt": "2026-11-29"
   },
   "14 CFR Part 142": {
    "lastChecked": null,
-   "status": "2026-11-28: blocked: consolidated text not read (ecfr.gov refuses automated fetch, not attempted again); federalregister.gov refused; FAA rules pages fetch permission unanswered",
-   "lastAttempt": "2026-11-28"
+   "status": "2026-11-29: partial - only the first part of govinfo annual 1-1-25 read, no held quotation compared; later amendments not checked",
+   "lastAttempt": "2026-11-29"
   },
   "EASA Part-FCL Subpart K, AMC/GM, FEM Module 5.1 vs Dropbox copies": {
    "lastChecked": null,
@@ -133,27 +133,33 @@
   },
   "LT": {
    "lastChecked": null,
-   "status": "not checked"
+   "status": "2026-11-29: not checked: held tka.lt pages and PDFs permission unanswered; flight examiners page found by search returned fetch error (client_error)",
+   "lastAttempt": "2026-11-29"
   },
   "LU": {
-   "lastChecked": null,
-   "status": "not checked"
+   "lastChecked": "2026-11-29",
+   "status": "2026-11-29: partial (procedure PDFs and form revision not confirmed): DAC non-Luxembourg examiner page (03.03.2026), DAC FAQ (22.10.2026, 'at least 48 hours advance notice') and guichet page agree with app; DAC-LIC 111/401 PDFs have no readable text; held guichet links permission unanswered",
+   "lastAttempt": "2026-11-29"
   },
   "MT": {
    "lastChecked": null,
-   "status": "not checked"
+   "status": "2026-11-29: not checked: held transport.gov.mt links permission unanswered; examinations page found by search has none of the held items; search showed no PEL Notice 66 version later than 12 (search only)",
+   "lastAttempt": "2026-11-29"
   },
   "NL": {
-   "lastChecked": null,
-   "status": "not checked"
+   "lastChecked": "2026-11-29",
+   "status": "2026-11-29: partial (FAQ and held page links not read): Briefing EU examiners (non-Dutch) June 2025 unchanged (7 days, form, notification@ilent.nl)",
+   "lastAttempt": "2026-11-29"
   },
   "NO": {
-   "lastChecked": null,
-   "status": "not checked"
+   "lastChecked": "2026-11-29",
+   "status": "2026-11-29: difference drafted for approval (NOTEX 2025/1 72-hour notification of all tests; NF-1045 08.03.2024 / ver. 4.1); NF-1094 date on English forms list (18.02.2013) differs from app (01.10.2026), unresolved; held skjema links permission unanswered",
+   "lastAttempt": "2026-11-29"
   },
   "PL": {
    "lastChecked": null,
-   "status": "not checked"
+   "status": "2026-11-29: not confirmed: ULC non-Polish examiner pages (updated 22.11.2026) hold no notice period, address or form detail; report forms page and held PDFs permission unanswered",
+   "lastAttempt": "2026-11-29"
   },
   "PT": {
    "lastChecked": null,
