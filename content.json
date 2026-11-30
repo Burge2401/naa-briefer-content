@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "2026-11-30j",
+  "contentVersion": "2026-11-30k",
   "checkedDate": "2026-11-30",
   "eddIssue": "2026/Q4",
   "atEasa": "**No autothrottle rule.** The raw-data ILS is “manually, without flight director” only; brief your policy and note it on the form. Manual flight (3.1): no autopilot, no autothrust. EASA FEM Module 5.1 (V2021.1) gives no autothrust rule for items 3.8.3.1, 3.8.3.4 or 4.4, and does not say what to do if autothrust engages in a go-around.",
@@ -7437,6 +7437,26 @@
             {
               "text": "Any cancellations, changes of examiner, as well as location and/or date of the test shall be notified to dlpa.pvuelo.aesa@seguridadaerea.es up to and including the day of the test, indicating the designation reference code and the information set out in section 2.4.1. AESA will record the updated conditions without acknowledging receipt of the notification.",
               "ref": null
+            },
+            {
+              "text": "Before performing any skill test, the examiner must obtain a specific designation issued by EASA for that assessment process. The designation identifies the examiner responsible and sets the conditions for the execution of the test, mainly the place and date.",
+              "ref": "AESA website, Frequently asked questions (English page, which the site says is machine-translated), found in a search result on 30 Nov 2026; the page itself was not read in full (the page says EASA; the EDD says AESA)"
+            },
+            {
+              "text": "Designation is a prerequisite to taking the test.",
+              "ref": "AESA website, Frequently asked questions (English page, which the site says is machine-translated), found in a search result on 30 Nov 2026; the page itself was not read in full"
+            },
+            {
+              "text": "The examiner must send an email to examinadores.aesa@seguridadaerea.es at least 5 calendar days before the scheduled date of the test.",
+              "ref": "AESA website, Frequently asked questions (English page, which the site says is machine-translated), found in a search result on 30 Nov 2026; the page itself was not read in full"
+            },
+            {
+              "text": "The email must include, in the body of the message: examiner data, applicant data and test data: type of test, location, date and time of completion.",
+              "ref": "AESA website, Frequently asked questions (English page, which the site says is machine-translated), found in a search result on 30 Nov 2026; the page itself was not read in full"
+            },
+            {
+              "text": "CONFLICT TO CONFIRM WITH AESA: the AESA FAQ gives the address examinadores.aesa@seguridadaerea.es and 5 calendar days; the EDD lines above give dlpa.pvuelo.aesa@seguridadaerea.es and 5 days excluding the day of notification and the day of the test. Send to the address the AESA designation reply names.",
+              "ref": "Examiner’s note (not AESA wording), 30 Nov 2026"
             }
           ]
         },
