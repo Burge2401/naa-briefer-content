@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "2026-11-30e",
+  "contentVersion": "2026-11-30f",
   "checkedDate": "2026-11-30",
   "eddIssue": "2026/Q4",
   "atEasa": "**No autothrottle rule.** The raw-data ILS is “manually, without flight director” only; brief your policy and note it on the form. Manual flight (3.1): no autopilot, no autothrust. EASA FEM Module 5.1 (V2021.1) gives no autothrust rule for items 3.8.3.1, 3.8.3.4 or 4.4, and does not say what to do if autothrust engages in a go-around.",
@@ -10496,14 +10496,14 @@
     },
     "US": {
       "name": "United States (FAA)",
-      "source": "FAA ATP and Type Rating for Airplane Category ACS (FAA-S-ACS-11A, Nov 2023; the FAA ACS page lists it as effective May 31, 2024, checked 20 Nov 2026); 14 CFR 61.43 (as of 29 Oct 2026); 14 CFR 121.433, 121.440, 121.441 (as of 17 Nov 2026)",
+      "source": "FAA ATP and Type Rating for Airplane Category ACS (FAA-S-ACS-11A, Nov 2023; the FAA ACS page lists it as effective May 31, 2024, checked 20 Nov 2026); 14 CFR 61.43 (as of 29 Oct 2026); 14 CFR 121.433, 121.440, 121.441 (as of 17 Nov 2026); 14 CFR 61.58 (as of 25 Nov 2026); FAA Order 8000.95E (15 Sep 2026); FAA Notice N 8900.755 (16 Dec 2025)",
       "sections": [
         {
           "title": "Notification",
           "items": [
             {
-              "text": "NOT CHECKED: no FAA notification period, portal or form for a foreign examiner was read. FAA Order 8900.1 and Order 8000.95 (designee policy) have not been read.",
-              "ref": "Search result, 20 Nov 2026 (not a quotation)"
+              "text": "NOT FOUND: Order 8000.95E (designee policy) gives no notification period, portal or form for an examiner who is not an FAA designee. FAA Order 8900.1 has not been read.",
+              "ref": "Examiner’s note (not FAA wording), 30 Nov 2026"
             }
           ]
         },
@@ -10665,6 +10665,14 @@
             {
               "text": "▸ CREW ROLE OF THE EVALUATOR (United States): If occupying a duty position on an aircraft that requires two or more crewmembers, the evaluator must fulfill the duties of that position. Moreover, when occupying a required duty position, the evaluator must perform CRM functions as briefed and requested by the applicant except during the accomplishment of steep turns, approach to stalls, and recovery from unusual attitudes.",
               "ref": "FAA Airline Transport Pilot and Type Rating for Airplane Category ACS (FAA-S-ACS-11A), November 2023, Appendix 2, Aeronautical Decision-Making, Risk Management, Crew Resource Management, and Single-Pilot Resource Management; retrieved 20 Nov 2026"
+            },
+            {
+              "text": "▸ RETEST (United States, § 61.58 checks through a Part 142 training centre): If the trainee demonstrates unsatisfactory performance on the first checking attempt for the task, the trainee may receive additional training and subsequently be rechecked one time for that task. If the trainee is found unsatisfactory during the recheck for the task, this will result in the event being unsatisfactory for the trainee’s 14 CFR § 61.58 PIC proficiency check.",
+              "ref": "FAA Notice N 8900.755 (effective 16 Dec 2025, cancels 16 Dec 2026), read 30 Nov 2026, paragraph 10a"
+            },
+            {
+              "text": "▸ RETEST (United States, § 61.58 checks through a Part 142 training centre): The trainee may receive retraining and be rechecked on two separate tasks. … any unsatisfactory performance by the trainee on any subsequent tasks will result in an unsatisfactory event for the trainee’s 14 CFR § 61.58 PIC proficiency check.",
+              "ref": "FAA Notice N 8900.755 (effective 16 Dec 2025, cancels 16 Dec 2026), read 30 Nov 2026, paragraph 10b"
             }
           ]
         },
@@ -10692,8 +10700,28 @@
               "ref": "14 CFR 121.441(b)(2) (eCFR, up to date as of 17 Nov 2026), retrieved 20 Nov 2026"
             },
             {
-              "text": "NOT CHECKED: who may conduct a check for a foreign applicant, designee authorisation limits (FAA Order 8000.95) and check airman qualification rules (14 CFR 121.411) were not read.",
-              "ref": "Search result, 20 Nov 2026 (not a quotation)"
+              "text": "(a) Except as otherwise provided in this section, to serve as pilot in command of an aircraft that is type certificated for more than one required pilot flight crewmember or is turbojet-powered, a person must— (1) Within the preceding 12 calendar months, complete a pilot-in-command proficiency check in an aircraft that is type certificated for more than one required pilot flight crewmember or is turbojet-powered; and (2) Within the preceding 24 calendar months, complete a pilot-in-command proficiency check in the particular type of aircraft in which that person will serve as pilot in command",
+              "ref": "14 CFR 61.58 (eCFR, up to date as of 25 Nov 2026), retrieved 30 Nov 2026, paragraph (a)"
+            },
+            {
+              "text": "A pilot-in-command proficiency check conducted by a person authorized by the Administrator, consisting of the areas of operation contained in the applicable Airman Certification Standards or Practical Test Standards",
+              "ref": "14 CFR 61.58 (eCFR, up to date as of 25 Nov 2026), retrieved 30 Nov 2026, paragraph (d)(1)"
+            },
+            {
+              "text": "A check or test described in paragraphs (d)(1) through (5) of this section may be accomplished in a flight simulator under part 142 of this chapter, subject to the following:",
+              "ref": "14 CFR 61.58 (eCFR, up to date as of 25 Nov 2026), retrieved 30 Nov 2026, paragraph (g)"
+            },
+            {
+              "text": "Designees must not: … (13) Conduct checks or tests in any language other than English. (14) Conduct activities outside the United States and its territories.",
+              "ref": "FAA Order 8000.95E, Designee Management Policy (issued 15 Sep 2026), Volume 3, Chapter 5, paragraph h Limitations; read 30 Nov 2026"
+            },
+            {
+              "text": "Instructors may not conduct any checks. Checks must be performed by a TCE or by the Administrator.",
+              "ref": "FAA Notice N 8900.755 (effective 16 Dec 2025, cancels 16 Dec 2026), read 30 Nov 2026, paragraph 9f (Part 142 training centre curricula)"
+            },
+            {
+              "text": "NOT FOUND: none of the FAA documents read gives a route for a non-FAA (for example EASA) examiner to conduct a § 61.58 check. Ask the FAA before relying on one.",
+              "ref": "Examiner’s note (not FAA wording), 30 Nov 2026"
             }
           ]
         },
@@ -10769,7 +10797,7 @@
           "url": "https://drs.faa.gov"
         }
       ],
-      "note": "Examiner’s note (not FAA wording): the FAA initial type rating practical test, the 14 CFR 61.58 proficiency check and the Part 121 checks are separate; none of them is an EASA LST, LPC or AoC. Part 142 and 14 CFR 61.31, 61.58 have not been read as documents. Confirm every item against the current FAA publication."
+      "note": "Examiner’s note (not FAA wording): the FAA initial type rating practical test, the 14 CFR 61.58 proficiency check and the Part 121 checks are separate; none of them is an EASA LST, LPC or AoC. Read on 30 Nov 2026: 14 CFR 61.58, Order 8000.95E and Notice N 8900.755. Not read: FAA Order 8900.1, 14 CFR Part 142 and 14 CFR 61.31. Confirm every item against the current FAA publication."
     }
   },
   "commonQuoted": [
