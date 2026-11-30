@@ -31,6 +31,9 @@ details{border-top:1px solid var(--line);padding-top:8px}summary{cursor:pointer;
 .qwhy{border-left:4px solid var(--acc);background:var(--chip);padding:10px 12px;border-radius:0 8px 8px 0}
 .qbar{height:6px;background:var(--chip);border-radius:3px;overflow:hidden}.qbar>i{display:block;height:100%;background:var(--acc)}
 select{font:inherit;max-width:100%;padding:6px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:var(--ink)}
+.seg{display:flex;gap:0;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.seg button{flex:1;font:inherit;font-weight:600;background:var(--chip);color:var(--ink);border:0;padding:10px;cursor:pointer;min-height:44px}
+.seg button[aria-pressed=true]{background:var(--acc);color:#fff}
 </style>
 </head>
 <body>
@@ -40,6 +43,7 @@ select{font:inherit;max-width:100%;padding:6px;border-radius:8px;border:1px soli
   <section class="panel" aria-labelledby="pick">
     <h2 id="pick">Which NAAs are you testing today?</h2>
     <div class="chips" id="chips"></div>
+    <div class="seg" id="seg" role="group" aria-label="Type of check"></div>
     <div class="row"><button class="btn" id="clear" type="button">Clear</button><button class="btn" id="quizBtn" type="button" hidden>Quiz</button><span class="src" id="ver"></span></div>
   </section>
   <div id="out" aria-live="polite"></div>
@@ -56,24 +60,35 @@ function safeUrl(u){return /^https?:\/\//i.test(u||"")?u:null}
 function items(list){const ul=el("ul");for(const it of list||[]){const li=el("li");
   if(typeof it==="string")li.textContent=it;else{li.append(document.createTextNode(it.text||""));if(it.ref){li.append(el("div","ref",it.ref))}}ul.append(li)}return ul}
 function section(title,list){const s=el("div","sec");s.append(el("h3",null,title),items(list));return s}
-let C=null,sel=[];try{sel=JSON.parse(localStorage.getItem("naaSel")||"[]")}catch(e){}
-function save(){try{localStorage.setItem("naaSel",JSON.stringify(sel))}catch(e){}}
+let C=null,tt="LPC",sel=[];try{tt=localStorage.getItem("naaTest")||"LPC"}catch(e){}if(!["LPC","LST","AoC"].includes(tt))tt="LPC";try{sel=JSON.parse(localStorage.getItem("naaSel")||"[]")}catch(e){}
+function save(){try{localStorage.setItem("naaSel",JSON.stringify(sel));localStorage.setItem("naaTest",tt)}catch(e){}}
+function seg(){const b=$("seg");b.textContent="";for(const t of ["LPC","LST","AoC"]){const x=el("button",null,t);x.type="button";x.setAttribute("aria-pressed",tt===t);x.onclick=()=>{tt=t;save();seg();render();common()};b.append(x)}}
 function chips(){const box=$("chips");box.textContent="";for(const k of C.order){const q=C.quoted[k];if(!q)continue;
   const b=el("button","chip",q.name||k);b.type="button";b.setAttribute("aria-pressed",sel.includes(k));
   b.onclick=()=>{sel=sel.includes(k)?sel.filter(x=>x!==k):[...sel,k];save();chips();render()};box.append(b)}}
+function formsBox(q){if(!(q.forms&&q.forms.length))return null;const s=el("div","sec");s.append(el("h3",null,"Forms and documents"));const ul=el("ul");
+  for(const f of q.forms){const li=el("li");const u=safeUrl(f.url);if(u){const a=el("a",null,f.title||u);a.href=u;a.target="_blank";a.rel="noopener";li.append(a)}else li.textContent=f.title||"";ul.append(li)}
+  s.append(ul);return s}
 function render(){const out=$("out");out.textContent="";
   if(!sel.length){out.append(el("div","empty","Select one or more NAAs above."));return}
+  if(tt==="AoC"&&C.aoc){const c=el("article","card");c.style.marginBottom="16px";c.append(el("h2",null,"AoC: assessment of competence"),el("p","src",C.aoc.source||""),el("div","note",C.aoc.intro||""));
+    if(C.aoc.after&&C.aoc.after.length){const s=el("div","sec");s.append(el("h3",null,C.aoc.afterTitle||"Report after the AoC"),items(C.aoc.after));c.append(s)}out.append(c)}
+  else out.append(el("p","note","Each authority's lines are quoted from its own text. Use the lines for a "+tt+"."));
   for(const k of sel){const q=C.quoted[k];if(!q)continue;
     const card=el("article","card");card.style.marginBottom="16px";
-    card.append(el("h2",null,q.name||k),el("p","src",q.source||""));
-    for(const s of q.sections||[])card.append(section(s.title,s.items));
-    if(q.aoc&&q.aoc.length){const d=el("details");d.append(el("summary",null,"Assessment of competence (AoC)"));for(const s of q.aoc)d.append(section(s.title,s.items));card.append(d)}
-    if(q.forms&&q.forms.length){const s=el("div","sec");s.append(el("h3",null,"Forms and documents"));const ul=el("ul");
-      for(const f of q.forms){const li=el("li");const u=safeUrl(f.url);if(u){const a=el("a",null,f.title||u);a.href=u;a.target="_blank";a.rel="noopener";li.append(a)}else li.textContent=f.title||"";ul.append(li)}
-      s.append(ul);card.append(s)}
+    card.append(el("h2",null,(q.name||k)+" · "+tt),el("p","src",q.source||""));
+    if(tt==="AoC"){
+      const groups=[...(q.aoc||[]),...(q.ownAoc||[])];
+      if(groups.length)for(const s of groups)card.append(section(s.title,s.items));
+      else card.append(el("div","note",(C.aoc&&C.aoc.notFound)||"No AoC entry found."));
+    }else{
+      const f=formsBox(q);if(f)card.append(f);
+      for(const s of q.sections||[])card.append(section(s.title,s.items));
+      if(q.own&&q.own.length){card.append(el("h3",null,q.ownTitle||"National document"));for(const s of q.own)card.append(section(s.title,s.items))}
+    }
     if(q.note)card.append(el("div","note",q.note));
     out.append(card)}}
-function common(){const box=$("common");box.textContent="";const p=el("section","panel");
+function common(){const box=$("common");box.textContent="";if(tt==="AoC")return;const p=el("section","panel");
   p.append(el("h2",null,"EASA rules that apply for every NAA"));
   if(C.common&&C.common.failReasons){const s=el("div","sec");s.append(el("h3",null,"Fail: any one of these (AMC2 FCL.1015(o)(2))"));const ol=el("ol");for(const r of C.common.failReasons)ol.append(el("li",null,r));s.append(ol);if(C.common.passNote)s.append(el("p","src",C.common.passNote));p.append(s)}
   for(const s of (C.common&&C.common.sections)||[])p.append(section(s.title,s.items));
@@ -105,7 +120,7 @@ function show(c,stale){C=c;$("quizBtn").hidden=!(c.quiz&&c.quiz.questions&&c.qui
   $("intro").textContent=c.intro||"";$("ver").textContent="Content "+c.contentVersion+" · checked "+c.checkedDate+" · EDD "+c.eddIssue;
   $("foot").textContent=c.footnote||"";$("disc").textContent=c.disclaimer||"";
   const st=$("status");if(stale){st.hidden=false;st.textContent="Offline: showing the last copy saved on this device (content "+c.contentVersion+")."}else st.hidden=true;
-  sel=sel.filter(k=>c.quoted[k]);if(!sel.length)sel=[];chips();render();common()}
+  sel=sel.filter(k=>c.quoted[k]);if(!sel.length)sel=[];seg();chips();render();common()}
 $("clear").onclick=()=>{sel=[];save();chips();render()};
 fetch(URL_+"?x="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(c=>{try{localStorage.setItem("naaContent",JSON.stringify(c))}catch(e){}show(c,false)})
 .catch(()=>{let c=null;try{c=JSON.parse(localStorage.getItem("naaContent")||"null")}catch(e){}
