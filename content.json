@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "2026-11-30k",
+  "contentVersion": "2026-11-30l",
   "checkedDate": "2026-11-30",
   "eddIssue": "2026/Q4",
   "atEasa": "**No autothrottle rule.** The raw-data ILS is “manually, without flight director” only; brief your policy and note it on the form. Manual flight (3.1): no autopilot, no autothrust. EASA FEM Module 5.1 (V2021.1) gives no autothrust rule for items 3.8.3.1, 3.8.3.4 or 4.4, and does not say what to do if autothrust engages in a go-around.",
   "intro": "Pick the licence-issuing NAA of each candidate.",
-  "footnote": "Sources: EASA EDD 2026/Q4 (1 Oct 2026); UK CAA Standards Document 24(A) v6; EASA Part-FCL Subpart K (Oct 2026); FEM Module 5.1; and the published pages, forms and briefing documents of each authority. Updated 30 Nov 2026 from authority documents for: Austria, Belgium, Cyprus, Finland, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Poland, Romania, Slovenia. Other authorities were last checked earlier and are still being re-checked. Where a line says an authority's document was not opened, it has not been verified. The EDD is revised quarterly; the next issue is due around January.",
+  "footnote": "Sources: EASA EDD 2026/Q4 (1 Oct 2026); UK CAA Standards Document 24(A) v6; EASA Part-FCL Subpart K (Oct 2026); FEM Module 5.1; and the published pages, forms and briefing documents of each authority. Updated 30 Nov 2026 from authority documents for: Norway, Austria, Belgium, Cyprus, Finland, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Poland, Romania, Slovenia, Sweden. Other authorities were last checked earlier and are still being re-checked. Where a line says an authority's document was not opened, it has not been verified. The EDD is revised quarterly; the next issue is due around January.",
   "order": [
     "UK",
     "US",
@@ -5897,7 +5897,7 @@
     },
     "NO": {
       "name": "Norway",
-      "source": "EDD 2026/Q4 §3.23",
+      "source": "CAA Norway NOTEX 2025/1 (retrieved 29 Nov 2026); EDD 2026/Q4 §3.23",
       "sections": [
         {
           "title": "Notification",
@@ -5913,6 +5913,30 @@
             {
               "text": "Non-Norwegian examiners shall not conduct a skill test for a licence issue (including ATPL) until they have received an e-mail from the NCAA confirming that they have been designated as the examiner for the skill test. The notification for the skill test for licence issue shall be sent at least 15 working days prior to the skill test. This notification shall also be sent to: st@caa.no",
               "ref": null
+            },
+            {
+              "text": "▸ TEST NOTIFICATION FROM 1 JULY 2025 (Norway): Civil Aviation Authority Norway introduces notification of tests from 1 July 2025.",
+              "ref": "CAA Norway web page “NOTEX 2025/1” (subtitle “Notification of tests.”), English, no publication date shown; retrieved 29 Nov 2026"
+            },
+            {
+              "text": "▸ WHICH TESTS (Norway): The notification routine covers all tests; skill tests, proficiency checks and assessments of competence.",
+              "ref": "CAA Norway web page “NOTEX 2025/1” (subtitle “Notification of tests.”), English, no publication date shown; retrieved 29 Nov 2026"
+            },
+            {
+              "text": "▸ NOTICE PERIOD (Norway): The tests shall be notified 72 hours prior to the test.",
+              "ref": "CAA Norway web page “NOTEX 2025/1” (subtitle “Notification of tests.”), English, no publication date shown; retrieved 29 Nov 2026"
+            },
+            {
+              "text": "▸ FORM (Norway): The form to be used can be found on the examiner pages on CAA Norway's website.",
+              "ref": "CAA Norway web page “NOTEX 2025/1” (subtitle “Notification of tests.”), English, no publication date shown; retrieved 29 Nov 2026"
+            },
+            {
+              "text": "▸ MORE DETAIL (Norway): Routines for the notification system are described in more detail in the Flight Examiner Handbook, section 4.5.14.",
+              "ref": "CAA Norway web page “NOTEX 2025/1” (subtitle “Notification of tests.”), English, no publication date shown; retrieved 29 Nov 2026"
+            },
+            {
+              "text": "NOT CHECKED: how NOTEX 2025/1 fits with the EDD wording in this app (e-mail to st@caa.no, 5 working days; 15 working days and an e-mail confirmation for a licence issue skill test) and with Flight Examiner Handbook v.2.0/2024 section 4.5.14, which lists fewer tests. The NOTEX page says the routine applies to examiners with a Norwegian examiner certificate and to examiners with a foreign examiner certificate who conduct tests in Norway (summary, not a quotation). The notification form link was not found. Until CAA Norway confirms, check that both the EDD notice and the 72-hour form are covered.",
+              "ref": "Currency check, 29 Nov 2026 (not a quotation)"
             }
           ]
         },
@@ -6030,6 +6054,18 @@
             {
               "text": "The notification should be sent at least 5 working days prior to the skill test or assessment of competence for instructor certificate.",
               "ref": null
+            },
+            {
+              "text": "▸ WHICH TESTS (Norway): The notification routine covers all tests; skill tests, proficiency checks and assessments of competence.",
+              "ref": "CAA Norway web page “NOTEX 2025/1” (subtitle “Notification of tests.”), English, no publication date shown; retrieved 29 Nov 2026"
+            },
+            {
+              "text": "▸ NOTICE PERIOD (Norway): The tests shall be notified 72 hours prior to the test.",
+              "ref": "CAA Norway web page “NOTEX 2025/1” (subtitle “Notification of tests.”), English, no publication date shown; retrieved 29 Nov 2026"
+            },
+            {
+              "text": "NOT CHECKED: how NOTEX 2025/1 fits with the EDD wording in this app (e-mail to st@caa.no, 5 working days; 15 working days and an e-mail confirmation for a licence issue skill test) and with Flight Examiner Handbook v.2.0/2024 section 4.5.14, which lists fewer tests. The NOTEX page says the routine applies to examiners with a Norwegian examiner certificate and to examiners with a foreign examiner certificate who conduct tests in Norway (summary, not a quotation). The notification form link was not found. Until CAA Norway confirms, check that both the EDD notice and the 72-hour form are covered.",
+              "ref": "Currency check, 29 Nov 2026 (not a quotation)"
             }
           ]
         }
@@ -6058,6 +6094,18 @@
         {
           "title": "Assessment of competence and application form for examiner certificates - NF-1045 (04.06.2018)",
           "url": "https://www.luftfartstilsynet.no/skjema/examiners/assessment-of-competence-and-application-form-for-examiner-certificates-nf-1045/"
+        },
+        {
+          "title": "Assessment of competence and application form for examiner certificates - NF-1045 (08.03.2024)",
+          "url": "https://www.luftfartstilsynet.no/skjema/examiners/assessment-of-competence-and-application-form-for-examiner-certificates-nf-1045/"
+        },
+        {
+          "title": "NF-1045 ver. 4.1 03/2024, Assessment of competence and application form for examiner certificates (PDF)",
+          "url": "https://www.luftfartstilsynet.no/globalassets/dokumenter/skjema/examiner/nf-1045-assessment-of-competence-and-application-form-for-examiner-certificates-ver.-4.1-03.2024.pdf"
+        },
+        {
+          "title": "CAA Norway NOTEX 2025/1, Notification of tests",
+          "url": "https://www.luftfartstilsynet.no/en/aviation-market/training-and-licensing/kontrollanter/notex-20251/"
         }
       ],
       "note": "AoC columns are read from a flattened PDF table. Check EDD §4.1 before relying on them.",
@@ -7226,7 +7274,7 @@
     },
     "SI": {
       "name": "Slovenia",
-      "source": "EDD 2026/Q4 §3.28",
+      "source": "CAA-SI “Foreign examiners” page (retrieved 30 Nov 2026); EDD 2026/Q4 §3.28",
       "sections": [
         {
           "title": "Notification",
@@ -7246,6 +7294,34 @@
             {
               "text": "Newer source: https://www.caa.si/tuji-izprasevalci.html gives designation (FCL.APL-166) at least 5 working days and notification at least 3 working days; report to examiner@caa.si. This differs from the \"maximum 5 days\" above. Check the page.",
               "ref": null
+            },
+            {
+              "text": "▸ INITIAL ISSUE, SKILL TEST OR AoC: DESIGNATION (Slovenia): form shall be delivered at least five working days prior to the ST or AoC … for the issue of the rating or certificate",
+              "ref": "CAA-SI web page “Foreign examiners” (caa.si/en/foreign-examiners.html), English, no page date shown; retrieved 30 Nov 2026, Designation Procedure for initial issue of Ratings and Instructor Certificates (ST/AoC)"
+            },
+            {
+              "text": "▸ HOW TO APPLY FOR DESIGNATION (Slovenia): submit the scanned FCL.APL-166 as an attachment to an e-mail examiner@caa.si with the standardized subject name: EXM / DESIG / [ST or AoC] / [examiner name] / [candidate name]",
+              "ref": "CAA-SI web page “Foreign examiners” (caa.si/en/foreign-examiners.html), English, no page date shown; retrieved 30 Nov 2026, Designation Procedure for initial issue of Ratings and Instructor Certificates (ST/AoC)"
+            },
+            {
+              "text": "▸ CHANGE OF EXAMINER, DESIGNATED TESTS (Slovenia): change of examiner is allowed one hour before the event, if examiner is designated within this time frame",
+              "ref": "CAA-SI web page “Foreign examiners” (caa.si/en/foreign-examiners.html), English, no page date shown; retrieved 30 Nov 2026, Designation Procedure for initial issue of Ratings and Instructor Certificates (ST/AoC)"
+            },
+            {
+              "text": "▸ REVALIDATION OR RENEWAL, PC OR AoC: NOTICE (Slovenia): notification shall be delivered at least three working days prior to the PC or AoC for the revalidation or renewal of the rating or certificate",
+              "ref": "CAA-SI web page “Foreign examiners” (caa.si/en/foreign-examiners.html), English, no page date shown; retrieved 30 Nov 2026, Notification Procedure for revalidation or renewal of Ratings and Instructor Certificates (PC/AoC)"
+            },
+            {
+              "text": "▸ NOTIFICATION BY E-MAIL (Slovenia): by sending an e-mail to examiner@caa.si. Notification is of free format, with the standardized subject name: EXM / NOTIF / [PC or AoC] / [examiner name] / [candidate name]",
+              "ref": "CAA-SI web page “Foreign examiners” (caa.si/en/foreign-examiners.html), English, no page date shown; retrieved 30 Nov 2026, Notification Procedure for revalidation or renewal of Ratings and Instructor Certificates (PC/AoC). The page also offers an active web form, link “NOTIFICATION OF TEST”"
+            },
+            {
+              "text": "▸ CHANGE OF EXAMINER, NOTIFIED TESTS (Slovenia): … one hour before the event, if change notified in due time",
+              "ref": "CAA-SI web page “Foreign examiners” (caa.si/en/foreign-examiners.html), English, no page date shown; retrieved 30 Nov 2026, Notification Procedure for revalidation or renewal of Ratings and Instructor Certificates (PC/AoC)"
+            },
+            {
+              "text": "NOT CHECKED: how this web page fits with the EDD wording in this app (“maximum 5 days before the event”; original documentation sent by post). The page shows no date. The notification web form and the forms FCL.APL-166 and FCL.APL-203 were not opened.",
+              "ref": "Currency check, 30 Nov 2026 (not a quotation)"
             }
           ]
         },
@@ -7257,8 +7333,16 @@
               "ref": "Heading (explanatory note, not a quotation)"
             },
             {
-              "text": "Slovenian CAA foreign-examiner page read 30 Nov 2026: on a second attempt the same examiner can conduct the test; an examiner should end a test early only when a full retest will be necessary or for safety reasons; the report is to be sent as soon as possible, with no fixed number of days; the candidate delivers the original signed form. No retraining rule is stated. The EASA rules on the last page apply.",
-              "ref": "caa.si/tuji-izprasevalci.html, read 30 Nov 2026"
+              "text": "▸ SAME EXAMINER, SECOND ATTEMPT (Slovenia): On the second attempt, the same examiner can conduct the test.",
+              "ref": "CAA-SI web page “Foreign examiners” (caa.si/en/foreign-examiners.html), English, no page date shown; retrieved 30 Nov 2026, Assessment System, following the ‘partial pass’ entry"
+            },
+            {
+              "text": "▸ RETRAINING (national): NOT CHECKED: no national retraining rule was found on the CAA-SI “Foreign examiners” page. The EASA rules on the last page (EASA rules for every NAA) apply.",
+              "ref": "Search result, 30 Nov 2026 (not a quotation)"
+            },
+            {
+              "text": "NOT CHECKED: no NAA examiner handbook found for this authority. Check its Examiner Differences Document entry and standardisation briefing.",
+              "ref": "Search result, 17 Nov 2026 (not a quotation)"
             }
           ]
         },
@@ -7330,6 +7414,22 @@
             {
               "text": "Note: Fulfilled original documentation shall be sent via post.",
               "ref": null
+            },
+            {
+              "text": "▸ REPORT (Slovenia): When completed, the examiner shall submit as soon as possible:",
+              "ref": "CAA-SI web page “Foreign examiners” (caa.si/en/foreign-examiners.html), English, no page date shown; retrieved 30 Nov 2026, report procedure"
+            },
+            {
+              "text": "▸ TO THE CANDIDATE (Slovenia): the original signed paper form and the relevant attachments to the candidate (FCL.1030(b)(3)); and",
+              "ref": "CAA-SI web page “Foreign examiners” (caa.si/en/foreign-examiners.html), English, no page date shown; retrieved 30 Nov 2026, report procedure"
+            },
+            {
+              "text": "▸ TO CAA-SI (Slovenia): scanned (and good) copy in PDF format of the signed paper form … to be sent to examiner@caa.si.",
+              "ref": "CAA-SI web page “Foreign examiners” (caa.si/en/foreign-examiners.html), English, no page date shown; retrieved 30 Nov 2026, report procedure"
+            },
+            {
+              "text": "▸ E-MAIL SUBJECT (Slovenia): REPORT / [EXAMINER SURNAME] / [CANDIDATE] / [DATE OF TEST]",
+              "ref": "CAA-SI web page “Foreign examiners” (caa.si/en/foreign-examiners.html), English, no page date shown; retrieved 30 Nov 2026, report procedure"
             }
           ]
         }
@@ -7391,6 +7491,14 @@
             {
               "text": "Formal notification period: at least 3 days before the event via procedure published on following LINK. Change of Senior Examiner shall be approved by CAA-SI.",
               "ref": null
+            },
+            {
+              "text": "▸ INITIAL ISSUE, SKILL TEST OR AoC: DESIGNATION (Slovenia): form shall be delivered at least five working days prior to the ST or AoC … for the issue of the rating or certificate",
+              "ref": "CAA-SI web page “Foreign examiners” (caa.si/en/foreign-examiners.html), English, no page date shown; retrieved 30 Nov 2026, Designation Procedure for initial issue of Ratings and Instructor Certificates (ST/AoC)"
+            },
+            {
+              "text": "▸ REVALIDATION OR RENEWAL, PC OR AoC: NOTICE (Slovenia): notification shall be delivered at least three working days prior to the PC or AoC for the revalidation or renewal of the rating or certificate",
+              "ref": "CAA-SI web page “Foreign examiners” (caa.si/en/foreign-examiners.html), English, no page date shown; retrieved 30 Nov 2026, Notification Procedure for revalidation or renewal of Ratings and Instructor Certificates (PC/AoC)"
             }
           ]
         }
@@ -7415,6 +7523,14 @@
         {
           "title": "tuji-izprasevalci",
           "url": "https://www.caa.si/tuji-izprasevalci.html"
+        },
+        {
+          "title": "CAA-SI, Foreign examiners (English page)",
+          "url": "https://www.caa.si/en/foreign-examiners.html"
+        },
+        {
+          "title": "CAA-SI, Notification of test web form",
+          "url": "https://www.caa.si/en/flight-notification-of-test.html"
         }
       ],
       "note": "AoC columns are read from a flattened PDF table. Check EDD §4.1 before relying on them."
@@ -7603,7 +7719,7 @@
     },
     "SE": {
       "name": "Sweden",
-      "source": "EDD 2026/Q4 §3.30",
+      "source": "Transportstyrelsen briefing pages (retrieved 30 Nov 2026); EDD 2026/Q4 §3.30",
       "sections": [
         {
           "title": "Notification",
@@ -7644,6 +7760,10 @@
             {
               "text": "Transportstyrelsen examiner material (FEM v18) read: no NAA-specific autothrottle rule found for raw-data ILS, one-engine-inoperative ILS or go-around. EASA FEM Module 5.1 (V2021.1) has no autothrust rule for these items.",
               "ref": "Search result, 17 Nov 2026 (not a quotation)"
+            },
+            {
+              "text": "▸ APPLICANT REQUIREMENTS NOT MET (Sweden): If the applicant does not meet all the applicable requirements the proficiency check or skill test shall be discontinued and the Swedish Transport Agency notified.",
+              "ref": "Transportstyrelsen web page “Forms and relative procedures” (Briefing for non-swedish examiners), English, no page date shown; retrieved 30 Nov 2026, Examiner declaration"
             }
           ]
         },
@@ -7686,6 +7806,10 @@
             {
               "text": "Requests regarding an initial examiner AoC must be sent to notification@transportstyrelsen.se and contain the information listed in general section 2.4.1. Please write “Examiner AOC” in the email subject line.",
               "ref": null
+            },
+            {
+              "text": "▸ TEST NOTIFICATION FORM (Sweden): Test notification for skill test and assessment of competence should be sent using the form",
+              "ref": "Transportstyrelsen web page “Briefing for non-swedish examiners”, English, latest update 2026-11-13; retrieved 30 Nov 2026. The form is the link on that page “Test notification for skill test and Assessment of Competence”"
             }
           ]
         },
@@ -7711,6 +7835,14 @@
             {
               "text": "Newer source: NOTEX 4/2025 (D-rep, MPA and SPCHPA only): form TSL7560 \"is no longer available for the airplane category and will not be accepted\" from June 16. Use D-rep; TSL7077 is the fallback if D-rep is unavailable.",
               "ref": null
+            },
+            {
+              "text": "▸ HOW TO SEND FORMS (Sweden): The flight examination forms shall be sent to the Swedish Transport Agency, either by ordinary mail or, preferably, as a pdf-file to certifikat.w3d3@transportstyrelsen.se.",
+              "ref": "Transportstyrelsen web page “Briefing for non-swedish examiners”, English, latest update 2026-11-13; retrieved 30 Nov 2026, Flight examination forms"
+            },
+            {
+              "text": "NOT CHECKED: the web page allows ordinary mail or PDF, but the EDD wording in this app says “as a scanned pdf, no other format is accepted”. A scanned PDF meets both wordings.",
+              "ref": "Currency check, 30 Nov 2026 (not a quotation)"
             }
           ]
         }
@@ -7776,6 +7908,14 @@
         {
           "title": "D-rep",
           "url": ""
+        },
+        {
+          "title": "Briefing for non-swedish examiners",
+          "url": "https://www.transportstyrelsen.se/en/aviation/flight-training-and-licensing/briefing-on-non-swedish-examiners/"
+        },
+        {
+          "title": "Forms and relative procedures (transportstyrelsen.se)",
+          "url": "https://www.transportstyrelsen.se/en/aviation/Flight-Training-and-Licensing/Briefing-on-Non-Swedish-Examiners/Briefing/"
         }
       ],
       "note": "AoC columns are read from a flattened PDF table. Check EDD §4.1 before relying on them.",
