@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "2026-11-30q",
+  "contentVersion": "2026-11-30r",
   "checkedDate": "2026-11-30",
   "eddIssue": "2026/Q4",
   "atEasa": "**No autothrottle rule.** The raw-data ILS is “manually, without flight director” only; brief your policy and note it on the form. Manual flight (3.1): no autopilot, no autothrust. EASA FEM Module 5.1 (V2021.1) gives no autothrust rule for items 3.8.3.1, 3.8.3.4 or 4.4, and does not say what to do if autothrust engages in a go-around.",
@@ -7875,6 +7875,14 @@
             {
               "text": "The AoC notification period is minimum 20 work days prior to the AoC.",
               "ref": null
+            },
+            {
+              "text": "▸ HANDBOOK, SKILL TEST NOTIFICATION (Sweden, section 4.1.1): “The Swedish Transport Agency requires a notification prior to any skilltest which is done on the website Test notification for skilltest and Assessment of Competence”. Proficiency checks (section 4.1.2) are described with no notification requirement in the handbook; check the web page lines above.",
+              "ref": "Swedish Transport Agency (Transportstyrelsen) Examiner’s handbook, version 10.0, 22 Feb 2021 (initial English issue), read 30 Nov 2026. This version is older than the web pages; where they differ, the web pages are newer, sections 4.1.1 and 4.1.2"
+            },
+            {
+              "text": "▸ HANDBOOK, FOREIGN LICENCE HOLDERS (Sweden, section 4.3.5): “When testing foreign licence holders you always have to follow the specifications in the EDD.” “Swedish temporary permissions cannot be issued for foreign licence holders.”",
+              "ref": "Swedish Transport Agency (Transportstyrelsen) Examiner’s handbook, version 10.0, 22 Feb 2021 (initial English issue), read 30 Nov 2026. This version is older than the web pages; where they differ, the web pages are newer, section 4.3.5"
             }
           ]
         },
@@ -7900,6 +7908,22 @@
             {
               "text": "▸ APPLICANT REQUIREMENTS NOT MET (Sweden): If the applicant does not meet all the applicable requirements the proficiency check or skill test shall be discontinued and the Swedish Transport Agency notified.",
               "ref": "Transportstyrelsen web page “Forms and relative procedures” (Briefing for non-swedish examiners), English, no page date shown; retrieved 30 Nov 2026, Examiner declaration"
+            },
+            {
+              "text": "▸ HANDBOOK, TESTS PER DAY (Sweden, section 4.2.2): “Two tests for multi-pilot type ratings or ATPLs per day”. Minimum block time planned: “MPL, ATPL and MP type 120 minutes”.",
+              "ref": "Swedish Transport Agency (Transportstyrelsen) Examiner’s handbook, version 10.0, 22 Feb 2021 (initial English issue), read 30 Nov 2026. This version is older than the web pages; where they differ, the web pages are newer, section 4.2.2"
+            },
+            {
+              "text": "▸ HANDBOOK, FAIL AND RETEST (Sweden, section 4.2.3): “If the result is a fail, you as examiner can specify the training, if any, that the candidate has to do before retaking the test. If the candidate fails the retest, additional training will be required.”",
+              "ref": "Swedish Transport Agency (Transportstyrelsen) Examiner’s handbook, version 10.0, 22 Feb 2021 (initial English issue), read 30 Nov 2026. This version is older than the web pages; where they differ, the web pages are newer, section 4.2.3, debriefing"
+            },
+            {
+              "text": "▸ HANDBOOK, MPA GUIDELINES (Sweden, section 4.2.6): “The examiner must be well prepared and must be able to prove that they are qualified to conduct the test.” The test must be conducted in a simulated commercial flight environment with fuel, mass and balance and performance calculations (EFB or traditional calculations are acceptable); the examiner and applicant agree on an SOP, decision heights, MSA/MORA/MOCA, MAPt, go-around and engine failure after take-off procedures before the practical part. During skill tests for ATPLs applicants may choose either the left-hand or the right-hand seat provided that all the items can be carried out.",
+              "ref": "Swedish Transport Agency (Transportstyrelsen) Examiner’s handbook, version 10.0, 22 Feb 2021 (initial English issue), read 30 Nov 2026. This version is older than the web pages; where they differ, the web pages are newer, section 4.2.6, Multi-Pilot Aeroplane"
+            },
+            {
+              "text": "▸ HANDBOOK, CONFLICT (Sweden, section 4.2.3): “Your decision stands and is not subject to discussion.” In a simulator, printouts of the flight can be used if a conflict arises.",
+              "ref": "Swedish Transport Agency (Transportstyrelsen) Examiner’s handbook, version 10.0, 22 Feb 2021 (initial English issue), read 30 Nov 2026. This version is older than the web pages; where they differ, the web pages are newer, section 4.2.3"
             }
           ]
         },
@@ -7979,6 +8003,10 @@
             {
               "text": "NOT CHECKED: the web page allows ordinary mail or PDF, but the EDD wording in this app says “as a scanned pdf, no other format is accepted”. A scanned PDF meets both wordings.",
               "ref": "Currency check, 30 Nov 2026 (not a quotation)"
+            },
+            {
+              "text": "▸ HANDBOOK, AFTER THE TEST (Sweden, section 4.2.3): the original form is given to the candidate; the examiner keeps a copy; a copy is sent to the licence-issuing member state; “When testing foreign licence holders a copy must be sent to the Swedish Transport Agency at the indicated email address”. Examiners must keep the test forms for five years (section 4.3.6).",
+              "ref": "Swedish Transport Agency (Transportstyrelsen) Examiner’s handbook, version 10.0, 22 Feb 2021 (initial English issue), read 30 Nov 2026. This version is older than the web pages; where they differ, the web pages are newer, sections 4.2.3 and 4.3.6"
             }
           ]
         }
