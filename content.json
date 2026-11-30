@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "2026-11-30n",
+  "contentVersion": "2026-11-30o",
   "checkedDate": "2026-11-30",
   "eddIssue": "2026/Q4",
   "atEasa": "**No autothrottle rule.** The raw-data ILS is “manually, without flight director” only; brief your policy and note it on the form. Manual flight (3.1): no autopilot, no autothrust. EASA FEM Module 5.1 (V2021.1) gives no autothrust rule for items 3.8.3.1, 3.8.3.4 or 4.4, and does not say what to do if autothrust engages in a go-around.",
@@ -6993,6 +6993,26 @@
             {
               "text": "▸ FORM LAYOUT (Romania, form A90): the multi-pilot skill test or proficiency check pages are Sections 1 to 5, each manoeuvre having a column for “Tested or checked in FSTD or A” and “Examiner initials when test or check completed”. Items marked M are mandatory; “A mandatory minimum of 3 abnormal shall be selected from 3.4.0 to 3.4.14 inclusive” and “A mandatory minimum of 3 items shall be selected from 3.6.1 to 3.6.9 inclusive”.",
               "ref": "AACR form A90 “APPLICATION FOR TRAINING, SKILL TEST AND PROFICIENCY CHECK FOR THE MPL, AND THE ATPL, AND FOR TYPE AND CLASS RATINGS, AND PROFICIENCY CHECKS FOR THE BIR AND THE IR”, Edition 2 Amd 2, 2026 (English), read 30 Nov 2026 from a copy saved from caa.ro/en/pages/teste-de-indemanare (page last update 30/07/2026), Sections 1 to 5"
+            },
+            {
+              "text": "▸ TRI(A) / SFI(A) ASSESSMENT OF COMPETENCE (Romania, form A100): the form has Part A pre-flight briefing, Part B flight (main exercise), Part C other exercises and Part D post-flight de-briefing, each item marked P or F with remarks. Part A and Part D items: visual presentation, technical accuracy, clarity of explanation, clarity of speech, instructional technique, use of models and aids, student participation; Part D also lists CRM. Part B items: arrangement of demonstration, synchronisation of speech with demo, correction of faults, aeroplane / simulator handling, instructional technique, general airmanship/safety, positioning and use of airspace.",
+              "ref": "AACR form A100 “ASSESSMENT OF COMPETENCE: TRI(A) / SFI(A)”, Edition 2 Amd 1, 2026, caa.ro/en/pages/teste-de-indemanare (page last update 30/07/2026); read 30 Nov 2026 from the copy saved in Dropbox. The form is printed in Romanian and English; only the English wording is given."
+            },
+            {
+              "text": "▸ TRI(A) / SFI(A) RESULT AND RECOMMENDATION (Romania, form A100): the examiner records PASS or FAIL with the reason for failure, certifies “that I have tested the candidate in accordance with Part FCL requirements”, and recommends or does not recommend a Type Rating Instructor, Type Rating Instructor - FFS only, or Synthetic Flight Instructor certificate with the aircraft type. The form states: “If TRI assessment of competence is conducted in an FFS, the TRI (A) certificate is restricted to flight instruction in FFS only.”",
+              "ref": "AACR form A100 “ASSESSMENT OF COMPETENCE: TRI(A) / SFI(A)”, Edition 2 Amd 1, 2026, caa.ro/en/pages/teste-de-indemanare (page last update 30/07/2026); read 30 Nov 2026 from the copy saved in Dropbox. The form is printed in Romanian and English; only the English wording is given."
+            },
+            {
+              "text": "▸ BIR(A)/IR(A) SKILL TEST AND PROFICIENCY CHECK, PASS MARKS (Romania, form A112, guidance point 2): “An applicant shall pass all the relevant sections of the skill test. If any item in a section is failed, that section is failed. Failure in more than one section will require the applicant to take the entire test again. An applicant failing only one section shall only repeat the failed section. Failure in any section of the retest, including those sections that have been passed on a previous attempt, will require the applicant to take the entire test again. All relevant sections of the skill test shall be completed within 6 months. Failure to achieve a pass in all relevant sections of the test in two attempts will require further training.”",
+              "ref": "AACR form A112 “BIR(A)/IR(A) SKILL TEST & PROFICIENCY CHECK”, Edition 2 Amd 1, 2026 (English), caa.ro/en/pages/teste-de-indemanare (page last update 30/07/2026); read 30 Nov 2026 from the copy saved in Dropbox"
+            },
+            {
+              "text": "▸ BIR(A)/IR(A) CONDUCT (Romania, form A112, guidance points 4 to 9): the route to be flown shall be chosen by the examiner; the duration of the flight shall be at least 1 hour; the applicant carries out the test “as if there is no other crew member”; “The examiner shall take no part in the operation of the aircraft, except when intervention is necessary in the interests of safety or to avoid unacceptable delay to other traffic.”; “At the discretion of the examiner, any manoeuvre or procedure of the test may be repeated once by the applicant.” Tolerances are the same as on form A90 (height generally ±100 feet; 3D linear vertical deviations not more than –75 feet below or +75 feet above the vertical profile at or below 1 000 feet above aerodrome level).",
+              "ref": "AACR form A112 “BIR(A)/IR(A) SKILL TEST & PROFICIENCY CHECK”, Edition 2 Amd 1, 2026 (English), caa.ro/en/pages/teste-de-indemanare (page last update 30/07/2026); read 30 Nov 2026 from the copy saved in Dropbox"
+            },
+            {
+              "text": "▸ BIR(A)/IR(A) SECTIONS (Romania, form A112): Section 1 pre-flight operations and departure; Section 2 general handling; Section 3 en-route IFR procedures; Section 3a arrival procedures; Section 4 3D operations; Section 5 2D operations; Section 6 flight with one engine inoperative (multi-engine aeroplanes only). Columns: FFS / FNPT, aeroplane, and the examiner’s signature if the exercise has been performed. “To establish or maintain PBN privileges one approach in either Section 4 or Section 5 shall be an RNP APCH.”",
+              "ref": "AACR form A112 “BIR(A)/IR(A) SKILL TEST & PROFICIENCY CHECK”, Edition 2 Amd 1, 2026 (English), caa.ro/en/pages/teste-de-indemanare (page last update 30/07/2026); read 30 Nov 2026 from the copy saved in Dropbox"
             }
           ]
         },
@@ -7108,6 +7128,10 @@
             {
               "text": "▸ ADDITIONAL DECLARATION FOR NON-ROMANIAN EXAMINERS (Romania, form A90, in accordance with FCL.1030(b)(3)(iv)): “I hereby declare that I, …, have reviewed and applied the relevant national procedures and requirements of the applicant’s competent authority contained in version … of the Examiner Differences Document published by EASA.” The examiner then enters signature, date, name, examiner licence number, examiner certificate or authorisation number and the result: Pass, Fail or Partial pass.",
               "ref": "AACR form A90 “APPLICATION FOR TRAINING, SKILL TEST AND PROFICIENCY CHECK FOR THE MPL, AND THE ATPL, AND FOR TYPE AND CLASS RATINGS, AND PROFICIENCY CHECKS FOR THE BIR AND THE IR”, Edition 2 Amd 2, 2026 (English), read 30 Nov 2026 from a copy saved from caa.ro/en/pages/teste-de-indemanare (page last update 30/07/2026), additional declaration"
+            },
+            {
+              "text": "▸ SAME NON-ROMANIAN EXAMINER DECLARATION (Romania, forms A100 and A112): both forms carry the “ADDITIONAL DECLARATION FOR NON-ROMANIAN EXAMINERS” in accordance with FCL.1030(b)(3)(iv), with the Examiner Differences Document version to be entered, and record the examiner position (L/H, R/H or Rear).",
+              "ref": "AACR form A100 “ASSESSMENT OF COMPETENCE: TRI(A) / SFI(A)”, Edition 2 Amd 1, 2026, caa.ro/en/pages/teste-de-indemanare (page last update 30/07/2026); read 30 Nov 2026 from the copy saved in Dropbox. The form is printed in Romanian and English; only the English wording is given.; AACR form A112 “BIR(A)/IR(A) SKILL TEST & PROFICIENCY CHECK”, Edition 2 Amd 1, 2026 (English), caa.ro/en/pages/teste-de-indemanare (page last update 30/07/2026); read 30 Nov 2026 from the copy saved in Dropbox"
             }
           ]
         }
@@ -7177,6 +7201,14 @@
         {
           "title": "A90 - (A) ATPL TR MPA Skill test EN 2026 (English)",
           "url": "https://www.caa.ro/uploads/pages/A90%20-%20(A)%20ATPL%20%20TR%20MPA%20Skill%20test%20EN%202026.pdf"
+        },
+        {
+          "title": "A100 - (A) TRI & SFI test 2026",
+          "url": "https://www.caa.ro/uploads/pages/A100%20-%20(A)%20TRI%20%26%20SFI%20test%202026.pdf"
+        },
+        {
+          "title": "A112 - (A) IR test EN 2026",
+          "url": "https://www.caa.ro/uploads/pages/A112%20-%20(A)%20IR%20test%20EN%202026.pdf"
         }
       ],
       "note": "AoC columns are read from a flattened PDF table. Check EDD §4.1 before relying on them."
