@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "2026-11-30c",
+  "contentVersion": "2026-11-30d",
   "checkedDate": "2026-11-30",
   "eddIssue": "2026/Q4",
   "atEasa": "**No autothrottle rule.** The raw-data ILS is “manually, without flight director” only; brief your policy and note it on the form. Manual flight (3.1): no autopilot, no autothrust. EASA FEM Module 5.1 (V2021.1) gives no autothrust rule for items 3.8.3.1, 3.8.3.4 or 4.4, and does not say what to do if autothrust engages in a go-around.",
   "intro": "Pick the licence-issuing NAA of each candidate.",
-  "footnote": "Sources: EASA EDD 2026/Q4 (1 Oct 2026); UK CAA Standards Document 24(A) v6; EASA Part-FCL Subpart K (Oct 2026); FEM Module 5.1; and the published pages, forms and briefing documents of each authority. Reviewed 30 Nov 2026 against those documents: Austria, Belgium, Cyprus, Finland, France, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Malta, Netherlands, Norway, Poland, Portugal, Romania, Slovenia. Where a line says an authority's document was not opened, it has not been checked. The EDD is revised quarterly; the next issue is due around January.",
+  "footnote": "Sources: EASA EDD 2026/Q4 (1 Oct 2026); UK CAA Standards Document 24(A) v6; EASA Part-FCL Subpart K (Oct 2026); FEM Module 5.1; and the published pages, forms and briefing documents of each authority. Updated 30 Nov 2026 from authority documents for: Austria, Belgium, Cyprus, Finland, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Poland, Romania, Slovenia. Other authorities were last checked earlier and are still being re-checked. Where a line says an authority's document was not opened, it has not been verified. The EDD is revised quarterly; the next issue is due around January.",
   "order": [
     "UK",
     "US",
