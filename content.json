@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "2026-11-30g",
+  "contentVersion": "2026-11-30h",
   "checkedDate": "2026-11-30",
   "eddIssue": "2026/Q4",
   "atEasa": "**No autothrottle rule.** The raw-data ILS is “manually, without flight director” only; brief your policy and note it on the form. Manual flight (3.1): no autopilot, no autothrust. EASA FEM Module 5.1 (V2021.1) gives no autothrust rule for items 3.8.3.1, 3.8.3.4 or 4.4, and does not say what to do if autothrust engages in a go-around.",
@@ -10502,7 +10502,7 @@
           "title": "Notification",
           "items": [
             {
-              "text": "NOT FOUND: Order 8000.95E gives no notification period, portal or form for a Europe-based FAA examiner. FAA Order 8900.1 has not been read.",
+              "text": "NOT FOUND: none of the FAA documents read (Order 8000.95E, Notice N 8900.755) gives a notification period, portal or form for the check. FAA Order 8900.1 has not been read.",
               "ref": "Examiner’s note (not FAA wording), 30 Nov 2026"
             }
           ]
@@ -10579,8 +10579,40 @@
               "ref": "FAA Airline Transport Pilot and Type Rating for Airplane Category ACS (FAA-S-ACS-11A), November 2023, Appendix 1, Addition of a Type Rating to an Existing Pilot Certificate and Proficiency Check Requirements; retrieved 20 Nov 2026"
             },
             {
-              "text": "▸ PIC PROFICIENCY CHECK, 14 CFR 61.58 (United States): NOT CHECKED: the full text of 14 CFR 61.58 and 61.31 was not available as a document and is not quoted here. Add the eCFR copies to the FAA folder to quote them.",
-              "ref": "Search result, 20 Nov 2026 (not a quotation)"
+              "text": "▸ PIC PROFICIENCY CHECK, 14 CFR 61.58 (United States): To serve as pilot in command of an aircraft that is type certificated for more than one required pilot flight crewmember or is turbojet-powered, a person must— (1) Within the preceding 12 calendar months, complete a pilot-in-command proficiency check in an aircraft that is type certificated for more than one required pilot flight crewmember or is turbojet-powered; and (2) Within the preceding 24 calendar months, complete a pilot-in-command proficiency check in the particular type of aircraft in which that person will serve as pilot in command",
+              "ref": "14 CFR 61.58 (eCFR, up to date as of 25 Nov 2026), retrieved 30 Nov 2026, paragraph (a)"
+            },
+            {
+              "text": "▸ PIC PROFICIENCY CHECK, 14 CFR 61.58 (United States): A pilot-in-command proficiency check conducted by a person authorized by the Administrator, consisting of the areas of operation contained in the applicable Airman Certification Standards or Practical Test Standards (incorporated by reference, see § 61.14); as listed in appendix A of this part appropriate to the rating held, in an aircraft that is type certificated for more than one pilot flight crewmember or is turbojet powered;",
+              "ref": "14 CFR 61.58 (eCFR, up to date as of 25 Nov 2026), retrieved 30 Nov 2026, paragraph (d)(1)"
+            },
+            {
+              "text": "▸ PIC PROFICIENCY CHECK, 14 CFR 61.58 (United States): The practical test required for a type rating, in an aircraft that is type certificated for more than one required pilot flight crewmember or is turbojet-powered;",
+              "ref": "14 CFR 61.58 (eCFR, up to date as of 25 Nov 2026), retrieved 30 Nov 2026, paragraph (d)(2)"
+            },
+            {
+              "text": "▸ PIC PROFICIENCY CHECK, 14 CFR 61.58 (United States): A check or test described in paragraphs (d)(1) through (5) of this section may be accomplished in a flight simulator under part 142 of this chapter, subject to the following:",
+              "ref": "14 CFR 61.58 (eCFR, up to date as of 25 Nov 2026), retrieved 30 Nov 2026, paragraph (g)"
+            },
+            {
+              "text": "▸ PIC PROFICIENCY CHECK, 14 CFR 61.58 (United States): The training center must annotate, in the applicant's training record, the maneuver or maneuvers omitted; and (ii) Prior to acting as pilot in command, the pilot must demonstrate proficiency in each omitted maneuver in an aircraft or flight simulator qualified and approved for each omitted maneuver.",
+              "ref": "14 CFR 61.58 (eCFR, up to date as of 25 Nov 2026), retrieved 30 Nov 2026, paragraph (g)(1)(i) and (ii): simulator not qualified and approved for a required maneuver"
+            },
+            {
+              "text": "▸ PIC PROFICIENCY CHECK, 14 CFR 61.58 (United States): The applicant's record must include the statement, “Proficiency in circling approaches not demonstrated”",
+              "ref": "14 CFR 61.58 (eCFR, up to date as of 25 Nov 2026), retrieved 30 Nov 2026, paragraph (g)(2)(i): simulator not qualified and approved for circling approaches"
+            },
+            {
+              "text": "▸ PIC PROFICIENCY CHECK, 14 CFR 61.58 (United States): Hold a type rating in the airplane represented by the simulator; and (ii) Have completed within the preceding 90 days at least three takeoffs and three landings (one to a full stop) as the sole manipulator of the flight controls in the type airplane for which the pilot-in-command proficiency check is sought.",
+              "ref": "14 CFR 61.58 (eCFR, up to date as of 25 Nov 2026), retrieved 30 Nov 2026, paragraph (g)(3): simulator not qualified and approved for landings"
+            },
+            {
+              "text": "▸ PIC PROFICIENCY CHECK, 14 CFR 61.58 (United States): If a pilot takes the pilot-in-command proficiency check required by this section in the calendar month before or the calendar month after the month in which it is due, the pilot is considered to have taken it in the month in which it was due for the purpose of computing when the next pilot-in-command proficiency check is due.",
+              "ref": "14 CFR 61.58 (eCFR, up to date as of 25 Nov 2026), retrieved 30 Nov 2026, paragraph (i)"
+            },
+            {
+              "text": "▸ PIC PROFICIENCY CHECK, 14 CFR 61.58 (United States): Curricula must include checking of all tasks identified in the applicable ACS/PTS. (Refer to the PIC proficiency check described in 14 CFR § 61.58(d)(1).)",
+              "ref": "FAA Notice N 8900.755 (effective 16 Dec 2025, cancels 16 Dec 2026), paragraph 9b (Part 142 training centre curricula); read 30 Nov 2026"
             },
             {
               "text": "▸ AUTOPILOT, FLIGHT DIRECTOR AND AUTOTHROTTLE (United States): The applicant must fly at least one procedure without the use of an autopilot and the manually flown segment will begin no later than the Final Approach Fix (FAF). Manually flown precision approaches may use raw data displays or the flight director, at the discretion of the evaluator.",
@@ -10700,40 +10732,12 @@
               "ref": "14 CFR 121.441(b)(2) (eCFR, up to date as of 17 Nov 2026), retrieved 20 Nov 2026"
             },
             {
-              "text": "(a) Except as otherwise provided in this section, to serve as pilot in command of an aircraft that is type certificated for more than one required pilot flight crewmember or is turbojet-powered, a person must— (1) Within the preceding 12 calendar months, complete a pilot-in-command proficiency check in an aircraft that is type certificated for more than one required pilot flight crewmember or is turbojet-powered; and (2) Within the preceding 24 calendar months, complete a pilot-in-command proficiency check in the particular type of aircraft in which that person will serve as pilot in command",
-              "ref": "14 CFR 61.58 (eCFR, up to date as of 25 Nov 2026), retrieved 30 Nov 2026, paragraph (a)"
-            },
-            {
-              "text": "A pilot-in-command proficiency check conducted by a person authorized by the Administrator, consisting of the areas of operation contained in the applicable Airman Certification Standards or Practical Test Standards",
-              "ref": "14 CFR 61.58 (eCFR, up to date as of 25 Nov 2026), retrieved 30 Nov 2026, paragraph (d)(1)"
-            },
-            {
-              "text": "A check or test described in paragraphs (d)(1) through (5) of this section may be accomplished in a flight simulator under part 142 of this chapter, subject to the following:",
-              "ref": "14 CFR 61.58 (eCFR, up to date as of 25 Nov 2026), retrieved 30 Nov 2026, paragraph (g)"
-            },
-            {
-              "text": "Designees must not: … (13) Conduct checks or tests in any language other than English. (14) Conduct activities outside the United States and its territories.",
-              "ref": "FAA Order 8000.95E, Designee Management Policy (issued 15 Sep 2026), Volume 3, Chapter 5, paragraph h Limitations; read 30 Nov 2026"
-            },
-            {
               "text": "Instructors may not conduct any checks. Checks must be performed by a TCE or by the Administrator.",
               "ref": "FAA Notice N 8900.755 (effective 16 Dec 2025, cancels 16 Dec 2026), read 30 Nov 2026, paragraph 9f (Part 142 training centre curricula)"
             },
             {
-              "text": "(a) Designee activity outside the United States. Designees are not allowed to conduct activities outside the United States and its territories.",
-              "ref": "FAA Order 8000.95E, Designee Management Policy (issued 15 Sep 2026), Volume 3 (DPE, SAE and Admin PE designee policy), near page 3-51; read 30 Nov 2026"
-            },
-            {
-              "text": "The FAA has allowed for designee activity outside the United States only when there has been a demonstrated need that such activity will serve U.S. citizens abroad and that a Flight Standards office can properly supervise the designee’s activities.",
-              "ref": "FAA Order 8000.95E, Designee Management Policy (issued 15 Sep 2026), Volume 4 (DADE designee policy), near page 4-32. This passage appears in the dispatcher section; read 30 Nov 2026"
-            },
-            {
-              "text": "An FPE may also convert a European Union Part-Flight Crew Licensing (EU Part-FCL) pilot license to an FAA pilot certificate using the FAA/European Union Aviation Safety Agency (EASA) Technical Implementation Procedures—Licensing (TIP-L). Certificates issued will be at the private pilot certification level.",
-              "ref": "FAA Order 8000.95E, Designee Management Policy (issued 15 Sep 2026), Volume 3, Table 3-1, Foreign Pilot Examiner (FPE); read 30 Nov 2026"
-            },
-            {
-              "text": "NOT FOUND: none of the FAA documents read says how a § 61.58 check is arranged for an FAA examiner based in Europe, or who may conduct one there. Ask the FAA International Field Office or the examiner’s managing FAA office.",
-              "ref": "Examiner’s note (not FAA wording), 30 Nov 2026"
+              "text": "Conduct checks or tests in any language other than English.",
+              "ref": "FAA Order 8000.95E, Designee Management Policy (issued 15 Sep 2026), Volume 3, Chapter 5, paragraph h (list of things designees must not do); read 30 Nov 2026"
             }
           ]
         },
@@ -10809,7 +10813,7 @@
           "url": "https://drs.faa.gov"
         }
       ],
-      "note": "Examiner’s note (not FAA wording): the FAA initial type rating practical test, the 14 CFR 61.58 proficiency check and the Part 121 checks are separate; none of them is an EASA LST, LPC or AoC. Read on 30 Nov 2026: 14 CFR 61.58, Order 8000.95E and Notice N 8900.755. Not read: FAA Order 8900.1, 14 CFR Part 142 and 14 CFR 61.31. Confirm every item against the current FAA publication."
+      "note": "Examiner’s note (not FAA wording): the FAA initial type rating practical test, the 14 CFR 61.58 proficiency check and the Part 121 checks are separate; none of them is an EASA LST, LPC or AoC. Read on 30 Nov 2026: 14 CFR 61.58, Order 8000.95E (designee policy, one language rule used) and Notice N 8900.755. Not read: FAA Order 8900.1, 14 CFR Part 142 and 14 CFR 61.31. Confirm every item against the current FAA publication."
     }
   },
   "commonQuoted": [
