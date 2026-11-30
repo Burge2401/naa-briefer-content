@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "2026-11-30r",
+  "contentVersion": "2026-11-30s",
   "checkedDate": "2026-11-30",
   "eddIssue": "2026/Q4",
   "atEasa": "**No autothrottle rule.** The raw-data ILS is “manually, without flight director” only; brief your policy and note it on the form. Manual flight (3.1): no autopilot, no autothrust. EASA FEM Module 5.1 (V2021.1) gives no autothrust rule for items 3.8.3.1, 3.8.3.4 or 4.4, and does not say what to do if autothrust engages in a go-around.",
@@ -819,6 +819,10 @@
             {
               "text": "SEARCHED, NOTHING FOUND: no autopilot or autothrottle instruction for the raw-data ILS, one-engine-inoperative ILS or go-around in the Croatian forms.",
               "ref": "Search result, 19 Nov 2026 (not a quotation)"
+            },
+            {
+              "text": "▸ EXAMINER BEFORE THE TEST (Croatia, form LIC-FRM-313): “EXAMINER SHALL BEFORE TEST: (1) ensure that communication with the applicant can be established without language barriers; (2) verify that the applicant complies with all the qualification, training and experience requirements in Part-FCL for the issue, revalidation or renewal of the licence, rating or certificate for which the skill test, proficiency check or assessment of competence is taken; (3) make the applicant aware of the consequences of providing incomplete, inaccurate or false information related to their training and flight experience.”",
+              "ref": "Croatian Civil Aviation Agency form LIC-FRM-313 “Skill test, proficiency check and assessment of competence applicant's and examiner's declaration”, Rev. No. 3 / 01.09.2026 (English and Croatian; English wording given), read 30 Nov 2026"
             }
           ]
         },
@@ -873,6 +877,18 @@
             {
               "text": "Examiner makes entry in the pilot’s logbook, and completes all of relevant flight test form. Entries in the pilot’s logbook are made in accordance with following instruction: In the remarks section - enter the type of test that is performed, such as PC / ST / AC , role of the examiner (TRE, FE ...), and signature and number (stamp if applicable) of examiner certificate. If the candidate is using an electronic logbook, the page containing the ST/PC/AOC entry should be printed out and signed in ink by the examiner.",
               "ref": null
+            },
+            {
+              "text": "▸ EXAMINER’S DECLARATION AND CONFIRMATION (Croatia, form LIC-FRM-313): “I DECLARE THAT I received information from the applicant regarding his/her experience and instruction, and found that experience and instruction complying with the applicable requirements in Part-FCL.” “I confirm that all the required manoeuvres and exercises have been completed, and that the applicant's theoretical knowledge has been confirmed by verbal examination (where applicable).”",
+              "ref": "Croatian Civil Aviation Agency form LIC-FRM-313 “Skill test, proficiency check and assessment of competence applicant's and examiner's declaration”, Rev. No. 3 / 01.09.2026 (English and Croatian; English wording given), read 30 Nov 2026"
+            },
+            {
+              "text": "▸ ADDITIONAL DECLARATION FOR NON-CCAA EXAMINERS (Croatia, form LIC-FRM-313): “I hereby declare that I have reviewed and applied the relevant national procedures and requirements of the applicant’s competent authority contained in version ____ (insert document version, i.e. 01-2014) of the Examiner Differences Document, as published by EASA.” The form also has a space for “Examiners remarks from skill test/ proficiency check / assessment of competence”.",
+              "ref": "Croatian Civil Aviation Agency form LIC-FRM-313 “Skill test, proficiency check and assessment of competence applicant's and examiner's declaration”, Rev. No. 3 / 01.09.2026 (English and Croatian; English wording given), read 30 Nov 2026"
+            },
+            {
+              "text": "▸ CROATIAN FORMS ISSUE (Croatia): LIC-FRM-256 “ATPL/MPL/type rating skill test and proficiency check - aeroplane” Rev. No. 9 / 01.09.2026 (6 pages) and LIC-FRM-276 “Application and report form for ATPL, MPL, type rating, class rating skill test and proficiency check” Rev. No. 3 / 01.09.2026. The test form lists a Pass and a Fail box against each item and “PBN APCH (Airport, RWY, Type of APCH)” on the report form.",
+              "ref": "Croatian Civil Aviation Agency forms LIC-FRM-256 and LIC-FRM-276, read 30 Nov 2026"
             }
           ]
         }
@@ -3186,6 +3202,14 @@
             {
               "text": "If the rating is not included in the licence a new licence with the renewed rating shall be issued by the Samgöngustofa.",
               "ref": null
+            },
+            {
+              "text": "▸ FORM LF-1.240 (Iceland): the form says “Submit electronically to fcl@icetra.is”. Section 5 (flight test/check) is completed by the examiner, with the examiner’s name, certificate number and signature, and “Examiner’s confirmation of R.H.S. check completed during test/check ref. ORO.FC.235”. Section 7 (result) offers Pass, Partial pass or Fail. Instruction 5: “Use new form in case of test/check partial pass or fail, Examiner must sign in this field.” Instruction 9: “Items failed during the test/check shall be specified in this field.”",
+              "ref": "Icelandic Transport Authority form LF-1.240 “Flight crew training and test/check form for ATPL/MPL/Type-rating skill test and proficiency check on multi-pilot aeroplanes”, V. 11, 29.05.2024, read 30 Nov 2026, pages 1 and 5"
+            },
+            {
+              "text": "▸ FORM LF-1.240, REVALIDATION ENTRY (Iceland): for revalidation or renewal of a rating, if passed the examiner completes the rating as entered in the licence (section XII): rating or certificate endorsement, date of rating test, date of IR test, valid until, examiner certificate number and signature, “only to be completed for revalidation/renewal of rating according to ICETRA procedures and requirements, ref. EDD”.",
+              "ref": "Icelandic Transport Authority form LF-1.240 “Flight crew training and test/check form for ATPL/MPL/Type-rating skill test and proficiency check on multi-pilot aeroplanes”, V. 11, 29.05.2024, read 30 Nov 2026, page 1"
             }
           ]
         }
@@ -4479,6 +4503,14 @@
             {
               "text": "9. Copy of the applicant’s medical",
               "ref": null
+            },
+            {
+              "text": "▸ FORM DAC-LIC 111-16 (Luxembourg): section 4 carries the line “THE EXAMINER CONFIRMS THE ADHERENCE TO FCL.1030 a) THROUGH d)”, then aerodrome or site, FSTD or aircraft registration, take-off, landing and total flight time, PASS or FAIL with “Reason(s) why, if failed” (“please add an additional document as necessary”), examiner’s certificate number, licence number, location, date and signature. The form is submitted through the MyGuichet online procedure.",
+              "ref": "Luxembourg DAC form DAC-LIC 111-16 “ATPL, MPL, TR – Skill Test / Proficiency Check”, November 2024 rev. 12, read 30 Nov 2026, pages 1 to 2"
+            },
+            {
+              "text": "▸ FORM DAC-LIC 111-16, REVALIDATION BOX (Luxembourg): the form asks the examiner to tick, for a proficiency check: “(i) 10 route sectors as pilot of the relevant class or type of aeroplane; or (ii) 1 route sector as pilot of the relevant class or type of aeroplane or FFS, flown with an examiner. This route sector may be flown during the proficiency check”, or that the pilot “working for a commercial air transport operator … who has passed the operators proficiency check combined with the proficiency check for the revalidation of the class or type rating shall be exempted”.",
+              "ref": "Luxembourg DAC form DAC-LIC 111-16 “ATPL, MPL, TR – Skill Test / Proficiency Check”, November 2024 rev. 12, read 30 Nov 2026, page 1"
             }
           ]
         }
