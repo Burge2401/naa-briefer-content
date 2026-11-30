@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "2026-11-30x",
+  "contentVersion": "2026-11-30y",
   "checkedDate": "2026-11-30",
   "eddIssue": "2026/Q4",
   "atEasa": "**No autothrottle rule.** The raw-data ILS is “manually, without flight director” only; brief your policy and note it on the form. Manual flight (3.1): no autopilot, no autothrust. EASA FEM Module 5.1 (V2021.1) gives no autothrust rule for items 3.8.3.1, 3.8.3.4 or 4.4, and does not say what to do if autothrust engages in a go-around.",
@@ -1148,8 +1148,8 @@
               "ref": null
             },
             {
-              "text": "NOT CHECKED: whether podatelna@caa.gov.cz also applies to skill test notification. The CAA CZ English examiners page (published 21 Oct 2026) gives it for temporary permission copies and as its contact address, and does not say where skill tests are notified. The EDD 2026/Q4 wording in this app gives podatelna@caa.cz. The Czech-language page was not read. Confirm before sending.",
-              "ref": "Currency check, 27 Nov 2026 (not a quotation)"
+              "text": "▸ CONFLICT TO NOTE (Czech Republic): the EDD gives the skill test notification address as podatelna@caa.cz. The CAA CZ examiners page (published 21 Oct 2026) gives podatelna@caa.gov.cz for the temporary permission copy, and the CAA news item of 21 Jan 2025 says the CAA switched its email communication to the caa.gov.cz domain. Both are shown; confirm with the CAA which address it wants for notifications.",
+              "ref": "EASA EDD 2026/Q4 §3.6; CAA Czech Republic web pages read 30 Nov 2026 (https://www.caa.gov.cz/en/ and the examiners page)"
             }
           ]
         },
@@ -1208,7 +1208,16 @@
         },
         {
           "title": "Qualifications",
-          "items": []
+          "items": [
+            {
+              "text": "▸ NON-CZECH EXAMINERS (Czech Republic): “Holders of an examiner certificate issued by a competent authority of an EU member state another than a Czech authority wishing to conduct Practical Skill Tests, Proficiency Checks and Assessments of Competence on pilots holding a Czech licence, shall study the latest version of the Examiner Differences Document (EDD) – which is provided on the EASA website – prior to the intended test.”",
+              "ref": "CAA Czech Republic, examiners page (English, published 21 Oct 2026), https://www.caa.gov.cz/en/aviation-personnel/examiners/, read 30 Nov 2026"
+            },
+            {
+              "text": "▸ ENGLISH-SPEAKING APPLICANTS (Czech Republic): “Skill tests and VFR proficiency checks for applicants who are not fluent in Czech and who speak English may only be conducted by CAA-approved examiners who have demonstrated proficiency in English to at least ICAO rating scale level 4.”",
+              "ref": "CAA Czech Republic, examiners page (English, published 21 Oct 2026), https://www.caa.gov.cz/en/aviation-personnel/examiners/, read 30 Nov 2026"
+            }
+          ]
         },
         {
           "title": "What to send before",
@@ -1232,6 +1241,14 @@
             {
               "text": "▸ TEMPORARY PERMISSION COPY (Czech Republic): … shall be sent together with a copy of the Application and Report Form …",
               "ref": "CAA CZ web page “Examiners” (English), section “Issuance of Temporary Permission to Exercise Privileges in accordance with ARA.FCL.215(d)”, published 21 Oct 2026 (cut quotation; the page gives the e-mail address podatelna@caa.gov.cz for this copy); retrieved 27 Nov 2026"
+            },
+            {
+              "text": "▸ TEMPORARY PERMISSION (Czech Republic): “The examiner may, after the successful completion of a skill test or proficiency check, issue the applicant a Temporary Permission to Exercise Privileges for: a type rating, a class rating SET (land).” “The validity of the temporary permission is 8 weeks from the date of the skill test or until the rating is entered into the licence issued by the CAA, whichever occurs first.” It is issued in writing on form CAA-F-ZLP-001-025. “A copy of the issued permission shall be sent together with a copy of the Application and Report Form to the following e-mail address: podatelna@caa.gov.cz.” “The temporary permission cannot be extended.” If base training is required, the privileges may only be exercised after that training and the instructor’s confirmation on the form.",
+              "ref": "CAA Czech Republic, examiners page (English, published 21 Oct 2026), https://www.caa.gov.cz/en/aviation-personnel/examiners/, read 30 Nov 2026"
+            },
+            {
+              "text": "▸ CONTACT (Czech Republic): Practical Skill Section, CAA senior examiner Miroslav Sazavsky, +420 225 422 638, miroslav.sazavsky@caa.gov.cz. Switchboard 225 421 111. Registry: podatelna@caa.gov.cz. Address: K letisti 1149/23, 161 00 Prague, Czech Republic.",
+              "ref": "CAA Czech Republic, examiners page and aviation personnel page, read 30 Nov 2026"
             }
           ]
         }
@@ -1279,12 +1296,28 @@
           "url": "https://www.caa.cz/zpusobilost-leteckeho-personalu/examinatori/"
         },
         {
-          "title": "ÚCL Příručka examinátora TRE(A), SFE(A), změna č. 1 (01.11.2016)",
+          "title": "CAA CZ examiner manual TRE(A), SFE(A), amendment no. 1 (01.11.2016; the manual is in Czech and may be superseded)",
           "url": "https://www.caa.cz/wp-content/uploads/2019/07/Manual-for-examiner-1.pdf"
         },
         {
           "title": "CAA CZ Examiners page (English)",
           "url": "https://www.caa.gov.cz/en/aviation-personnel/examiners/"
+        },
+        {
+          "title": "CAA CZ application and report form: ATPL(A), MPL, training, skill test and proficiency check for multi-pilot aeroplanes (English)",
+          "url": "https://www.caa.gov.cz/wp-content/uploads/2026/01/Application-and-Report-Form-ATPLA-MPL-Training-Skill-Test-and-Proficiency-check-for-Multi-pilot-aeroplanes-and-single-high-perfor.pdf"
+        },
+        {
+          "title": "CAA CZ examiner report form: failure of flight test or check",
+          "url": "https://www.caa.gov.cz/wp-content/uploads/2025/10/Examiner-Report-Form-Failure-of-Flight-Test-or-Check.pdf"
+        },
+        {
+          "title": "CAA CZ form CAA-F-ZLP-001-025, Temporary Permission to Exercise Privileges",
+          "url": "https://www.caa.gov.cz/wp-content/uploads/2025/05/Temporary-Permission-to-Exerciese-Privileges-rev.-0.pdf"
+        },
+        {
+          "title": "CAA CZ application and report forms page (English)",
+          "url": "https://www.caa.gov.cz/en/forms/application-and-report-forms/"
         }
       ],
       "note": null
