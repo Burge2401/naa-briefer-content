@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "2026-11-30d",
+  "contentVersion": "2026-11-30e",
   "checkedDate": "2026-11-30",
   "eddIssue": "2026/Q4",
   "atEasa": "**No autothrottle rule.** The raw-data ILS is “manually, without flight director” only; brief your policy and note it on the form. Manual flight (3.1): no autopilot, no autothrust. EASA FEM Module 5.1 (V2021.1) gives no autothrust rule for items 3.8.3.1, 3.8.3.4 or 4.4, and does not say what to do if autothrust engages in a go-around.",
@@ -11082,5 +11082,1042 @@
         }
       ]
     }
-  ]
+  ],
+  "quiz": {
+    "parts": [
+      "Part 1. The basics",
+      "Part 2. Revalidation",
+      "Part 3. Renewal and new certificates",
+      "Part 4. The traps",
+      "Part 5. Medical loss and your instructor certificate",
+      "Part 6. Closing the gaps"
+    ],
+    "questions": [
+      {
+        "n": 1,
+        "tag": "UK and EASA",
+        "part": 0,
+        "q": "How long is a TRI or SFI certificate normally valid?",
+        "o": [
+          "1 year",
+          "3 years",
+          "5 years"
+        ],
+        "a": 1,
+        "why": "Instructor certificates run for 3 years.",
+        "ref": "FCL.940"
+      },
+      {
+        "n": 2,
+        "tag": "UK and EASA",
+        "part": 0,
+        "q": "What must a TRE(A) applicant hold for the type?",
+        "o": [
+          "An SFI certificate",
+          "Any instructor certificate",
+          "A TRI certificate"
+        ],
+        "a": 2,
+        "why": "The TRE rests on a TRI certificate for the type.",
+        "ref": "FCL.1010.TRE(a)(3)"
+      },
+      {
+        "n": 3,
+        "tag": "UK and EASA",
+        "part": 0,
+        "q": "What instructor certificate must an SFE(A) applicant hold for the type?",
+        "o": [
+          "TRI(A)",
+          "None, if an ATPL(A) has been held",
+          "SFI(A)"
+        ],
+        "a": 2,
+        "why": "The SFE rests on an SFI certificate for the type.",
+        "ref": "FCL.1010.SFE(a)(1)(ii)"
+      },
+      {
+        "n": 4,
+        "tag": "UK and EASA",
+        "part": 0,
+        "q": "Must an SFI(A) applicant hold a current pilot licence?",
+        "o": [
+          "No, one held now or previously will do",
+          "Yes, it must be a current ATPL",
+          "Yes, any current professional licence"
+        ],
+        "a": 0,
+        "why": "The rule says hold or have held a CPL, MPL or ATPL.",
+        "ref": "FCL.915.SFI(a)"
+      },
+      {
+        "n": 5,
+        "tag": "UK and EASA",
+        "part": 0,
+        "q": "What do you need to instruct in the aircraft that you do not need for synthetic instruction?",
+        "o": [
+          "Nothing more than the instructor certificate itself",
+          "A pilot licence, the relevant rating and the right to act as PIC",
+          "An SFI certificate in addition to the TRI certificate"
+        ],
+        "a": 1,
+        "why": "Synthetic instruction needs the appropriate instructor certificate. Aircraft instruction adds licence, rating and PIC conditions. MED.A.020 and national rules on a lost medical still apply.",
+        "ref": "FCL.900(a); FCL.915(b)"
+      },
+      {
+        "n": 6,
+        "tag": "UK and EASA",
+        "part": 0,
+        "q": "Which instructor certificate carries no aeroplane instruction privilege?",
+        "o": [
+          "SFI(A)",
+          "TRI(A) with aircraft privileges",
+          "Neither: both allow it"
+        ],
+        "a": 0,
+        "why": "SFI privileges are synthetic instruction.",
+        "ref": "FCL.905.SFI"
+      },
+      {
+        "n": 7,
+        "tag": "UK and EASA",
+        "part": 0,
+        "q": "How long is an examiner certificate valid?",
+        "o": [
+          "2 years",
+          "As long as the type rating",
+          "3 years"
+        ],
+        "a": 2,
+        "why": "Examiner certificates run for 3 years.",
+        "ref": "FCL.1025(a)"
+      },
+      {
+        "n": 8,
+        "tag": "UK",
+        "part": 0,
+        "q": "On what date does a UK TRI, SFI, TRE or SFE certificate expire?",
+        "o": [
+          "The anniversary of the test",
+          "The last day of the expiry month",
+          "31 December of the third year"
+        ],
+        "a": 1,
+        "why": "Validity runs to the end of the month.",
+        "ref": "Doc 24(A) 9.1, 9.2"
+      },
+      {
+        "n": 9,
+        "tag": "UK and EASA",
+        "part": 0,
+        "q": "Which sanction history bars an examiner applicant?",
+        "o": [
+          "Any sanction at any time during the whole of a flying career",
+          "Only a revocation of a licence or rating in the last 12 months",
+          "A suspension, limitation or revocation for non-compliance in the last 3 years"
+        ],
+        "a": 2,
+        "why": "The look-back is 3 years and covers suspension, limitation and revocation.",
+        "ref": "FCL.1010(b)"
+      },
+      {
+        "n": 10,
+        "tag": "UK and EASA",
+        "part": 0,
+        "q": "How long is a multi-pilot aeroplane type rating normally valid?",
+        "o": [
+          "6 months",
+          "2 years",
+          "1 year, unless the OSD says otherwise"
+        ],
+        "a": 2,
+        "why": "Type ratings run for 1 year.",
+        "ref": "FCL.740(a)(1)"
+      },
+      {
+        "n": 11,
+        "tag": "UK and EASA",
+        "part": 1,
+        "q": "What does a TRI(A) need to revalidate?",
+        "o": [
+          "Any 2 of 3 items, in the 12 months before expiry",
+          "All 3 items, at any time in the 3 years",
+          "Any 1 item, in the last 6 months"
+        ],
+        "a": 0,
+        "why": "Two of: course session, refresher, assessment of competence (AoC).",
+        "ref": "FCL.940.TRI(a)(1)"
+      },
+      {
+        "n": 12,
+        "tag": "UK and EASA",
+        "part": 1,
+        "q": "Which flying or simulator work counts for TRI(A) revalidation?",
+        "o": [
+          "Any 3 hours spent in a simulator on the type, whatever the purpose of the session",
+          "A 3 h simulator session, or 1 h air exercise with 2 take-offs and landings, from a type rating or recurrent course",
+          "50 hours of flight or synthetic instruction on the type, at least 15 of them in the last 12 months"
+        ],
+        "a": 1,
+        "why": "The session must be part of a complete type rating or recurrent training course.",
+        "ref": "FCL.940.TRI(a)(1)(i)"
+      },
+      {
+        "n": 13,
+        "tag": "UK and EASA",
+        "part": 1,
+        "q": "Your TRI expires 30 June 2027. You did TRI refresher training on 15 May 2026. Does it count?",
+        "o": [
+          "Yes, it is within the 3 year validity",
+          "No, it is outside the 12 months before expiry",
+          "Yes, refresher training lasts 2 years"
+        ],
+        "a": 1,
+        "why": "All TRI(A) revalidation items sit in the 12 months immediately before expiry.",
+        "ref": "FCL.940.TRI(a)(1)"
+      },
+      {
+        "n": 14,
+        "tag": "UK and EASA",
+        "part": 1,
+        "q": "Your last TRI revalidation used a course session and refresher training. What must this one include?",
+        "o": [
+          "The same two items again",
+          "30 route sectors",
+          "An AoC"
+        ],
+        "a": 2,
+        "why": "An AoC is required on at least every alternate revalidation.",
+        "ref": "FCL.940.TRI(a)(3)"
+      },
+      {
+        "n": 15,
+        "tag": "UK and EASA",
+        "part": 1,
+        "q": "SFI: 40 FSTD hours, 20 of them in the last year, plus refresher training. FFS proficiency check done. AoC not done. Revalidate?",
+        "o": [
+          "No, the hours item needs 50, so only 1 of 3 is met",
+          "Yes, refresher training and recent hours are enough",
+          "Yes, the proficiency check counts as the second item"
+        ],
+        "a": 0,
+        "why": "Both 50 h in total and 15 h in the last 12 months are needed. The proficiency check is extra, not one of the three.",
+        "ref": "FCL.940.SFI(a), (b)"
+      },
+      {
+        "n": 16,
+        "tag": "UK and EASA",
+        "part": 1,
+        "q": "SFI: 60 FSTD hours, only 10 in the 12 months before expiry. Is the hours item met?",
+        "o": [
+          "No, 15 of the hours must be in the last 12 months",
+          "Yes, because the total exceeds 50",
+          "Yes, if the AoC is also passed"
+        ],
+        "a": 0,
+        "why": "The item has two parts and both must be met.",
+        "ref": "FCL.940.SFI(a)(1)"
+      },
+      {
+        "n": 17,
+        "tag": "UK and EASA",
+        "part": 1,
+        "q": "Do FSTD hours spent examining count towards the SFI 50 hours?",
+        "o": [
+          "No, instruction only",
+          "Yes",
+          "Only half of them"
+        ],
+        "a": 1,
+        "why": "The rule counts hours as instructors or examiners in FSTDs.",
+        "ref": "FCL.940.SFI(a)(1)"
+      },
+      {
+        "n": 18,
+        "tag": "UK and EASA",
+        "part": 1,
+        "q": "An SFI has 80 hours (25 recent) and refresher training, but no FFS proficiency check for the type. Revalidate?",
+        "o": [
+          "No, the proficiency check is an additional requirement",
+          "Yes, 2 of 3 are met",
+          "Yes, if the SFI no longer flies"
+        ],
+        "a": 0,
+        "why": "Two of three is not enough without the FFS proficiency check for each type held.",
+        "ref": "FCL.940.SFI(b)"
+      },
+      {
+        "n": 19,
+        "tag": "UK and EASA",
+        "part": 1,
+        "q": "How many events must an examiner conduct to revalidate?",
+        "o": [
+          "6 before the expiry date",
+          "6 in the last 12 months",
+          "2 in each year, with no total"
+        ],
+        "a": 0,
+        "why": "Six tests, checks, AoCs or EBT evaluation phases before expiry. The 12-month limit applies to other items.",
+        "ref": "FCL.1025(b)(1)"
+      },
+      {
+        "n": 20,
+        "tag": "UK and EASA",
+        "part": 1,
+        "q": "TRE expires 31 August 2028. Refresher course completed 20 August 2027. Does it count?",
+        "o": [
+          "Yes, it is only a few days early",
+          "Yes, it is within the validity period",
+          "No, it had to be on or after 1 September 2027"
+        ],
+        "a": 2,
+        "why": "The refresher must be in the 12 months immediately before expiry.",
+        "ref": "FCL.1025(b)(2)"
+      },
+      {
+        "n": 21,
+        "tag": "UK",
+        "part": 1,
+        "q": "You conducted four checks, each with two candidates. How many UK examiner events is that?",
+        "o": [
+          "8",
+          "4",
+          "6"
+        ],
+        "a": 1,
+        "why": "A check of two pilots counts as one event. You are 2 short of 6.",
+        "ref": "Doc 24(A) 10.1(a)"
+      },
+      {
+        "n": 22,
+        "tag": "UK",
+        "part": 1,
+        "q": "UK TRE expires 31 August 2028. You pass the examiner AoC on 10 October 2027 and meet everything else. New expiry?",
+        "o": [
+          "31 October 2030",
+          "31 August 2031",
+          "10 October 2030"
+        ],
+        "a": 1,
+        "why": "Done in the last 12 months, the new 3 years runs from the current expiry.",
+        "ref": "Doc 24(A) 10.2"
+      },
+      {
+        "n": 23,
+        "tag": "UK and EASA",
+        "part": 2,
+        "q": "What route sectors does TRI(A) renewal need?",
+        "o": [
+          "30 on type, no more than 15 in an FFS",
+          "15 route sectors on type, every one of which may be flown in an FFS",
+          "None, provided that an AoC is passed in an FFS"
+        ],
+        "a": 0,
+        "why": "30 sectors with take-offs and landings, plus AoC and ATO refresher, all in the 12 months before applying.",
+        "ref": "FCL.940.TRI(b)"
+      },
+      {
+        "n": 24,
+        "tag": "UK and EASA",
+        "part": 2,
+        "q": "What does SFI renewal need in the 12 months before application?",
+        "o": [
+          "Refresher training, AoC and the type skill test on an FSTD",
+          "30 route sectors on type, refresher training and an AoC",
+          "50 FSTD hours as instructor and refresher training"
+        ],
+        "a": 0,
+        "why": "All three. No aircraft sectors.",
+        "ref": "FCL.940.SFI(e)"
+      },
+      {
+        "n": 25,
+        "tag": "UK and EASA",
+        "part": 2,
+        "q": "Your examiner certificate has expired. What does the rule require in the 12 months before you apply to renew?",
+        "o": [
+          "Six examining events and a refresher course",
+          "Refresher course and examiner AoC",
+          "A new initial course and 50 instruction hours"
+        ],
+        "a": 1,
+        "why": "Renewal does not need the six events. You still need the instructor certificate before you examine.",
+        "ref": "FCL.1025(c), (d); FCL.1000(a)(1)"
+      },
+      {
+        "n": 26,
+        "tag": "UK",
+        "part": 2,
+        "q": "Your UK examiner certificate had expired. You pass the renewal examiner AoC on 15 March 2027. When does the new certificate expire?",
+        "o": [
+          "31 March 2030",
+          "15 March 2030",
+          "31 March 2028"
+        ],
+        "a": 0,
+        "why": "Three years from the AoC date, valid to the end of the month.",
+        "ref": "Doc 24(A) 9.2, 11.1"
+      },
+      {
+        "n": 27,
+        "tag": "UK and EASA",
+        "part": 2,
+        "q": "Which recent experience can an SFI(A) applicant use if not flying as a pilot?",
+        "o": [
+          "None: the sectors must be flown as pilot",
+          "50 hours of classroom instruction",
+          "3 route sectors as observer, or 2 LOFT sessions"
+        ],
+        "a": 2,
+        "why": "In the 12 months before applying: 3 route sectors or 2 qualifying LOFT sessions, as pilot or observer.",
+        "ref": "FCL.915.SFI(c)(2)"
+      },
+      {
+        "n": 28,
+        "tag": "UK and EASA",
+        "part": 2,
+        "q": "You hold a TRI for the type and apply for an SFI. What course credit do you get?",
+        "o": [
+          "Teaching and learning only",
+          "None",
+          "Full credit for the SFI course"
+        ],
+        "a": 2,
+        "why": "Full course credit. The prerequisites and the AoC still apply.",
+        "ref": "FCL.930.SFI(b)(1); FCL.915.SFI; FCL.935"
+      },
+      {
+        "n": 29,
+        "tag": "EASA",
+        "part": 2,
+        "q": "Your only TRI has expired and you never held an SFI. What SFI course credit can you safely rely on?",
+        "o": [
+          "Full credit, because the rule does not mention validity",
+          "Only teaching and learning is clearly given: confirm anything more in writing",
+          "No course credit of any kind"
+        ],
+        "a": 1,
+        "why": "(b)(1) says holds and does not say valid. (b)(2) says holds or has held and credits teaching and learning only. Full credit for an expired TRI is unresolved.",
+        "ref": "FCL.930.SFI(b)"
+      },
+      {
+        "n": 30,
+        "tag": "UK and EASA",
+        "part": 2,
+        "q": "For initial SFI(A) issue, how recent must the type rating proficiency check for issue be?",
+        "o": [
+          "Within the 12 months before application",
+          "Within 3 years",
+          "Any time, if the type rating was once held"
+        ],
+        "a": 0,
+        "why": "It must be in an FFS, within the 12 months before applying, even for a TRI holder.",
+        "ref": "FCL.915.SFI(b)"
+      },
+      {
+        "n": 31,
+        "tag": "UK and EASA",
+        "part": 2,
+        "q": "What recent instruction does an initial SFE(A) applicant need?",
+        "o": [
+          "25 h aircraft instruction on any type",
+          "50 h synthetic instruction as TRI or SFI on the type",
+          "None if already a TRE"
+        ],
+        "a": 1,
+        "why": "50 hours of synthetic instruction on the applicable type, plus an SFI certificate for it.",
+        "ref": "FCL.1010.SFE(a)"
+      },
+      {
+        "n": 32,
+        "tag": "UK and EASA",
+        "part": 3,
+        "q": "Your SFI lapsed last month. Your SFE is in date and you have all six events. May you conduct a proficiency check on the SFE?",
+        "o": [
+          "No, an examiner must also hold the privilege to instruct",
+          "Yes, the SFE certificate stands on its own until it expires",
+          "Yes, but only until the next examiner refresher course"
+        ],
+        "a": 0,
+        "why": "No instructor privilege, no examining. Revalidation also needs continued compliance with the examiner conditions.",
+        "ref": "FCL.1000(a)(1); FCL.1025(d); UK Doc 24(A) 9.3"
+      },
+      {
+        "n": 33,
+        "tag": "UK and EASA",
+        "part": 3,
+        "q": "Your SFE has lapsed. Your SFI is in date. What happens to the SFI?",
+        "o": [
+          "It lapses too",
+          "It is suspended until the SFE is renewed",
+          "It is unaffected"
+        ],
+        "a": 2,
+        "why": "The SFE depends on the SFI, not the other way round.",
+        "ref": "FCL.940; FCL.1010.SFE"
+      },
+      {
+        "n": 34,
+        "tag": "UK and EASA",
+        "part": 3,
+        "q": "Your type rating has expired but your TRI certificate is in date. May you instruct on that type in the aircraft?",
+        "o": [
+          "Yes, until the TRI expires",
+          "Yes, from the right-hand seat only",
+          "No"
+        ],
+        "a": 2,
+        "why": "Aircraft instruction needs the rating and the right to act as PIC. The TRI certificate keeps its own expiry date.",
+        "ref": "FCL.915(b); FCL.940"
+      },
+      {
+        "n": 35,
+        "tag": "UK",
+        "part": 3,
+        "q": "A UK LPC candidate has a valid licence but an expired medical. What can happen?",
+        "o": [
+          "No check is allowed",
+          "The check may be done in a simulator and revalidation signed, but privileges wait for the medical",
+          "The check may be done in the aircraft"
+        ],
+        "a": 1,
+        "why": "Simulator only. The rating cannot be used until the medical is valid.",
+        "ref": "Doc 24(A) A1.14.3"
+      },
+      {
+        "n": 36,
+        "tag": "UK",
+        "part": 3,
+        "q": "A UK TRE loses the Class 1 medical. May FFS testing simply continue on the TRE?",
+        "o": [
+          "Yes, FFS testing needs no medical and no further action",
+          "Yes, but only until the type rating or the TRE certificate expires",
+          "Only with SFI and SFE applied for, CAA acceptance and other conditions"
+        ],
+        "a": 2,
+        "why": "Temporary certificates and several conditions apply.",
+        "ref": "Doc 24(A) 9.5.1"
+      },
+      {
+        "n": 37,
+        "tag": "UK",
+        "part": 3,
+        "q": "Medical returned. Your SFI and SFE are in date, but the TRI and TRE expired while you were grounded. What is true?",
+        "o": [
+          "TRI and TRE privileges return only if their own validity requirements are met",
+          "The TRI and TRE revive automatically on the day the medical is issued",
+          "The valid SFI and SFE convert back into a TRI and TRE on application"
+        ],
+        "a": 0,
+        "why": "Each returns only if its validity requirements are met. An expired TRI needs renewal, including 30 route sectors with at least 15 in the aircraft.",
+        "ref": "Doc 24(A) 9.5.2; FCL.940.TRI(b)"
+      },
+      {
+        "n": 38,
+        "tag": "UK and EASA",
+        "part": 3,
+        "q": "An SFI holds two types and passes the revalidation AoC on one of them. What about the proficiency checks?",
+        "o": [
+          "The one AoC covers the other type, so no further check is needed",
+          "An FFS proficiency check is still needed for each type held",
+          "Only the type with the most instruction hours needs a check"
+        ],
+        "a": 1,
+        "why": "The AoC carries across types in the same category unless the OSD says otherwise. The FFS proficiency check requirement is for each type held.",
+        "ref": "FCL.940.SFI(b), (d)"
+      },
+      {
+        "n": 39,
+        "tag": "Ireland, IAA",
+        "part": 3,
+        "q": "On an Irish licence you hold a TRE and lose your medical. Until when does the IAA say the inherent SFI/SFE privileges last?",
+        "o": [
+          "Until the TRE expiry, whatever the type rating",
+          "For 12 months",
+          "Until the type rating or the TRI/TRE expires, whichever comes first"
+        ],
+        "a": 2,
+        "why": "The earlier date ends it. To hold actual SFI and SFE certificates you must meet the prerequisites and pass the assessments.",
+        "ref": "IAA Flight Examiners FAQ",
+        "url": "https://www.iaa.ie/personnel-licensing/flight-examiners/faq's"
+      },
+      {
+        "n": 40,
+        "tag": "Norway",
+        "part": 3,
+        "q": "In Norway, a TRI with no valid medical wants to revalidate the TRI certificate. What does the CAA Norway handbook say?",
+        "o": [
+          "A valid medical is needed",
+          "A medical is not needed if it is done in a simulator",
+          "Refresher training removes the need"
+        ],
+        "a": 0,
+        "why": "Simulator privileges may continue while rating and certificate are valid, but revalidation needs a medical. Otherwise apply for SFI/SFE.",
+        "ref": "CAA Norway Flight Examiner Handbook v2.0 4.5.6",
+        "url": "https://www.luftfartstilsynet.no/globalassets/dokumenter/kontrollanter/flight-examiner-handbook_v02_2024.pdf"
+      },
+      {
+        "n": 41,
+        "tag": "UK and EASA",
+        "part": 3,
+        "q": "You are an SFE with the (a)(5) privilege. Whose assessment of competence may you conduct?",
+        "o": [
+          "TRI and SFI applicants",
+          "SFI applicants only",
+          "TRI applicants, in an FFS only"
+        ],
+        "a": 1,
+        "why": "An SFE may assess SFIs only. A TRE with (a)(5) may assess TRIs and SFIs.",
+        "ref": "FCL.1005.SFE(a)(5); FCL.1005.TRE(a)(5); Doc 24(A) A10.1.3"
+      },
+      {
+        "n": 42,
+        "tag": "UK",
+        "part": 3,
+        "q": "In the UK, which can be done as one assessment?",
+        "o": [
+          "An instructor AoC and an examiner AoC",
+          "TRE and SFE examiner revalidation, if the TRE is FFS only",
+          "TRE and FE revalidation"
+        ],
+        "a": 1,
+        "why": "Combined TRE/SFE is allowed if the TRE is FFS only. An instructor AoC may not be combined with an examiner AoC.",
+        "ref": "Doc 24(A) 10.7, A10.3(a)"
+      },
+      {
+        "n": 43,
+        "tag": "EASA",
+        "part": 3,
+        "q": "You instructed IR revalidation as a TRI, then your IR lapsed. May you continue that IR instruction as TRI?",
+        "o": [
+          "No, a valid IR is needed",
+          "Yes, having held an IR is enough",
+          "Yes, in an FSTD"
+        ],
+        "a": 0,
+        "why": "The TRI rule asks for a valid IR. The SFI rule is worded differently: hold or have held.",
+        "ref": "FCL.905.TRI(a)(1); FCL.905.SFI(a)"
+      },
+      {
+        "n": 44,
+        "tag": "UK and EASA",
+        "part": 3,
+        "q": "No medical, and your TRI expires in 6 weeks. You plan to apply for an SFI(A) with full course credit. What else must be in place when you apply?",
+        "o": [
+          "Nothing more, because a TRI certificate converts directly into an SFI",
+          "30 route sectors on type in 12 months and a valid Class 1 medical certificate",
+          "An FFS check for type issue and 3 route sectors or 2 LOFT sessions, all in 12 months, plus 1,500 h and an AoC"
+        ],
+        "a": 2,
+        "why": "Course credit does not remove the prerequisites or the assessment. The full credit rests on holding the TRI.",
+        "ref": "FCL.915.SFI; FCL.930.SFI(b)(1); FCL.935(a)"
+      },
+      {
+        "n": 45,
+        "tag": "UK and EASA",
+        "part": 3,
+        "q": "SFI and SFE both expire on 31 August. All SFE items are done. For the SFI you have the SFI refresher, the FFS proficiency check and 30 FSTD hours, but no AoC. Where do you stand?",
+        "o": [
+          "Both can be revalidated, because the examining events also cover the SFI",
+          "The SFI is not yet met, and without a valid SFI you cannot examine on the SFE",
+          "Revalidating the SFE revalidates the SFI automatically for another three years"
+        ],
+        "a": 1,
+        "why": "Only 1 of 3 SFI items is met. A second is needed before expiry, and one of the two must be the AoC if the last revalidation had none.",
+        "ref": "FCL.940.SFI(a), (c); FCL.1000(a)(1); FCL.1025(d)"
+      },
+      {
+        "n": 46,
+        "tag": "UK and EASA",
+        "part": 3,
+        "q": "Your SFI revalidation is met, but you will have only four examiner events when the SFE expires. What follows?",
+        "o": [
+          "The SFI can be revalidated. A lapsed SFE later needs the refresher course and examiner AoC",
+          "Both certificates lapse, and both must then be renewed together",
+          "The SFE can still be revalidated if the examiner refresher course is done in time"
+        ],
+        "a": 0,
+        "why": "Six events are a revalidation condition. Renewal does not need them.",
+        "ref": "FCL.1025(b), (c)"
+      },
+      {
+        "n": 47,
+        "tag": "UK",
+        "part": 3,
+        "q": "UK TRE with aircraft privileges, first gained by an AoC in the aircraft. May they be revalidated in an FFS?",
+        "o": [
+          "No, aircraft privileges can only ever be revalidated in the aircraft",
+          "Yes, any simulator AoC revalidates aircraft privileges with nothing added",
+          "Yes, if the AoC includes an in-seat exercise simulating aircraft examining"
+        ],
+        "a": 2,
+        "why": "Both conditions matter: an initial AoC in the aircraft, and the in-seat exercise.",
+        "ref": "Doc 24(A) 10.10"
+      },
+      {
+        "n": 48,
+        "tag": "UK and EASA",
+        "part": 4,
+        "q": "Your Class 1 expires while your TRI certificate is within its validity. What happens to the certificate itself?",
+        "o": [
+          "It keeps its own expiry date, although use of it may be restricted",
+          "It is cancelled on the same day as the medical",
+          "It converts into an SFI certificate until the medical returns"
+        ],
+        "a": 0,
+        "why": "A certificate being in date and being usable are separate questions.",
+        "ref": "FCL.940; MED.A.020"
+      },
+      {
+        "n": 49,
+        "tag": "UK and EASA",
+        "part": 4,
+        "q": "You know your fitness has dropped in a way that might make you unable to instruct safely. What does MED.A.020 cover?",
+        "o": [
+          "Only flying: instructor certificates are outside it",
+          "Only privileges exercised in the aircraft",
+          "Your licence and the related ratings and certificates"
+        ],
+        "a": 2,
+        "why": "The rule names the licence and related ratings and certificates. Whether your condition affects safe instruction is a medical question: seek advice.",
+        "ref": "MED.A.020(a)"
+      },
+      {
+        "n": 50,
+        "tag": "UK and EASA",
+        "part": 4,
+        "q": "Must the authority formally act before MED.A.020(a) stops you using your privileges?",
+        "o": [
+          "Yes, only suspension or revocation stops you",
+          "No, it applies while you are aware of such a decrease in fitness",
+          "Yes, an AME must first withdraw the certificate"
+        ],
+        "a": 1,
+        "why": "The duty is on the holder. No formal step is named.",
+        "ref": "MED.A.020(a)"
+      },
+      {
+        "n": 51,
+        "tag": "UK and EASA",
+        "part": 4,
+        "q": "What does MED.A.046 say about handing back a medical certificate?",
+        "o": [
+          "Revoked: return immediately. Suspended: return if the authority asks",
+          "Both must be returned only at the next examination",
+          "Neither is ever returned; the AME records the change"
+        ],
+        "a": 0,
+        "why": "The licensing authority may suspend or revoke, and the return rule differs.",
+        "ref": "MED.A.046"
+      },
+      {
+        "n": 52,
+        "tag": "UK and EASA",
+        "part": 4,
+        "q": "Your medical certificate is revoked. What does MED.A.046 itself say happens to your TRI certificate?",
+        "o": [
+          "It is revoked at the same time",
+          "It says nothing about it; any action on it is separate",
+          "It is suspended for 12 months"
+        ],
+        "a": 1,
+        "why": "MED.A.046 deals with the medical certificate only. Check what other action the authority has taken.",
+        "ref": "MED.A.046"
+      },
+      {
+        "n": 53,
+        "tag": "UK and EASA",
+        "part": 4,
+        "q": "Does FCL.940.TRI list a medical certificate as a TRI(A) revalidation requirement?",
+        "o": [
+          "Yes, a valid Class 1 is one of the listed items",
+          "Yes, but only for an FSTD revalidation",
+          "No, but MED.A.020 and authority procedures can still stand in the way"
+        ],
+        "a": 2,
+        "why": "Not being listed in one rule does not settle the question.",
+        "ref": "FCL.940.TRI(a); MED.A.020"
+      },
+      {
+        "n": 54,
+        "tag": "UK and EASA",
+        "part": 4,
+        "q": "Your medical is formally revoked and your TRI is in date. Does the regulation text expressly say whether you may revalidate the TRI?",
+        "o": [
+          "No: get the issuing authority's answer in writing",
+          "Yes: it expressly allows it in an FFS",
+          "Yes: it expressly forbids it in all cases"
+        ],
+        "a": 0,
+        "why": "Some authorities publish their own position. Do not carry one authority's answer to another.",
+        "ref": "FCL.940.TRI; MED.A.046"
+      },
+      {
+        "n": 55,
+        "tag": "UK",
+        "part": 4,
+        "q": "Which medical states does the CAA guidance on a simulator LPC name?",
+        "o": [
+          "Expired, missing or suspended",
+          "Expired, missing, suspended or revoked",
+          "Revoked only"
+        ],
+        "a": 0,
+        "why": "Revoked is not mentioned. Do not assume the guidance covers it.",
+        "ref": "Doc 24(A) A1.14.3"
+      },
+      {
+        "n": 56,
+        "tag": "UK",
+        "part": 4,
+        "q": "What must a candidate still hold for that simulator LPC with no valid medical?",
+        "o": [
+          "A valid instructor certificate",
+          "A separate SFI certificate",
+          "A valid licence"
+        ],
+        "a": 2,
+        "why": "The guidance starts from a candidate with a valid licence. Where the medical is suspended, fitness for the check should be confirmed.",
+        "ref": "Doc 24(A) A1.14.3"
+      },
+      {
+        "n": 57,
+        "tag": "UK",
+        "part": 4,
+        "q": "A UK examiner's medical fitness changes in a way that may affect certificate privileges. What does the CAA require?",
+        "o": [
+          "Tell the CAA at the next revalidation",
+          "Notify examiners@caa.co.uk immediately",
+          "Nothing, if all testing is in an FFS"
+        ],
+        "a": 1,
+        "why": "The duty to notify sits with the examiner.",
+        "ref": "Doc 24(A) 13.1.4"
+      },
+      {
+        "n": 58,
+        "tag": "UK",
+        "part": 4,
+        "q": "What medical does the CAA say a TRE shall hold?",
+        "o": [
+          "None",
+          "A valid Class 1",
+          "A Class 2"
+        ],
+        "a": 1,
+        "why": "A TRE shall hold a valid Part-MED Class 1.",
+        "ref": "Doc 24(A) 7.3"
+      },
+      {
+        "n": 59,
+        "tag": "UK and EASA",
+        "part": 4,
+        "q": "Your medical is on an EASA licence. Can you rely on the UK CAA rule for moving from TRE to SFE after losing a Class 1?",
+        "o": [
+          "Yes, every authority applies it",
+          "Yes, but only for simulator work",
+          "No, it is UK CAA policy: ask your issuing authority"
+        ],
+        "a": 2,
+        "why": "Doc 24(A) is a UK CAA document.",
+        "ref": "Doc 24(A) 9.5"
+      },
+      {
+        "n": 60,
+        "tag": "Norway",
+        "part": 4,
+        "q": "A Norwegian-licensed TRI loses the medical. When does the handbook allow simulator work to continue?",
+        "o": [
+          "While the TRI is valid, even if the type rating has expired",
+          "While both the type rating and the TRI certificate are valid",
+          "Only once an SFI has been issued"
+        ],
+        "a": 1,
+        "why": "Revalidation and renewal need a medical; otherwise apply for SFI.",
+        "ref": "CAA Norway Flight Examiner Handbook v2.0, 4.5.6",
+        "url": "https://www.luftfartstilsynet.no/globalassets/dokumenter/kontrollanter/flight-examiner-handbook_v02_2024.pdf"
+      },
+      {
+        "n": 61,
+        "tag": "Ireland, IAA",
+        "part": 4,
+        "q": "What does the IAA say about a medical for a test, check or assessment of competence?",
+        "o": [
+          "Needed unless the IAA authorises otherwise in writing, with SFI and SFE excepted",
+          "Never needed in a simulator",
+          "Needed for every candidate, including SFI and SFE"
+        ],
+        "a": 0,
+        "why": "Get the written authorisation before the booking, not after.",
+        "ref": "IAA PLAM 004 Rev 02, 5.1"
+      },
+      {
+        "n": 62,
+        "tag": "UK and EASA",
+        "part": 4,
+        "q": "Your TRI certificate expires and you never held an SFI. What do you now hold for synthetic instruction as SFI?",
+        "o": [
+          "An SFI, automatically, for the rest of the three years",
+          "A lapsed SFI that only needs renewal",
+          "No SFI: getting one is an initial issue"
+        ],
+        "a": 2,
+        "why": "A TRI does not turn into an SFI.",
+        "ref": "FCL.915.SFI; FCL.930.SFI"
+      },
+      {
+        "n": 63,
+        "tag": "UK and EASA",
+        "part": 4,
+        "q": "You hold a valid TRI and a valid SFI. The TRI expires. What happens to the SFI?",
+        "o": [
+          "It remains valid on its own date, subject to its own conditions",
+          "It expires with the TRI",
+          "It is limited to six more months"
+        ],
+        "a": 0,
+        "why": "The SFI has its own validity and conditions. This is why holding it protects you.",
+        "ref": "FCL.940; FCL.940.SFI"
+      },
+      {
+        "n": 64,
+        "tag": "UK",
+        "part": 4,
+        "q": "How is the UK full course credit for SFI worded for a TRI holder?",
+        "o": [
+          "It names anyone who has ever held a TRI",
+          "It names a person who holds a TRI for the type, without saying whether an expired one counts",
+          "It gives no course credit to a TRI holder"
+        ],
+        "a": 1,
+        "why": "Apply while the TRI is valid. Otherwise get written confirmation first.",
+        "ref": "UK FCL.930.SFI(b)"
+      },
+      {
+        "n": 65,
+        "tag": "UK and EASA",
+        "part": 5,
+        "q": "You have not instructed at all in the last 12 months. Can a TRI(A) still be revalidated, medical questions aside?",
+        "o": [
+          "No: an instructional session is compulsory",
+          "Yes: refresher training and an AoC are two of the three",
+          "No: only renewal is possible"
+        ],
+        "a": 1,
+        "why": "The AoC and refresher must still fall in the last 12 months.",
+        "ref": "FCL.940.TRI(a)(1)"
+      },
+      {
+        "n": 66,
+        "tag": "UK and EASA",
+        "part": 5,
+        "q": "You have no FSTD hours as SFI. You have the refresher, the AoC and the FFS proficiency check. Can the SFI be revalidated?",
+        "o": [
+          "No: 50 hours are always required",
+          "No: 15 recent hours are always required",
+          "Yes: two of the three items are met, plus the check"
+        ],
+        "a": 2,
+        "why": "The hours are one option, not a minimum for everyone.",
+        "ref": "FCL.940.SFI(a), (b)"
+      },
+      {
+        "n": 67,
+        "tag": "UK and EASA",
+        "part": 5,
+        "q": "Your simulator-only TRI(A) has expired. Does the renewal rule give you a lower route-sector figure?",
+        "o": [
+          "Yes: all 30 may be flown in an FFS",
+          "No: 30 sectors, with no more than 15 in an FFS",
+          "Yes: no sectors are needed"
+        ],
+        "a": 1,
+        "why": "No simulator-only exemption is written in the rule. The UK 2017 notice shows no lower figure either.",
+        "ref": "FCL.940.TRI(b); IN-2017/022 4.1"
+      },
+      {
+        "n": 68,
+        "tag": "EASA",
+        "part": 5,
+        "q": "Who decides how much refresher training you need to renew a lapsed TRI or SFI?",
+        "o": [
+          "The ATO, after assessing you case by case",
+          "It is always a 6 hour seminar",
+          "The applicant"
+        ],
+        "a": 0,
+        "why": "The ATO weighs experience, time since expiry and training needs.",
+        "ref": "AMC1 FCL.940.TRI(b)"
+      },
+      {
+        "n": 69,
+        "tag": "EASA",
+        "part": 5,
+        "q": "Your TRI is restricted to FSTD instruction. What removes that restriction?",
+        "o": [
+          "Completing refresher training",
+          "An assessment of competence in the aircraft",
+          "50 hours of FSTD instruction"
+        ],
+        "a": 1,
+        "why": "The restriction goes with an AoC in the aircraft.",
+        "ref": "FCL.910.TRI(a)"
+      },
+      {
+        "n": 70,
+        "tag": "UK and EASA",
+        "part": 5,
+        "q": "What recent flying does an initial TRI(A) multi-pilot applicant need on the type?",
+        "o": [
+          "3 route sectors, as pilot or observer, in 12 months",
+          "None if 1,500 hours are held",
+          "30 route sectors in 12 months, up to 15 in an FFS"
+        ],
+        "a": 2,
+        "why": "As PIC or co-pilot, with take-offs and landings. The 1,500 hours are also needed.",
+        "ref": "FCL.915.TRI(b)"
+      },
+      {
+        "n": 71,
+        "tag": "UK",
+        "part": 5,
+        "q": "Your examiner revalidation AoC is flown in the simulator. What happens to aircraft examining privileges, with no earlier aircraft AoC?",
+        "o": [
+          "Privileges are restricted to the simulator",
+          "Aircraft privileges are added automatically",
+          "Nothing changes"
+        ],
+        "a": 0,
+        "why": "The restriction is lifted by an examiner AoC in the aircraft.",
+        "ref": "Doc 24(A) 10.9"
+      },
+      {
+        "n": 72,
+        "tag": "UK and EASA",
+        "part": 5,
+        "q": "An SFE combines an IR check with a type rating check. What must the SFE have done?",
+        "o": [
+          "Passed a proficiency check on the type including the IR within the last year",
+          "Held an IR at some time",
+          "Flown 3 route sectors in the last 90 days"
+        ],
+        "a": 0,
+        "why": "The condition is part of the SFE privilege.",
+        "ref": "FCL.1005.SFE(a)(2)"
+      },
+      {
+        "n": 73,
+        "tag": "UK and EASA",
+        "part": 5,
+        "q": "What multi-pilot experience does an initial TRE(A) applicant need?",
+        "o": [
+          "1,000 hours, including 100 as PIC",
+          "1,500 hours, with no PIC figure",
+          "1,500 hours, including 500 as PIC"
+        ],
+        "a": 2,
+        "why": "At least 500 of the 1,500 hours must be as PIC.",
+        "ref": "FCL.1010.TRE(a)(1)"
+      }
+    ]
+  }
 }
