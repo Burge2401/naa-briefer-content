@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "2026-11-30v",
+  "contentVersion": "2026-11-30w",
   "checkedDate": "2026-11-30",
   "eddIssue": "2026/Q4",
   "atEasa": "**No autothrottle rule.** The raw-data ILS is “manually, without flight director” only; brief your policy and note it on the form. Manual flight (3.1): no autopilot, no autothrust. EASA FEM Module 5.1 (V2021.1) gives no autothrust rule for items 3.8.3.1, 3.8.3.4 or 4.4, and does not say what to do if autothrust engages in a go-around.",
@@ -2781,8 +2781,8 @@
       ],
       "forms": [
         {
-          "title": "The forms can be obtained from the LBA homepage in English or German language.",
-          "url": ""
+          "title": "LBA examiner report forms for aeroplanes in English (the multi-pilot report is form 120, \"TR MPA and SP complex HPA / ATPL / MPL\", last updated 08.09.2025 on the page)",
+          "url": "https://www.lba.de/DE/Luftfahrtpersonal/Pruefer/Formulare/03_01_01_Tab_Flugzeuge_E.html"
         },
         {
           "title": "Test Notification (form named in 4.3.1; link text not printed)",
@@ -7981,6 +7981,10 @@
         {
           "title": "Examiner support information",
           "url": "https://www.seguridadaerea.gob.es/es/ambitos/formacion-y-examenes/examenes-de-piloto/examinadores-de-vuelo"
+        },
+        {
+          "title": "AESA multi-pilot ATPL/MPL/type rating training, skill test and proficiency check form LIC-PVLO-P01-F10E (Ed 02)",
+          "url": "https://www.seguridadaerea.gob.es/sites/default/files/LIC-PVLO-P01-F10E_Ed_02.pdf"
         }
       ],
       "note": "AoC columns are read from a flattened PDF table. Check EDD §4.1 before relying on them."
