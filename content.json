@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "2026-11-30s",
+  "contentVersion": "2026-11-30t",
   "checkedDate": "2026-11-30",
   "eddIssue": "2026/Q4",
   "atEasa": "**No autothrottle rule.** The raw-data ILS is “manually, without flight director” only; brief your policy and note it on the form. Manual flight (3.1): no autopilot, no autothrust. EASA FEM Module 5.1 (V2021.1) gives no autothrust rule for items 3.8.3.1, 3.8.3.4 or 4.4, and does not say what to do if autothrust engages in a go-around.",
@@ -1344,6 +1344,62 @@
             {
               "text": "EXAMINER'S NOTE (not the authority's wording): Denmark's text for the one-engine-inoperative ILS (3.8.3.4) and the go-around (4.4) says \"Manually\" / \"Manual\", which implies manual thrust. The raw-data ILS (3.8.3.1) is quoted as \"Manually, without flight director\". How this applies to the autothrottle is the examiner's judgement.",
               "ref": "Examiner's interpretation, added 17 Nov 2026 at the examiner's request; not a quotation"
+            },
+            {
+              "text": "▸ GENERAL (Denmark): “The test shall be conducted according to the guidelines from EASA FEM (Flight Examiner Manual).” “Observe: You are NOT allowed to disclose the order of test-items to the pilots during the briefing.” “The LOE (Line-Oriented Evaluation) shall, if possible, be conducted in real time, while speed adjustments and repositioning are allowed during the maneuver phase if necessary. However - consider the pilot’s situational awareness.”",
+              "ref": "Trafikstyrelsen, Guidelines for examiners in FSTDs, Version 17: 26.10.2026, read 30 Nov 2026"
+            },
+            {
+              "text": "▸ WEATHER (Denmark): “Normally – the prefixed weather buttons shall be relied upon – so if CAT 1 – just select CAT 1.” If needed to obtain visual reference: “IMC Takeoff: Set ILS CAT 1 weather -> 200ft / 550m”; “3D approach: Minima + 100ft”; “2D approach: Minima +100ft, visibility as required to see runway/ approach lights at minima.”; “CAT II/III: Set to minima.”",
+              "ref": "Trafikstyrelsen, Guidelines for examiners in FSTDs, Version 17: 26.10.2026, read 30 Nov 2026"
+            },
+            {
+              "text": "▸ FINAL VECTOR (Denmark): “The final vector shall enable the aircraft to intercept the final approach track at an angle preferably 30 degrees (max 45 degrees). The vectors shall also enable the aircraft to be established on the final approach track in level flight for 2.0 - 5.0 NM prior to intercepting the ILS glide path or specified RNP / FDP / NPA vertical angle.”",
+              "ref": "Trafikstyrelsen, Guidelines for examiners in FSTDs, Version 17: 26.10.2026, read 30 Nov 2026"
+            },
+            {
+              "text": "▸ 2D AND 3D APPROACHES (Denmark): “PBN approach is required!   (e.g. as 2D to LNAV minima flown in NAV/FPA on an Airbus)”",
+              "ref": "Trafikstyrelsen, Guidelines for examiners in FSTDs, Version 17: 26.10.2026, read 30 Nov 2026"
+            },
+            {
+              "text": "▸ SIMULATOR AND HEADSET (Denmark): “Only level C and D simulators are approved for SKT (Skill Test) and LPCs (License Proficiency Checks). Remember that the use of headsets is mandatory during tests and checks.”",
+              "ref": "Trafikstyrelsen, Guidelines for examiners in FSTDs, Version 17: 26.10.2026, read 30 Nov 2026"
+            },
+            {
+              "text": "▸ RECORDING (Denmark): “Recording of any part of the briefing, oral examination, skill test, LPC, simulator session or debriefing by applicants/candidates is not permitted unless this has been clearly agreed in advance by all involved parties.” “If recording equipment is observed, or if there is reasonable doubt that recording is taking place, the examiner shall stop the briefing/test/session until the matter has been clarified.” The examiner may take photos of the IOS screen or use the simulator print function “when this is necessary for documentation, assessment support or debriefing purposes.”",
+              "ref": "Trafikstyrelsen, Guidelines for examiners in FSTDs, Version 17: 26.10.2026, read 30 Nov 2026"
+            },
+            {
+              "text": "▸ LOE (Denmark): “LOE is not mandatory during LPC – but one LOE per CMDR is recommended by TS. LOE not mandatory during a TR SKT – but one LOE per CMDR is recommended by TS. LOE mandatory during an ATPL SKT.”",
+              "ref": "Trafikstyrelsen, Guidelines for examiners in FSTDs, Version 17: 26.10.2026, read 30 Nov 2026"
+            },
+            {
+              "text": "▸ PF AND PM (Denmark), table: Proficiency check: PF yes, PM N/A. Type rating: PF yes, PM yes (for example the 3.4 and 3.6 items). ATPL skill test: PF yes, PM yes (for example the 3.4 and 3.6 items).",
+              "ref": "Trafikstyrelsen, Guidelines for examiners in FSTDs, Version 17: 26.10.2026, read 30 Nov 2026"
+            },
+            {
+              "text": "▸ START POSITION, ITEM 1.4 (Denmark): “During LST: Scenario must start at Gate, engine(s) must OFF. During PC: Scenario may start at Holding Point, engine(s) must OFF.”",
+              "ref": "Trafikstyrelsen, Guidelines for examiners in FSTDs, Version 17: 26.10.2026, read 30 Nov 2026"
+            },
+            {
+              "text": "▸ ITEM 2.3 CROSSWIND (Denmark): “X-WIND: 75% of max cross wind for the aircraft type for given condition (braking action) – example: max demonstrated crosswind for takeoff and landing is 30 knots on a dry runway – set crosswind to 22 knots – shall as minimum be used to sign of this item.” Revision list: “75% is only needed to sign of item 2.3 – not on all other takeoff/landings.”",
+              "ref": "Trafikstyrelsen, Guidelines for examiners in FSTDs, Version 17: 26.10.2026, read 30 Nov 2026"
+            },
+            {
+              "text": "▸ ITEMS 2.5.2 AND 2.6 (Denmark): 2.5.2: “Flow as PF – shall give asymmetry.” 2.6: “Runway status must be considered when assessing the outcome. For example, a poor braking action (BA) with low speed may warrant a rejected takeoff (RTO), while a good BA (dry) recommends a high-speed RTO. Runway excursions are not acceptable.”",
+              "ref": "Trafikstyrelsen, Guidelines for examiners in FSTDs, Version 17: 26.10.2026, read 30 Nov 2026"
+            },
+            {
+              "text": "▸ ITEMS 3.4.10, 3.4.14, 3.6.5 (Denmark): 3.4.10 GPWS: “May be flown as PM – but TS strongly recommend it shall be flown as PF!” 3.4.14 APU: “An APU start, e.g., due engine failure (and then single generator) is sufficient to mark this item as checked.” 3.6.5 Windshear: “May be flown as PM – but TS strongly recommend it shall be flown as PF! Normally Medium intensity, but shall be ‘survivable’. WS warning may be announced by ATC.”",
+              "ref": "Trafikstyrelsen, Guidelines for examiners in FSTDs, Version 17: 26.10.2026, read 30 Nov 2026"
+            },
+            {
+              "text": "▸ ITEMS 3.6.1, 3.6.3, 3.6.7, 3.6.9 (Denmark): 3.6.1: “Item 3.6.1 covers in fact 2 items Firedrills – AND Evacuation. A fire is sufficient to tick mark this item.” 3.6.3: “Item 3.6.3 covers in fact 2 items Engine Failure & Shutdown – AND restart at safe height. An Engine failure with shutdown is sufficient to tick mark this item.” 3.6.7: “Only the ‘not incapacitated crewmember’ can be signed off in the MPA form.” 3.6.9 TCAS: “A TA is not enough – shall be a RA, however a ‘monitor vertical speed’ is ok. Automatic TCAS with a RA is also acceptable.”",
+              "ref": "Trafikstyrelsen, Guidelines for examiners in FSTDs, Version 17: 26.10.2026, read 30 Nov 2026"
+            },
+            {
+              "text": "▸ ITEMS 3.8.1 TO 5.6 (Denmark): 3.8.1 “May be flown as Crew”. 3.8.3.1, 3.8.4, 4.4, 5.5 and 5.6: “Flown as PF”. 3.8.3.4: “It is essential to simulate an engine failure during the final approach before passing the OM (Outer Marker). However, please note that this engine failure may also occur during takeoff.” 4.4: “Manual until after clean up (or similar) at GA altitude”. 5.5: “This is especially important on propeller-driven aircraft. It is crucial that this failure introduces asymmetry.”",
+              "ref": "Trafikstyrelsen, Guidelines for examiners in FSTDs, Version 17: 26.10.2026, read 30 Nov 2026"
             }
           ]
         },
@@ -7311,6 +7367,26 @@
             {
               "text": "Newer source: authority table \"Postupy\" v1.1 (25.01.2024) lists shorter notice for some tests: MPA type rating issue 3 days, renewal 5 days, ATPL 5 days. The EDD text above says 5 days. Check https://letectvo.nsat.sk/letecky-personal-2/examinatori/formulare/ before relying on either.",
               "ref": null
+            },
+            {
+              "text": "▸ TEST NOTIFICATION (Slovakia): “The test notifications are valid for all types of tests, excluding licence proficiency check (LPC), and must be submitted via e-mail to the following e-mail address: testnot@nsat.sk at least 5 days prior to the intended day of execution.” Subject format: “CCC_SURNAME_DDMMYY” (examiner member country code, surname, intended date). “The filled in form Notification of the Test (F093-B/...) shall be enclosed including required documents (Examiner certificate, FSTD certificate in the case of simulator use)”. “The email confirmation will be sent back. A test notification shall remain valid for 20 days from the notified date of the test.”",
+              "ref": "Transport Authority (Slovakia), Examiner Briefing Procedure and Requirements, last edited January 2024, read 30 Nov 2026"
+            },
+            {
+              "text": "▸ CHANGE OF EXAMINER (Slovakia): “Please, add ‘CHANGE’ to the e-mail subject (in order to prioritise the notification in our system). Designation for an alternate examiner shall be issued. Always assign the reason to the examiner exchange.”",
+              "ref": "Transport Authority (Slovakia), Examiner Briefing Procedure and Requirements, last edited January 2024, read 30 Nov 2026"
+            },
+            {
+              "text": "▸ DESIGNATION (Slovakia): “Assigned types of tests (mentioned in EDD) require the Designation procedure. In such cases, a special e-mail will be sent within 5 days including written authorization to a particular examiner.” For an ATPL skill test or an assessment of competence (instructor initial issue / examiner certificate) the authorization “shall be enclosed to the paperwork after the test.” “For the Examiner Assessment of Competence, only senior examiners or examiners with declared continuous experience shall be approved.”",
+              "ref": "Transport Authority (Slovakia), Examiner Briefing Procedure and Requirements, last edited January 2024, read 30 Nov 2026"
+            },
+            {
+              "text": "▸ ATTACHMENTS (Slovakia): “Only clearly readable separate documents will be accepted. Please, send preferably pdf type of scans with a head-up orientation if applicable. The maximum size of all attachments must not exceed 10MB.”",
+              "ref": "Transport Authority (Slovakia), Examiner Briefing Procedure and Requirements, last edited January 2024, read 30 Nov 2026"
+            },
+            {
+              "text": "▸ OVERSIGHT (Slovakia): “all Tests notified to the Transport Authority (TA) or conducted under specific arrangement with an ATO may be subject to an announced or unannounced oversight by the TA Inspector.”",
+              "ref": "Transport Authority (Slovakia), Examiner Briefing Procedure and Requirements, last edited January 2024, read 30 Nov 2026"
             }
           ]
         },
@@ -7340,6 +7416,10 @@
             {
               "text": "SEARCHED, NOTHING FOUND: no autopilot or autothrottle instruction for the raw-data ILS, one-engine-inoperative ILS or go-around in the Transport Authority Foreign Examiner Procedure (January 2024) and form F052-B v10.",
               "ref": "Search result, 19 Nov 2026 (not a quotation)"
+            },
+            {
+              "text": "▸ ATPL SKILL TEST (Slovakia): “The examiner shall verify the applicant’s prerequisites, experience and crediting in accordance with FCL.510.A ATPL(A)”. “Abnormal and emergency procedures should be conducted as PF or PM in accordance with the MCC concept (manoeuvring part)”. “During the LOFT part of the ATPL Skill Test, the applicants shall operate as PF through all sections so as to demonstrate the ability to perform PIC duties on a multi-pilot aeroplane under IFR, with the focus on decision making and overall management of the flight”. “Applicants may choose either the left-hand or the right-hand seat for the skill test if all items can be executed from the selected seat. In this part of the test, PM plays the role of FO (a special briefing for PM shall be provided).” “ATPL skill test may serve at the same time as a skill test for the issue of the licence and a proficiency check for the revalidation of the type rating for the aircraft used in the test and may be combined with the skill test for the issue of an MP type rating.”",
+              "ref": "Transport Authority (Slovakia), Examiner Briefing Procedure and Requirements, last edited January 2024, read 30 Nov 2026"
             }
           ]
         },
@@ -7387,6 +7467,14 @@
             {
               "text": "Complete documentation after the test shall be sent to: letecky.personal@nsat.sk",
               "ref": null
+            },
+            {
+              "text": "▸ AFTER THE TEST (Slovakia): “After completion of the Test, the examiner shall inform the applicant of the result of the test.” Failure report form F097-B; “The examiner shall process the paperwork in accordance with FCL.1030 (b).” Complete documentation goes to letecky.personal@nsat.sk. Note: “Until further notice, all test forms for the first issue of a license or qualification shall be delivered as hardcopy by regular mail or through the filing office”: Transport Authority, Civil Aviation Division, M. R. Stefanik Airport, 823 05 Bratislava, Slovak Republic.",
+              "ref": "Transport Authority (Slovakia), Examiner Briefing Procedure and Requirements, last edited January 2024, read 30 Nov 2026"
+            },
+            {
+              "text": "▸ QUERIES (Slovakia): “Possible queries may be answered at the following e-mail address: testnot@nsat.sk. Please, add ‘QUERY’ to the e-mail subject.” “The list of foreign examiners approved by the Transport Authority is not in use.”",
+              "ref": "Transport Authority (Slovakia), Examiner Briefing Procedure and Requirements, last edited January 2024, read 30 Nov 2026"
             }
           ]
         }
