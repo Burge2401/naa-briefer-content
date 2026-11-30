@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "2026-11-30l",
+  "contentVersion": "2026-11-30m",
   "checkedDate": "2026-11-30",
   "eddIssue": "2026/Q4",
   "atEasa": "**No autothrottle rule.** The raw-data ILS is “manually, without flight director” only; brief your policy and note it on the form. Manual flight (3.1): no autopilot, no autothrust. EASA FEM Module 5.1 (V2021.1) gives no autothrust rule for items 3.8.3.1, 3.8.3.4 or 4.4, and does not say what to do if autothrust engages in a go-around.",
@@ -7101,6 +7101,10 @@
             {
               "text": "For skill tests and examiner or instructor assessment of competence the information above shall be sent at examinations@caa.ro 10 days prior to the date of the test.",
               "ref": null
+            },
+            {
+              "text": "EXAMINER ASSESSMENT OF COMPETENCE FORM (Romania): Form A34, \"Examiner Assessment of Competence (AoC) - TEST\", Edition 2 Amd 1, 2026. Types of AoC on the form: Examiner Initial, Examiner Revalidation, Examiner Renewal, Examiner Extension, Examiner supervision. It records the examiner candidate, Pilot 1 and Pilot 2 (family name, first name, licence number, function in crew PIC or COPI, type of test or check), type of aircraft (aeroplane or simulator), type of operation (SP(SPO), SP(MPO) or MPA), and location and date. The report of activity covers: test or check programme, examiner preparation, examiner briefing, documentation check, Decision 1 (Documentation), pilot's briefing, oral examination, Decision 2 (Briefing), break between briefing and flight, behaviour during the test or check flight, abnormal and emergency procedures, Decision 3 (passed / failed / partial passed), paperwork and forms, debriefing, entry into logbook. General assessment: personality, technical knowledge, leadership, managerial skills, situation awareness, decision making. The form ends with the decision by the Authority inspector (senior examiner), pass or fail, signed by the examiner candidate and the Authority inspector.",
+              "ref": "AACR form A34, Examiner Assessment of Competence 2026 (Edition 2 Amd 1), read 30 Nov 2026 from a copy saved from caa.ro/en/pages/teste-de-indemanare (page last update 30/07/2026). The form is printed in Romanian and English; only the English wording is given here."
             }
           ]
         }
