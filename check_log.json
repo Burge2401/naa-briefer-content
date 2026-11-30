@@ -3,41 +3,42 @@
  "core": {
   "EASA EDD": {
    "held": "2026/Q4 (01.10.2026)",
-   "lastChecked": "2026-11-29",
-   "status": "2026-11-29: unchanged - EASA page /en/examiner-differences-document links the file version_2026Q4_0 (no newer issue shown; no date on page); download PDF not opened (permission unanswered)",
-   "lastAttempt": "2026-11-29"
+   "lastChecked": "2026-11-30",
+   "status": "2026-11-30: no newer issue shown - EASA aircrew domain page links Examiner_Differences_Document_version_2026Q4_0.pdf (link title, tool summary; no date); download page and /en/examiner-differences-document permission unanswered",
+   "lastAttempt": "2026-11-30"
   },
   "UK CAA Doc 24(A)": {
    "held": "Version 6 (28-Nov-2024)",
-   "lastChecked": "2026-11-29",
-   "status": "2026-11-29: unchanged - CAA publication page (data-and-publications address) shows Current, Version 6, 28-Nov-2024; PDF not opened; our-work address permission unanswered",
-   "lastAttempt": "2026-11-29"
+   "lastChecked": "2026-11-30",
+   "status": "2026-11-30: unchanged - CAA publication page (data-and-publications address) and series listing show Current, Version 6, 28-Nov-2024; PDF not opened; our-work address permission unanswered",
+   "lastAttempt": "2026-11-30"
   },
   "FAA ATP ACS": {
    "held": "FAA-S-ACS-11A",
    "lastChecked": "2026-11-28",
-   "status": "2026-11-29: not confirmed - FAA ACS listing page permission unanswered (read on 2026-11-28); the older-address PDF atp_airplane_acs_11.pdf found by search shows FAA-S-ACS-11A dated November 2023, which does not show the current edition",
-   "lastAttempt": "2026-11-29"
+   "status": "2026-11-30: not confirmed - FAA ACS listing permission unanswered (last read 2026-11-28); September 2026 special edition advisory mentions no ACS edition change; atp_acs.pdf found by search is the old FAA-S-ACS-11 Change 1 (June 2019)",
+   "lastAttempt": "2026-11-30"
   },
   "14 CFR 61.43": {
    "held": "Amdt 61-157 (Nov 21 2024)",
    "lastChecked": "2026-11-28",
-   "status": "2026-11-29: not fully re-confirmed - govinfo annual edition (1-1-26) section 61.43 latest amendment note is Amdt 61-157; Amdt 61-161 (14 Sep 2026) does not amend 61.43; no later amendment found by search; current consolidated text not read",
-   "lastAttempt": "2026-11-29"
+   "status": "2026-11-30: not fully re-confirmed - FR 2026-23786 (23 Nov 2026, effective same day) shows no change to 61.43; it changes the Part 61 authority citation (not quoted in app; likely the difference noted 2026-11-28); document partly read verbatim; consolidated text not read",
+   "lastAttempt": "2026-11-30"
   },
   "14 CFR 121.424/.427/.433/.440/.441": {
-   "lastChecked": "2026-11-29",
-   "status": "2026-11-29: partial - held quotations of 121.433(c)(2) (govinfo annual 1-1-26) and 121.440(a), 121.441(a)(1), (b)(2), (c), (e) (govinfo annual 1-1-25) match; latest amendment notes seen Amdt 121-392 (18 Jun 2024); later amendments and current consolidated text not checked (ecfr.gov blocked, not attempted)",
-   "lastAttempt": "2026-11-29"
+   "lastChecked": "2026-11-30",
+   "status": "2026-11-30: partial - no change seen in FR 2026-23786 (tool summary for Parts 121/142) or FR 2026-23963; consolidated text not read (ecfr.gov blocked, not attempted)",
+   "lastAttempt": "2026-11-30"
   },
   "14 CFR Part 142": {
    "lastChecked": null,
-   "status": "2026-11-29: partial - only the first part of govinfo annual 1-1-25 read, no held quotation compared; later amendments not checked",
-   "lastAttempt": "2026-11-29"
+   "status": "2026-11-30: partial - no change seen in FR 2026-23786 (tool summary) or FR 2026-23963; no held quotation compared",
+   "lastAttempt": "2026-11-30"
   },
   "EASA Part-FCL Subpart K, AMC/GM, FEM Module 5.1 vs Dropbox copies": {
-   "lastChecked": null,
-   "status": "not checked"
+   "lastChecked": "2026-11-30",
+   "status": "2026-11-30: no change found (edition-level compare) - EASA news 16 Oct 2026 announces the October 2026 Easy Access Rules held in Dropbox (library page still shows November 2025); AMC/GM Part-FCL Issue 1 Amendment 15 latest seen (library page partly read); FEM 5.1 online V2021.1, sampled headings, limits and section 11 agree; Subpart K not compared line by line",
+   "lastAttempt": "2026-11-30"
   }
  },
  "naa": {
@@ -162,28 +163,34 @@
    "lastAttempt": "2026-11-29"
   },
   "PT": {
-   "lastChecked": null,
-   "status": "not checked"
+   "lastChecked": "2026-11-30",
+   "status": "2026-11-30: partial (web forms page not read): handbook Revision 1 (25 Oct 2021) same as held; no change seen; later sections tool summary only",
+   "lastAttempt": "2026-11-30"
   },
   "RO": {
    "lastChecked": null,
-   "status": "not checked"
+   "status": "2026-11-30: blocked: CAPTCHA on caa.ro/en/pages straini, cereri and examinari; held links permission unanswered",
+   "lastAttempt": "2026-11-30"
   },
   "SK": {
-   "lastChecked": null,
-   "status": "not checked"
+   "lastChecked": "2026-11-30",
+   "status": "2026-11-30: partial (held page and F093 not opened): later-dated procedure file (last edited March 2024) found by search, not linked from English examiners page, which links January 2024; reported, not drafted; 5-day notice and 24-hour change agree",
+   "lastAttempt": "2026-11-30"
   },
   "SI": {
-   "lastChecked": null,
-   "status": "not checked"
+   "lastChecked": "2026-11-30",
+   "status": "2026-11-30: difference drafted for approval: English Foreign examiners page (same examiner on second attempt, report procedure, 5 and 3 working days); forms and web form not opened",
+   "lastAttempt": "2026-11-30"
   },
   "ES": {
    "lastChecked": null,
-   "status": "not checked"
+   "status": "2026-11-30: not checked: held pages permission unanswered; node/1416 returned an error page; one FAQ page refers to the EDD procedure; no held item confirmed",
+   "lastAttempt": "2026-11-30"
   },
   "SE": {
-   "lastChecked": null,
-   "status": "not checked"
+   "lastChecked": "2026-11-30",
+   "status": "2026-11-30: difference drafted for approval: briefing page updated 2026-11-13 (post or PDF for forms; discontinue if applicant requirements not met); NOTEX page permission unanswered; two sub-pages fetch error (client_error)",
+   "lastAttempt": "2026-11-30"
   },
   "CH": {
    "lastChecked": null,
