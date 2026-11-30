@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "contentVersion": "2026-11-30a",
+ "contentVersion": "2026-11-30b",
  "checkedDate": "2026-11-30",
  "eddIssue": "2026/Q4",
  "atEasa": "**No autothrottle rule.** The raw-data ILS is “manually, without flight director” only; brief your policy and note it on the form. Manual flight (3.1): no autopilot, no autothrust. EASA FEM Module 5.1 (V2021.1) gives no autothrust rule for items 3.8.3.1, 3.8.3.4 or 4.4, and does not say what to do if autothrust engages in a go-around.",
@@ -167,6 +167,10 @@
       {
        "text": "Austro Control will not acknowledge the notification but reserves the right to contact the examiner to supervise the exam.",
        "ref": null
+      },
+      {
+       "text": "EDD 4.3 covers a skill test or an initial assessment of competence. It does not mention a licence proficiency check, and the EDD 4.1 table shows “Not applicable” for a proficiency check in the initial row.",
+       "ref": "Examiner’s note on EDD 3.1 sections 4.1 and 4.3 (not a quotation)"
       }
      ]
     },
@@ -194,8 +198,8 @@
        "ref": "Austro Control Flight Examiner’s Manual for Aeroplanes and Helicopters, HB LSA PEL 002, Version 6.0 (printout 28.03.18; © Austro Control 2017), 7.7 Post flight - debriefing, point 4; retrieved 19 Nov 2026"
       },
       {
-       "text": "NOT CHECKED: Austro Control examiner material could not be reached.",
-       "ref": "Search result, 17 Nov 2026 (not a quotation)"
+       "text": "Source read: Austro Control Flight Examiner’s Manual, HB LSA PEL 002, Version 6.0 (28 Mar 2018), from your Dropbox copy. The manual says printouts are not covered by a revision service, and EDD 4.5 points to it for safety criteria. Check the Austro Control site for a newer version before relying on it.",
+       "ref": "Examiner’s note (not a quotation), read 30 Nov 2026"
       }
      ]
     },
@@ -392,8 +396,12 @@
        "ref": "Belgian CAA Flight Examiners Difference Document (Aeroplanes & Helicopters), 5.6 Post-flight test debriefing; retrieved 19 Nov 2026"
       },
       {
-       "text": "NOT CHECKED: no NAA examiner handbook found for this authority. Check its Examiner Differences Document entry and standardisation briefing.",
-       "ref": "Search result, 17 Nov 2026 (not a quotation)"
+       "text": "Appeal: any person who has failed a test may, within 14 days after being notified of the failure, ask the Belgian CAA to determine whether the test was properly conducted. After any failure the examiner shall explain the applicant’s right of appeal; appeals go first to the BCAA Licensing Department.",
+       "ref": "Belgian Flight Examiners Difference Document, section 4.4, read 30 Nov 2026 from Dropbox copy"
+      },
+      {
+       "text": "Source read: the Belgian Flight Examiners Difference Document (national FEDD) from your Dropbox copy. Questions or differences can be sent to bcaa.examiners@mobilit.fgov.be.",
+       "ref": "Examiner’s note (not a quotation), read 30 Nov 2026"
       }
      ]
     },
@@ -936,6 +944,14 @@
       {
        "text": "Notification mandatory",
        "ref": null
+      },
+      {
+       "text": "Different change-of-examiner times: the EDD above says up to 3 days before the event. DCA notice LIC 2021/02 (2021) says up to 1 day before, at DCA’s discretion, with the request sent to eld@dca.mcw.gov.cy giving the reasons. Confirm with DCA which applies.",
+       "ref": "Examiner’s note: EDD 3.8 against LIC 2021/02 section 2"
+      },
+      {
+       "text": "LIC 2021/02: the candidate submits form LIC-064 at least 5 working days before the skill test or assessment of competence. It also says DCA will not normally designate an examiner who conducted the last three tests at the same ATO/DTO.",
+       "ref": "LIC 2021/02 section 2, read 30 Nov 2026"
       }
      ]
     },
@@ -951,8 +967,8 @@
        "ref": "Search result, 19 Nov 2026 (not a quotation)"
       },
       {
-       "text": "NOT CHECKED: no NAA examiner handbook found for this authority. Check its Examiner Differences Document entry and standardisation briefing.",
-       "ref": "Search result, 17 Nov 2026 (not a quotation)"
+       "text": "Read 30 Nov 2026 from your Dropbox copies: DCA information notices LIC 2021/02 (10 Aug 2021) and LIC 2024/01 (29 Jul 2024), and AIC C 011/2025 (vested interests, in force 1 Jan 2026). No separate Cyprus examiner handbook was found.",
+       "ref": "Examiner’s note (not a quotation)"
       }
      ]
     },
@@ -970,6 +986,10 @@
       {
        "text": "Designation procedures apply",
        "ref": null
+      },
+      {
+       "text": "Medical certificate: for a test in an FSTD the candidate may be unable to show a valid medical. The examiner may proceed, and on a pass may endorse the licence. The examiner must tell the candidate that exercising the licence privileges depends on a valid medical and rating, and enter this note on the report: “Candidate did not present a valid Medical Certificate, but informed on limitations for exercising the privileges granted by his/her licence”. For a test in an aircraft, no valid medical means no flight.",
+       "ref": "DCA information notice LIC 2024/01 section C, read 30 Nov 2026"
       }
      ]
     },
@@ -1011,6 +1031,14 @@
       {
        "text": "After completion of a skill test, proficiency check or assessment of competence, the examiner report shall include the following information listed in General section 2.4.2.",
        "ref": null
+      },
+      {
+       "text": "LIC 2024/01 B: examiners remain responsible for submitting the report to the Licensing Section within 14 working days of the test. The notice is addressed to DCA examiner certificate holders, so confirm with DCA whether it applies to you as a non-DCA examiner.",
+       "ref": "DCA information notice LIC 2024/01 section B, read 30 Nov 2026"
+      },
+      {
+       "text": "LIC 2021/02 section 4 (examiners not certified by DCA): sign the declaration on the DCA form that you reviewed and applied the Cyprus national procedures in the stated EDD version, and send copies of the documents listed in the EDD to eld@dca.mcw.gov.cy or to the Licensing Section, 27 Pindarou str, 1060 Nicosia.",
+       "ref": "LIC 2021/02 section 4, read 30 Nov 2026"
       }
      ]
     }
@@ -1565,8 +1593,8 @@
        "ref": "Search result, 19 Nov 2026 (not a quotation)"
       },
       {
-       "text": "NOT CHECKED: no NAA examiner handbook found for this authority. Check its Examiner Differences Document entry and standardisation briefing.",
-       "ref": "Search result, 17 Nov 2026 (not a quotation)"
+       "text": "Traficom report form LU3222e (12/2025) read in full from your Dropbox copy. It records the result as pass, fail or partial pass, with a field for the reasons for a fail. It contains no Finnish retest, retraining or same-examiner rule beyond the EASA Appendix 9 text printed on it. No separate Finnish examiner handbook was found.",
+       "ref": "Examiner’s note (not a quotation), read 30 Nov 2026"
       }
      ]
     },
@@ -1622,6 +1650,14 @@
       {
        "text": "The skill test / proficiency check report becomes public when it is completed and signed, regardless of any verbal assessments or reasons for failing explained. The completed report shall be distributed to: - the examinee (original) - examinee’s licensing authority (copy) - examiner’s licensing authority (copy) - the examiner (copy must be retained for 5 years) - the instructor as feedback if a new licence or rating is issued (Ref. AMC2 FCL.1015 Examiner standardisation, purpose of a test or check, paragraph d) (copy)",
        "ref": null
+      },
+      {
+       "text": "The Traficom report form lists these attachments for a foreign examiner: copy of licence, medical and examiner certificate; for a foreign FSTD, a copy of the approval certificate.",
+       "ref": "Traficom form LU3222e (12/2025), report form page 2"
+      },
+      {
+       "text": "The Traficom report form has the examiner state whether he or she has or has not endorsed ratings in the licence, shows the revalidated or renewed rating’s valid-until date, and has a temporary rating field marked “(8 weeks)”. It also tells the applicant to apply for a new licence on a separate application form.",
+       "ref": "Traficom form LU3222e (12/2025), report form page 2"
       }
      ]
     }
@@ -2744,8 +2780,8 @@
        "ref": "Hellenic CAA form PEL-FCL 540 Revision 2 (04/11/2024), Application and Report Form (multi-pilot aeroplanes), form, Result; retrieved 19 Nov 2026"
       },
       {
-       "text": "NOT CHECKED: no NAA examiner handbook found for this authority. Check its Examiner Differences Document entry and standardisation briefing.",
-       "ref": "Search result, 17 Nov 2026 (not a quotation)"
+       "text": "HCAA notification page read 30 Nov 2026: it is the online test notification form. It states no notification period, report deadline or retest rule, and the form carries a declaration that you have reviewed the HCAA national administrative procedures. No Greek examiner handbook was found.",
+       "ref": "Examiner’s note (not a quotation), 30 Nov 2026"
       }
      ]
     },
@@ -2890,8 +2926,8 @@
        "ref": "Search result, 19 Nov 2026 (not a quotation)"
       },
       {
-       "text": "NOT CHECKED: no NAA examiner handbook found for this authority. Check its Examiner Differences Document entry and standardisation briefing.",
-       "ref": "Search result, 17 Nov 2026 (not a quotation)"
+       "text": "Hungarian CAA report form HUN CAA / FCL / A / 03 (TR & ATPL(A), dated 1 Apr 2026) read 30 Nov 2026. It records the result as passed, failed or partially passed, and says “Remarks” must be filled out for a fail or partial pass. Exam type code 9 is “Repetition of Failed / Partially Passed Exam”. The form sets no retest waiting period, retraining rule, appeal wording, report address or deadline. The Hungarian Flight Examiner’s Handbook itself has not been opened. Hungary’s national procedures are in the EASA EDD entry above.",
+       "ref": "kozlekedesihatosag.kormany.hu form HUN CAA FCL A 03, read 30 Nov 2026 (examiner’s note, not a quotation)"
       }
      ]
     },
@@ -3244,8 +3280,8 @@
        "ref": "IAA Pilot Examiner Standardisation Briefing Document PLAM 004 Rev 02 (04.09.2025), Appendix 1 National Administrative Procedures, 18 d); retrieved 19 Nov 2026"
       },
       {
-       "text": "NOT CHECKED: IAA Flight Examiners' Manual and Examiner Differences Document not read for autothrottle rules.",
-       "ref": "Search result, 17 Nov 2026 (not a quotation)"
+       "text": "IAA examiner guidance (PLAM) and briefing document, as held for this card, set no autothrottle or autothrust rule. The IAA tells examiners to follow the applicable module of the EASA Flight Examiner Manual. The IAA Flight Examiners’ Manual page and the IAA Examiner Differences Document link were not opened today.",
+       "ref": "Examiner’s note (not a quotation), 30 Nov 2026; IAA PLAM s5.2a"
       }
      ]
     },
@@ -3660,8 +3696,8 @@
        "ref": "Search result, 19 Nov 2026 (not a quotation)"
       },
       {
-       "text": "NOT CHECKED: ENAC examiner manual could not be reached. Check ENAC ITO 2024-03 LIC and the standardisation briefing.",
-       "ref": "Search result, 17 Nov 2026 (not a quotation)"
+       "text": "ENAC EDD page read 30 Nov 2026: it gives notification and reporting methods but does not address retest, retraining, same-examiner or partial-pass rules, and states no report deadline. Not read: the full text of ITO 2024-03 LIC (ENAC page updated 19 Dec 2024); check it for any Italian rule on these points.",
+       "ref": "Examiner’s note (not a quotation) on enac.gov.it EDD page"
       }
      ]
     },
@@ -3891,12 +3927,16 @@
        "ref": "Heading (explanatory note, not a quotation)"
       },
       {
-       "text": "▸ RETEST AND RETRAINING (national): NOT CHECKED: the Latvia authority documents are web links only and have not been read yet. The EASA rules on the last page (EASA rules for every NAA) apply.",
-       "ref": "Search result, 19 Nov 2026 (not a quotation)"
+       "text": "Latvian CAA aeroplane type rating application and report form read: it sets no retest procedure or waiting period and no deadline for sending the report. The EASA rules on the last page apply.",
+       "ref": "caa.gov.lv/en/media/410/download, read 30 Nov 2026 (examiner’s note, not a quotation)"
       },
       {
-       "text": "NOT CHECKED: no NAA examiner handbook found for this authority. Check its Examiner Differences Document entry and standardisation briefing.",
-       "ref": "Search result, 17 Nov 2026 (not a quotation)"
+       "text": "No separate Latvian examiner handbook was found. The CAA publishes its examiner information on its examiners page and forms pages.",
+       "ref": "Search result, 30 Nov 2026 (not a quotation)"
+      },
+      {
+       "text": "On a partial pass or fail the report form has the examiner confirm that the applicant “may not exercise the privileges of the rating until a full pass has been obtained”, record any further training required, and explain the applicant’s right of appeal. The applicant then marks agree, disagree or N/A for re-examination with the same examiner.",
+       "ref": "caa.gov.lv/en/media/410/download (type rating application and report form), read 30 Nov 2026"
       }
      ]
     },
@@ -3930,6 +3970,14 @@
       {
        "text": "The examiner is not allowed to enter any new rating in the licence after a passed skill test.",
        "ref": null
+      },
+      {
+       "text": "Skill Test and Examiner Assessment of Competence may be performed only after approval by the CAA. The applicant does not need the CAA approval to pass the proficiency check.",
+       "ref": "caa.gov.lv/en/application-and-report-forms, search result 30 Nov 2026"
+      },
+      {
+       "text": "Holders of an Examiners Certificate issued by any EASA and affiliated State other than Latvia must have reviewed the latest available information containing the relevant national procedures of the Civil Aviation Agency of Latvia, found in the Examiner Differences Document published on the EASA website.",
+       "ref": "caa.gov.lv/en/node/340, search result 30 Nov 2026"
       }
      ]
     },
@@ -3947,6 +3995,10 @@
       {
        "text": "Skill tests, assessments of competence … shall be performed only after receiving permission number from the Civil aviation agency of of Latvia.",
        "ref": "EASA EDD 2026/Q4 §3.18 (cut quotation: for proficiency checks follow the CAA Latvia wording; source wording kept)"
+      },
+      {
+       "text": "The applicant e-mails the application to Armands.Ozolins@caa.gov.lv at least 5 business days before the desired test date.",
+       "ref": "caa.gov.lv/en/application-and-report-forms, search result 30 Nov 2026"
       }
      ]
     },
@@ -4144,6 +4196,18 @@
       {
        "text": "Upon receiving an e-mail confirmation from Lithuanian authority, the examiner is designated for the skill or assessmentof competence.",
        "ref": null
+      },
+      {
+       "text": "You must be on the TKA list of foreign examiners before you exercise privileges on Lithuanian licence holders. Registration can take up to 2 weeks.",
+       "ref": "Briefing for Non-Lithuanian examiners, PR-PEL-04 Issue 4, read 30 Nov 2026 from your Dropbox copy, sections 2 and 3"
+      },
+      {
+       "text": "You must hold individual TKA authorisation for each CPL, IR and ATPL skill test. For all other skill tests and any assessment of competence, notify TKA at least 5 business days before. Any change of examiner, date, time or place must be approved by TKA, otherwise the test is invalid.",
+       "ref": "Briefing for Non-Lithuanian examiners, PR-PEL-04 Issue 4, read 30 Nov 2026 from your Dropbox copy, section 4"
+      },
+      {
+       "text": "Contact address differs: the EDD text above says examiner@tka.lt, but the briefing’s e-mail format page gives examiner@caa.lt. Use the address on the TKA site, or send to both.",
+       "ref": "Examiner’s note comparing EDD 3.17 with the briefing (not a quotation)"
       }
      ]
     },
@@ -4155,12 +4219,8 @@
        "ref": "Heading (explanatory note, not a quotation)"
       },
       {
-       "text": "▸ RETEST AND RETRAINING (national): NOT CHECKED: the Lithuania authority documents are web links only and have not been read yet. The EASA rules on the last page (EASA rules for every NAA) apply.",
-       "ref": "Search result, 19 Nov 2026 (not a quotation)"
-      },
-      {
-       "text": "NOT CHECKED: no NAA examiner handbook found for this authority. Check its Examiner Differences Document entry and standardisation briefing.",
-       "ref": "Search result, 17 Nov 2026 (not a quotation)"
+       "text": "Source read: the TKA CAA Briefing for Non-Lithuanian examiners (PR-PEL-04, Issue 4). It sets no retest waiting period or retraining rule. It says: “When applicable, details of an incomplete examination can be transferred to a new examiner (in case of partial pass).” The document is undated, so check the TKA website for a newer issue.",
+       "ref": "Briefing for Non-Lithuanian examiners, PR-PEL-04 Issue 4, read 30 Nov 2026 from your Dropbox copy"
       }
      ]
     },
@@ -4208,6 +4268,14 @@
       {
        "text": "Licence endorsement NOT permitted in any case.",
        "ref": null
+      },
+      {
+       "text": "The briefing says the report e-mail must be sent no later than 3 business days after the examination, with the entire report form attached; the EDD text above says 5 days. Use the shorter, 3 business days.",
+       "ref": "Briefing for Non-Lithuanian examiners, PR-PEL-04 Issue 4, read 30 Nov 2026 from your Dropbox copy, section 5 and Appendix 1"
+      },
+      {
+       "text": "The briefing also tells you to keep a full record of every test for at least 5 years, then destroy it, and to notify TKA without delay of any change to your contact details or privileges.",
+       "ref": "Briefing for Non-Lithuanian examiners, PR-PEL-04 Issue 4, read 30 Nov 2026 from your Dropbox copy, sections 5 and 6"
       }
      ]
     }
@@ -4894,10 +4962,6 @@
       {
        "text": "Planning: Combined test schedules should be appropriately planned ... When a test is combined this does not mean that the test times are cumulative. It is imperative that the Examiner allows for an appropriate rest period between subsequent tests.",
        "ref": "1.9"
-      },
-      {
-       "text": "Debrief: If the test/check has been failed, the Examiner shall also remind the applicant of the right of appeal in accordance with ANA Article 91. (Complaints: dealt with according to the Malta Air Navigation Act ... and PEL Notice 57.)",
-       "ref": "6.8.1 Note / 4.1.2.9"
       }
      ]
     },
@@ -5094,10 +5158,6 @@
       {
        "text": "The CAD will charge a fee for the designation of the Examiner for the skill test as listed below. This fee shall be paid in advance.",
        "ref": "p1"
-      },
-      {
-       "text": "Aeroplane/ Helicopter multi-pilot type rating, ME class or type rating: EUR 75 (aeroplane multi-pilot type rating applies to MPA)",
-       "ref": "p3"
       },
       {
        "text": "Combined checks e.g. CPL/ME, IR/ME: EUR 150",
@@ -6293,12 +6353,12 @@
        "ref": "Heading (explanatory note, not a quotation)"
       },
       {
-       "text": "▸ RETEST AND RETRAINING (national): NOT CHECKED: the Poland authority documents are web links only and have not been read yet. The EASA rules on the last page (EASA rules for every NAA) apply.",
-       "ref": "Search result, 19 Nov 2026 (not a quotation)"
-      },
-      {
        "text": "ULC Podręcznik Egzaminatora (2016) does not cover multi-pilot type rating tests. ULC Guideline 12/2024: 'Zaleca się stosowanie' the EASA FEM(A). EASA FEM Module 5.1 (V2021.1) has no autothrust rule for these items.",
        "ref": "Search result, 17 Nov 2026 (not a quotation)"
+      },
+      {
+       "text": "NOT CHECKED for retest: the Polish CAA non-Polish examiner page was read on 30 Nov 2026 and states no notification period, report deadline, retest, same-examiner or retraining rule; it points to the EASA EDD and the report forms. The forms themselves have not been read. The EASA rules on the last page apply.",
+       "ref": "Examiner’s note (not a quotation), 30 Nov 2026"
       }
      ]
     },
@@ -6843,12 +6903,12 @@
        "ref": "Heading (explanatory note, not a quotation)"
       },
       {
-       "text": "▸ RETEST AND RETRAINING (national): NOT CHECKED: the Romania authority documents are web links only and have not been read yet. The EASA rules on the last page (EASA rules for every NAA) apply.",
-       "ref": "Search result, 19 Nov 2026 (not a quotation)"
-      },
-      {
        "text": "NOT CHECKED: no NAA examiner handbook found for this authority. Check its Examiner Differences Document entry and standardisation briefing.",
        "ref": "Search result, 17 Nov 2026 (not a quotation)"
+      },
+      {
+       "text": "NOT CHECKED: the Romanian CAA forms page showed only a human-verification prompt on 30 Nov 2026, so no Romanian retest, retraining or same-examiner rule has been read. The EASA rules on the last page apply.",
+       "ref": "Examiner’s note (not a quotation), 30 Nov 2026"
       }
      ]
     },
@@ -7197,12 +7257,8 @@
        "ref": "Heading (explanatory note, not a quotation)"
       },
       {
-       "text": "▸ RETEST AND RETRAINING (national): NOT CHECKED: the Slovenia authority documents are web links only and have not been read yet. The EASA rules on the last page (EASA rules for every NAA) apply.",
-       "ref": "Search result, 19 Nov 2026 (not a quotation)"
-      },
-      {
-       "text": "NOT CHECKED: no NAA examiner handbook found for this authority. Check its Examiner Differences Document entry and standardisation briefing.",
-       "ref": "Search result, 17 Nov 2026 (not a quotation)"
+       "text": "Slovenian CAA foreign-examiner page read 30 Nov 2026: on a second attempt the same examiner can conduct the test; an examiner should end a test early only when a full retest will be necessary or for safety reasons; the report is to be sent as soon as possible, with no fixed number of days; the candidate delivers the original signed form. No retraining rule is stated. The EASA rules on the last page apply.",
+       "ref": "caa.si/tuji-izprasevalci.html, read 30 Nov 2026"
       }
      ]
     },
@@ -7717,24 +7773,12 @@
        "ref": "Handbook p19, 3.1"
       },
       {
-       "text": "TRE – May conduct skill tests and proficiency checks for the issuing, revalidation and renewal of type ratings for multi-pilot aeroplanes and complex high performance single-pilot aeroplanes as well as type ratings on helicopters, and for the issuing of ATPLs. After having had the rating for three years the examiner may also conduct assessments of competence of SFIs or TRIs – this, however, requires a full TRE rating.",
-       "ref": "Handbook p21, 3.4 [helicopter wording is in the source sentence; not relevant to aeroplane work]"
-      },
-      {
-       "text": "SFE – May conduct skill tests and proficiency checks for the issuing, revalidation or renewal of the type ratings multi-pilot aeroplanes and complex high performance single-pilot aeroplanes, as well as helicopters in a flight simulator.",
-       "ref": "Handbook p22, 3.4 [helicopter wording is in the source sentence; not relevant to aeroplane work]"
-      },
-      {
        "text": "FIE – May conduct assessments of competence for the issuing, revalidation and renewal of flight instructor certificates.",
        "ref": "Handbook p22, 3.4"
       },
       {
        "text": "SEN – May conduct assessments of competence for the issuing, revalidation and renewal of examiner certificates.",
        "ref": "Handbook p22, 3.4"
-      },
-      {
-       "text": "TRE Type Rating Examiner Person who conducts skills tests or PCs for the issuing, revalidation or renewal of type ratings for multi-pilot aeroplanes or helicopters and for the issuing of ATPLs. Also qualified under certain circumstances to conduct proficiency checks for TRI/SFIs.",
-       "ref": "Handbook p14, 1.3 [helicopter wording is in the source sentence]"
       },
       {
        "text": "SFE Synthetic Flight Examiner Person who conducts PCs and skill tests in flight simulators.",
@@ -8061,10 +8105,6 @@
        "ref": "Handbook p25, 3.6.1"
       },
       {
-       "text": "If an examiner has several examiner’s certificates, these may be revalidated by means of a single assessment of competence. However, if an examiner has ratings for both multi-pilot and single-pilot operations, revalidations must be done alternately in each system so that either is revalidated every second time. This applies even if the examiner has privileges for several categories of aircraft, e g aeroplanes and helicopters, since it is the role as examiner that is being tested.",
-       "ref": "Handbook p25-26, 3.6.1 [helicopter wording is in the source sentence]"
-      },
-      {
        "text": "In order to revalidate a FIE and/or Senior certificate, attendance at specific meetings for FIE and SEN is required in addition to attendance at the ordinary examiners’ meeting. For FIE, at least one meeting has to be attended during the authorisation period; for SEN the requirement is two meetings during the authorisation period.",
        "ref": "Handbook p26, 3.6.1"
       },
@@ -8079,10 +8119,6 @@
       {
        "text": "All applications for revalidation, renewal and extension must be made on the designated form. Don’t forget to include a certificate from an examiners’ meeting when this is required.",
        "ref": "Handbook p25, 3.6"
-      },
-      {
-       "text": "Standardisation training is done by means of examiner seminars with joint sessions for all participants followed by division into three groups – Multi-Pilot Aeroplane, Single-Pilot Aeroplane and Helicopter. The schedule of seminars is published on the Swedish Transport Agency’s website.",
-       "ref": "Handbook p21, 3.3.3 [group list includes helicopter in source]"
       },
       {
        "text": "Examiners’ meeting (Also ”atandardisation meeting”) Annual refresher training required for the renewal of an examiner certificate. Does not qualify participants for renewal of teaching or instructor certificates.",
