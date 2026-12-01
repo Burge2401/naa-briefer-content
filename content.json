@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "2026-12-01d",
+  "contentVersion": "2026-12-01e",
   "checkedDate": "2026-12-01",
   "eddIssue": "2026/Q4",
   "atEasa": "**No autothrottle rule.** The raw-data ILS is “manually, without flight director” only; brief your policy and note it on the form. Manual flight (3.1): no autopilot, no autothrust. EASA FEM Module 5.1 (V2021.1) gives no autothrust rule for items 3.8.3.1, 3.8.3.4 or 4.4, and does not say what to do if autothrust engages in a go-around.",
@@ -18241,14 +18241,14 @@
         "n": 11,
         "tag": "UK and EASA",
         "part": 1,
-        "q": "What does a TRI(A) need to revalidate?\n\nThe 3 TRI(A) revalidation items:\n1. A course session (simulator or air exercise, as part of a complete type rating or recurrent course)\n2. TRI refresher training\n3. An assessment of competence (AoC)",
+        "q": "What does a TRI(A) need to revalidate?",
         "o": [
           "Any 2 of 3 items, in the 12 months before expiry",
           "All 3 items, at any time in the 3 years",
           "Any 1 item, in the last 6 months"
         ],
         "a": 0,
-        "why": "Two of: course session, refresher, assessment of competence (AoC).\n\nHow the logic works:\n1. The rule asks for 2 of the 3 items listed above, so one item alone is not enough (option C is wrong).\n2. All of them must fall in the 12 months immediately before expiry, not any time in 3 years and not just the last 6 months (options B and C are wrong).\n3. So the answer is A: any 2 of the 3, in the 12 months before expiry.",
+        "why": "Two of: course session, refresher, assessment of competence (AoC).\n\nThe 3 TRI(A) revalidation items:\n1. A course session (simulator or air exercise, as part of a complete type rating or recurrent course)\n2. TRI refresher training\n3. An assessment of competence (AoC)\n\nHow the logic works:\n1. The rule asks for 2 of the 3 items listed above, so one item alone is not enough (option C is wrong).\n2. All of them must fall in the 12 months immediately before expiry, not any time in 3 years and not just the last 6 months (options B and C are wrong).\n3. So the answer is A: any 2 of the 3, in the 12 months before expiry.",
         "ref": "FCL.940.TRI(a)(1)"
       },
       {
@@ -18269,56 +18269,56 @@
         "n": 13,
         "tag": "UK and EASA",
         "part": 1,
-        "q": "Your TRI expires 30 June 2027. You did TRI refresher training on 15 May 2026. Does it count?\n\nThe 3 TRI(A) revalidation items:\n1. A course session (simulator or air exercise, as part of a complete type rating or recurrent course)\n2. TRI refresher training\n3. An assessment of competence (AoC)",
+        "q": "Your TRI expires 30 June 2027. You did TRI refresher training on 15 May 2026. Does it count?",
         "o": [
           "Yes, it is within the 3 year validity",
           "No, it is outside the 12 months before expiry",
           "Yes, refresher training lasts 2 years"
         ],
         "a": 1,
-        "why": "All TRI(A) revalidation items sit in the 12 months immediately before expiry.\n\nHow the logic works:\n1. Expiry is 30 June 2027, so the 12 month window runs from about 1 July 2026 to 30 June 2027.\n2. The refresher was on 15 May 2026, about six weeks before the window opens.\n3. All TRI(A) revalidation items must sit inside that window, so it does not count. The 3 year certificate validity is the wrong test.",
+        "why": "All TRI(A) revalidation items sit in the 12 months immediately before expiry.\n\nThe 3 TRI(A) revalidation items:\n1. A course session (simulator or air exercise, as part of a complete type rating or recurrent course)\n2. TRI refresher training\n3. An assessment of competence (AoC)\n\nHow the logic works:\n1. Expiry is 30 June 2027, so the 12 month window runs from about 1 July 2026 to 30 June 2027.\n2. The refresher was on 15 May 2026, about six weeks before the window opens.\n3. All TRI(A) revalidation items must sit inside that window, so it does not count. The 3 year certificate validity is the wrong test.",
         "ref": "FCL.940.TRI(a)(1)"
       },
       {
         "n": 14,
         "tag": "UK and EASA",
         "part": 1,
-        "q": "Your last TRI revalidation used a course session and refresher training. What must this one include?\n\nThe 3 TRI(A) revalidation items:\n1. A course session (simulator or air exercise, as part of a complete type rating or recurrent course)\n2. TRI refresher training\n3. An assessment of competence (AoC)",
+        "q": "Your last TRI revalidation used a course session and refresher training. What must this one include?",
         "o": [
           "The same two items again",
           "30 route sectors",
           "An AoC"
         ],
         "a": 2,
-        "why": "An AoC is required on at least every alternate revalidation.\n\nHow the logic works:\n1. Last time you used 2 items: a course session and refresher training. No AoC was used.\n2. The rule requires an AoC at least every alternate revalidation. This revalidation must therefore include one.\n3. With the AoC counting as one item, you still need one more (the session or the refresher) to reach 2 of 3.\n4. The same two items again would give two revalidations in a row with no AoC. 30 route sectors is the renewal figure, not a revalidation item.",
+        "why": "An AoC is required on at least every alternate revalidation.\n\nThe 3 TRI(A) revalidation items:\n1. A course session (simulator or air exercise, as part of a complete type rating or recurrent course)\n2. TRI refresher training\n3. An assessment of competence (AoC)\n\nHow the logic works:\n1. Last time you used 2 items: a course session and refresher training. No AoC was used.\n2. The rule requires an AoC at least every alternate revalidation. This revalidation must therefore include one.\n3. With the AoC counting as one item, you still need one more (the session or the refresher) to reach 2 of 3.\n4. The same two items again would give two revalidations in a row with no AoC. 30 route sectors is the renewal figure, not a revalidation item.",
         "ref": "FCL.940.TRI(a)(3)"
       },
       {
         "n": 15,
         "tag": "UK and EASA",
         "part": 1,
-        "q": "SFI: 40 FSTD hours, 20 of them in the last year, plus refresher training. FFS proficiency check done. AoC not done. Revalidate?\n\nThe 3 SFI revalidation items:\n1. Hours as instructor or examiner in FSTDs (a minimum total, and a minimum within the last 12 months)\n2. Refresher training\n3. An assessment of competence (AoC)",
+        "q": "SFI: 40 FSTD hours, 20 of them in the last year, plus refresher training. FFS proficiency check done. AoC not done. Revalidate?",
         "o": [
           "No, the hours item needs 50, so only 1 of 3 is met",
           "Yes, refresher training and recent hours are enough",
           "Yes, the proficiency check counts as the second item"
         ],
         "a": 0,
-        "why": "Both 50 h in total and 15 h in the last 12 months are needed. The proficiency check is extra, not one of the three.\n\nHow the logic works:\n1. Hours item: you have 40 h, but 50 h are needed in total, so the hours item is not met (the 20 recent hours would have been enough on their own).\n2. Refresher training is done, so that item is met.\n3. The AoC is not done, so it is not met.\n4. That is 1 of 3, and you need 2.\n5. The FFS proficiency check is an extra requirement on top of the 3 items. It is not one of them, so it cannot make up the gap.",
+        "why": "Both 50 h in total and 15 h in the last 12 months are needed. The proficiency check is extra, not one of the three.\n\nThe 3 SFI revalidation items:\n1. Hours as instructor or examiner in FSTDs (a minimum total, and a minimum within the last 12 months)\n2. Refresher training\n3. An assessment of competence (AoC)\n\nHow the logic works:\n1. Hours item: you have 40 h, but 50 h are needed in total, so the hours item is not met (the 20 recent hours would have been enough on their own).\n2. Refresher training is done, so that item is met.\n3. The AoC is not done, so it is not met.\n4. That is 1 of 3, and you need 2.\n5. The FFS proficiency check is an extra requirement on top of the 3 items. It is not one of them, so it cannot make up the gap.",
         "ref": "FCL.940.SFI(a), (b)"
       },
       {
         "n": 16,
         "tag": "UK and EASA",
         "part": 1,
-        "q": "SFI: 60 FSTD hours, only 10 in the 12 months before expiry. Is the hours item met?\n\nThe 3 SFI revalidation items:\n1. Hours as instructor or examiner in FSTDs (a minimum total, and a minimum within the last 12 months)\n2. Refresher training\n3. An assessment of competence (AoC)",
+        "q": "SFI: 60 FSTD hours, only 10 in the 12 months before expiry. Is the hours item met?",
         "o": [
           "No, 15 of the hours must be in the last 12 months",
           "Yes, because the total exceeds 50",
           "Yes, if the AoC is also passed"
         ],
         "a": 0,
-        "why": "The item has two parts and both must be met.\n\nHow the logic works:\n1. The hours item has two parts: 50 h in total and 15 h in the 12 months before expiry.\n2. You have 60 h, so the total part is met.\n3. You have 10 recent hours, which is under 15, so the recent part is not met.\n4. Both parts must be met, so the hours item fails. A higher total does not make up for it, and passing the AoC would count as a separate item, not as repairing the hours.",
+        "why": "The item has two parts and both must be met.\n\nThe 3 SFI revalidation items:\n1. Hours as instructor or examiner in FSTDs (a minimum total, and a minimum within the last 12 months)\n2. Refresher training\n3. An assessment of competence (AoC)\n\nHow the logic works:\n1. The hours item has two parts: 50 h in total and 15 h in the 12 months before expiry.\n2. You have 60 h, so the total part is met.\n3. You have 10 recent hours, which is under 15, so the recent part is not met.\n4. Both parts must be met, so the hours item fails. A higher total does not make up for it, and passing the AoC would count as a separate item, not as repairing the hours.",
         "ref": "FCL.940.SFI(a)(1)"
       },
       {
@@ -18339,14 +18339,14 @@
         "n": 18,
         "tag": "UK and EASA",
         "part": 1,
-        "q": "An SFI has 80 hours (25 recent) and refresher training, but no FFS proficiency check for the type. Revalidate?\n\nThe 3 SFI revalidation items:\n1. Hours as instructor or examiner in FSTDs (a minimum total, and a minimum within the last 12 months)\n2. Refresher training\n3. An assessment of competence (AoC)",
+        "q": "An SFI has 80 hours (25 recent) and refresher training, but no FFS proficiency check for the type. Revalidate?",
         "o": [
           "No, the proficiency check is an additional requirement",
           "Yes, 2 of 3 are met",
           "Yes, if the SFI no longer flies"
         ],
         "a": 0,
-        "why": "Two of three is not enough without the FFS proficiency check for each type held.\n\nHow the logic works:\n1. Hours item: 80 h is over 50 and 25 recent hours is over 15, so it is met.\n2. Refresher training is done, so it is met.\n3. That makes 2 of 3 items, and the AoC is not needed.\n4. But for an SFI there is an additional requirement: an FFS proficiency check for each type held. It has not been done.\n5. Two of three is not enough on its own, so the answer is No.",
+        "why": "Two of three is not enough without the FFS proficiency check for each type held.\n\nThe 3 SFI revalidation items:\n1. Hours as instructor or examiner in FSTDs (a minimum total, and a minimum within the last 12 months)\n2. Refresher training\n3. An assessment of competence (AoC)\n\nHow the logic works:\n1. Hours item: 80 h is over 50 and 25 recent hours is over 15, so it is met.\n2. Refresher training is done, so it is met.\n3. That makes 2 of 3 items, and the AoC is not needed.\n4. But for an SFI there is an additional requirement: an FFS proficiency check for each type held. It has not been done.\n5. Two of three is not enough on its own, so the answer is No.",
         "ref": "FCL.940.SFI(b)"
       },
       {
@@ -18719,14 +18719,14 @@
         "n": 45,
         "tag": "UK and EASA",
         "part": 3,
-        "q": "SFI and SFE both expire on 31 August. All SFE items are done. For the SFI you have the SFI refresher, the FFS proficiency check and 30 FSTD hours, but no AoC. Where do you stand?\n\nThe 3 SFI revalidation items:\n1. Hours as instructor or examiner in FSTDs (a minimum total, and a minimum within the last 12 months)\n2. Refresher training\n3. An assessment of competence (AoC)",
+        "q": "SFI and SFE both expire on 31 August. All SFE items are done. For the SFI you have the SFI refresher, the FFS proficiency check and 30 FSTD hours, but no AoC. Where do you stand?",
         "o": [
           "Both can be revalidated, because the examining events also cover the SFI",
           "The SFI is not yet met, and without a valid SFI you cannot examine on the SFE",
           "Revalidating the SFE revalidates the SFI automatically for another three years"
         ],
         "a": 1,
-        "why": "Only 1 of 3 SFI items is met. A second is needed before expiry, and one of the two must be the AoC if the last revalidation had none.\n\nHow the logic works:\n1. SFI refresher: done, so 1 item met.\n2. 30 FSTD hours is under the 50 needed, so the hours item is not met.\n3. AoC: not done, so not met.\n4. That is 1 of 3. The FFS proficiency check is extra and does not count as an item.\n5. A second item is needed before expiry, and one of the two must be the AoC if the last revalidation had none.\n6. Without a valid SFI you cannot examine on the SFE, so the answer is B.",
+        "why": "Only 1 of 3 SFI items is met. A second is needed before expiry, and one of the two must be the AoC if the last revalidation had none.\n\nThe 3 SFI revalidation items:\n1. Hours as instructor or examiner in FSTDs (a minimum total, and a minimum within the last 12 months)\n2. Refresher training\n3. An assessment of competence (AoC)\n\nHow the logic works:\n1. SFI refresher: done, so 1 item met.\n2. 30 FSTD hours is under the 50 needed, so the hours item is not met.\n3. AoC: not done, so not met.\n4. That is 1 of 3. The FFS proficiency check is extra and does not count as an item.\n5. A second item is needed before expiry, and one of the two must be the AoC if the last revalidation had none.\n6. Without a valid SFI you cannot examine on the SFE, so the answer is B.",
         "ref": "FCL.940.SFI(a), (c); FCL.1000(a)(1); FCL.1025(d)"
       },
       {
@@ -19000,28 +19000,28 @@
         "n": 65,
         "tag": "UK and EASA",
         "part": 5,
-        "q": "You have not instructed at all in the last 12 months. Can a TRI(A) still be revalidated, medical questions aside?\n\nThe 3 TRI(A) revalidation items:\n1. A course session (simulator or air exercise, as part of a complete type rating or recurrent course)\n2. TRI refresher training\n3. An assessment of competence (AoC)",
+        "q": "You have not instructed at all in the last 12 months. Can a TRI(A) still be revalidated, medical questions aside?",
         "o": [
           "No: an instructional session is compulsory",
           "Yes: refresher training and an AoC are two of the three",
           "No: only renewal is possible"
         ],
         "a": 1,
-        "why": "The AoC and refresher must still fall in the last 12 months.\n\nHow the logic works:\n1. With no instruction in 12 months, the course session item is not available to you.\n2. The refresher and the AoC are two of the three items.\n3. Both must fall in the last 12 months, but 2 of 3 is enough, so a TRI(A) can still be revalidated (medical questions aside).",
+        "why": "The AoC and refresher must still fall in the last 12 months.\n\nThe 3 TRI(A) revalidation items:\n1. A course session (simulator or air exercise, as part of a complete type rating or recurrent course)\n2. TRI refresher training\n3. An assessment of competence (AoC)\n\nHow the logic works:\n1. With no instruction in 12 months, the course session item is not available to you.\n2. The refresher and the AoC are two of the three items.\n3. Both must fall in the last 12 months, but 2 of 3 is enough, so a TRI(A) can still be revalidated (medical questions aside).",
         "ref": "FCL.940.TRI(a)(1)"
       },
       {
         "n": 66,
         "tag": "UK and EASA",
         "part": 5,
-        "q": "You have no FSTD hours as SFI. You have the refresher, the AoC and the FFS proficiency check. Can the SFI be revalidated?\n\nThe 3 SFI revalidation items:\n1. Hours as instructor or examiner in FSTDs (a minimum total, and a minimum within the last 12 months)\n2. Refresher training\n3. An assessment of competence (AoC)",
+        "q": "You have no FSTD hours as SFI. You have the refresher, the AoC and the FFS proficiency check. Can the SFI be revalidated?",
         "o": [
           "No: 50 hours are always required",
           "No: 15 recent hours are always required",
           "Yes: two of the three items are met, plus the check"
         ],
         "a": 2,
-        "why": "The hours are one option, not a minimum for everyone.\n\nHow the logic works:\n1. Hours item: you have none, so it is not met. But hours are one option, not a minimum for everyone.\n2. Refresher: met. AoC: met. That is 2 of 3.\n3. The FFS proficiency check is also done, so the extra requirement is met.\n4. So the SFI can be revalidated.",
+        "why": "The hours are one option, not a minimum for everyone.\n\nThe 3 SFI revalidation items:\n1. Hours as instructor or examiner in FSTDs (a minimum total, and a minimum within the last 12 months)\n2. Refresher training\n3. An assessment of competence (AoC)\n\nHow the logic works:\n1. Hours item: you have none, so it is not met. But hours are one option, not a minimum for everyone.\n2. Refresher: met. AoC: met. That is 2 of 3.\n3. The FFS proficiency check is also done, so the extra requirement is met.\n4. So the SFI can be revalidated.",
         "ref": "FCL.940.SFI(a), (b)"
       },
       {
