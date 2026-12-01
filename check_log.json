@@ -3,37 +3,37 @@
  "core": {
   "EASA EDD": {
    "held": "2026/Q4 (01.10.2026)",
-   "lastChecked": "2026-11-30",
-   "status": "2026-11-30: no newer issue shown - EASA aircrew domain page links Examiner_Differences_Document_version_2026Q4_0.pdf (link title, tool summary; no date); download page and /en/examiner-differences-document permission unanswered",
-   "lastAttempt": "2026-11-30"
+   "lastChecked": "2026-12-01",
+   "status": "2026-12-01: no newer issue shown - EASA aircrew domain page links Examiner_Differences_Document_version_2026Q4_0.pdf (link title, tool summary; no date); download page 16659 and /en/examiner-differences-document permission unanswered",
+   "lastAttempt": "2026-12-01"
   },
   "UK CAA Doc 24(A)": {
    "held": "Version 6 (28-Nov-2024)",
-   "lastChecked": "2026-11-30",
-   "status": "2026-11-30: unchanged - CAA publication page (data-and-publications address) and series listing show Current, Version 6, 28-Nov-2024; PDF not opened; our-work address permission unanswered",
-   "lastAttempt": "2026-11-30"
+   "lastChecked": "2026-12-01",
+   "status": "2026-12-01: unchanged - CAA flight crew standards documents series listing shows Standards Document 24(A) Current, version date 28-Nov-2024 (listing gives no version number); both publication page addresses permission unanswered",
+   "lastAttempt": "2026-12-01"
   },
   "FAA ATP ACS": {
    "held": "FAA-S-ACS-11A",
-   "lastChecked": "2026-11-28",
-   "status": "2026-11-30: not confirmed - FAA ACS listing permission unanswered (last read 2026-11-28); September 2026 special edition advisory mentions no ACS edition change; atp_acs.pdf found by search is the old FAA-S-ACS-11 Change 1 (June 2019)",
-   "lastAttempt": "2026-11-30"
+   "lastChecked": "2026-12-01",
+   "status": "2026-12-01: unchanged - FAA ACS listing shows FAA-S-ACS-11A, April 2024, \"Effective May 31, 2024\"; page last updated 16 September 2026",
+   "lastAttempt": "2026-12-01"
   },
   "14 CFR 61.43": {
    "held": "Amdt 61-157 (Nov 21 2024)",
    "lastChecked": "2026-11-28",
-   "status": "2026-11-30: not fully re-confirmed - FR 2026-23786 (23 Nov 2026, effective same day) shows no change to 61.43; it changes the Part 61 authority citation (not quoted in app; likely the difference noted 2026-11-28); document partly read verbatim; consolidated text not read",
-   "lastAttempt": "2026-11-30"
+   "status": "2026-12-01: not fully re-confirmed - no later amendment found by search; FR 2026-13003 (proposed rule, preamble names 61.7 and 61.11 only) and FR 2026-19843 (policy notice) do not amend it; consolidated text not read (ecfr.gov blocked, not attempted)",
+   "lastAttempt": "2026-12-01"
   },
   "14 CFR 121.424/.427/.433/.440/.441": {
    "lastChecked": "2026-11-30",
-   "status": "2026-11-30: partial - no change seen in FR 2026-23786 (tool summary for Parts 121/142) or FR 2026-23963; consolidated text not read (ecfr.gov blocked, not attempted)",
-   "lastAttempt": "2026-11-30"
+   "status": "2026-12-01: not re-confirmed - searches showed no new amendment; FR documents opened (2026-13003, 2026-19843, 2026-11185) do not amend these sections; 30 November and 1 December issues not read; ecfr.gov blocked, not attempted",
+   "lastAttempt": "2026-12-01"
   },
   "14 CFR Part 142": {
    "lastChecked": null,
-   "status": "2026-11-30: partial - no change seen in FR 2026-23786 (tool summary) or FR 2026-23963; no held quotation compared",
-   "lastAttempt": "2026-11-30"
+   "status": "2026-12-01: not re-confirmed - as for Part 121; no held quotation compared",
+   "lastAttempt": "2026-12-01"
   },
   "EASA Part-FCL Subpart K, AMC/GM, FEM Module 5.1 vs Dropbox copies": {
    "lastChecked": "2026-11-30",
@@ -54,18 +54,18 @@
   },
   "DK": {
    "lastChecked": null,
-   "status": "2026-11-26: not checked: examiner.dk pages and FSTD guidelines PDF fetch permission unanswered; only 2023-2025 examiner seminar slides read (no notice periods, addresses or retest rules in them)",
-   "lastAttempt": "2026-11-26"
+   "status": "2026-12-01: not checked: examiner.dk pages and guidelines PDF permission unanswered; only an undated examiner training schematic PDF read (no held item in it)",
+   "lastAttempt": "2026-12-01"
   },
   "AT": {
    "lastChecked": null,
-   "status": "2026-11-26: not checked: flight examiners page, forms page and form 131 fetch permission unanswered; two form 045 PDFs not fetched (ROBOTS_UNREACHABLE); only a fee notice page and a 2014 Version 4.0 manual (older than held 6.0) read",
-   "lastAttempt": "2026-11-26"
+   "status": "2026-12-01: not checked: flight examiners page, forms page and form PDFs permission unanswered; only the examination fee notice page read",
+   "lastAttempt": "2026-12-01"
   },
   "BE": {
    "lastChecked": null,
-   "status": "2026-11-26: blocked: CAPTCHA on mobiliteit.d8.pr.belgium.be and on a mobilit.belgium.be document; other held pages fetch permission unanswered",
-   "lastAttempt": "2026-11-26"
+   "status": "2026-12-01: not checked: mobilit.fgov.be forms and mobilit.belgium.be publication pages permission unanswered (no CAPTCHA seen this run)",
+   "lastAttempt": "2026-12-01"
   },
   "BG": {
    "lastChecked": "2026-11-26",
@@ -79,8 +79,8 @@
   },
   "CY": {
    "lastChecked": null,
-   "status": "2026-11-27: not checked: DCA page fetch permission unanswered; EDD 3.5 read and agrees with app",
-   "lastAttempt": "2026-11-27"
+   "status": "2026-12-01: not checked: DCA page and LIC-056 permission unanswered; LIC-055 fetch error ROBOTS_UNREACHABLE",
+   "lastAttempt": "2026-12-01"
   },
   "CZ": {
    "lastChecked": "2026-11-27",
@@ -118,9 +118,9 @@
    "lastAttempt": "2026-11-28"
   },
   "IS": {
-   "lastChecked": null,
-   "status": "2026-11-28: not checked: forms page and form PDFs fetch permission unanswered; island.is practical test page fetch error (client_error)",
-   "lastAttempt": "2026-11-28"
+   "lastChecked": "2026-12-01",
+   "status": "2026-12-01: partial (notice periods and address examiner@icetra.is not on pages read): forms list and LF-1.240 V.10 (19.03.2024) read, held quotations compared in part and agree; LF-443 still listed; LF-483 PBN declaration listed, not held (reported)",
+   "lastAttempt": "2026-12-01"
   },
   "LI": {
    "lastChecked": "2026-11-28",
@@ -193,8 +193,9 @@
    "lastAttempt": "2026-11-30"
   },
   "CH": {
-   "lastChecked": null,
-   "status": "not checked"
+   "lastChecked": "2026-12-01",
+   "status": "2026-12-01: difference drafted for approval: dLIS page (applications available; unlisted ones by paper and scan; no extra Flexco notification). Examination Guide ISS 3 REV 7 and Examiner System ISS 1 REV 6 still listed (1 September 2026), both partly read. Forms list titles 60.532 \"ATPL(H)\" under aeroplane heading (reported). 60.530 PDF permission unanswered",
+   "lastAttempt": "2026-12-01"
   }
  }
 }
