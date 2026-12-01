@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "2026-12-01f",
+  "contentVersion": "2026-12-01g",
   "checkedDate": "2026-12-01",
   "eddIssue": "2026/Q4",
   "atEasa": "**No autothrottle rule.** The raw-data ILS is “manually, without flight director” only; brief your policy and note it on the form. Manual flight (3.1): no autopilot, no autothrust. EASA FEM Module 5.1 (V2021.1) gives no autothrust rule for items 3.8.3.1, 3.8.3.4 or 4.4, and does not say what to do if autothrust engages in a go-around.",
@@ -18094,7 +18094,18 @@
       "Part 3. Renewal and new certificates",
       "Part 4. The traps",
       "Part 5. Medical loss and your instructor certificate",
-      "Part 6. Closing the gaps"
+      "Part 6. Closing the gaps",
+      "Instructors and examiners: Holding an instructor or examiner certificate",
+      "Instructors and examiners: TRI and SFI: privileges, extensions, courses and assessments of competence",
+      "Instructors and examiners: Examiners: privileges, standardisation, conduct and reports",
+      "Instructors and examiners: UK examiner and instructor assessments of competence",
+      "Instructors and examiners: Medicals: when they are and are not needed",
+      "Instructors and examiners: Renewal and calculation traps",
+      "Aircraft performance: Take-off performance and engine failure on take-off",
+      "Aircraft performance: Take-off flight path, obstacle clearance and bank angles",
+      "Aircraft performance: Landing performance",
+      "Aircraft performance: Test items: engine failure, rejected take-off, ILS and landing",
+      "Aircraft performance: Go-around and missed approach: start, finish and tolerances"
     ],
     "questions": [
       {
@@ -19121,6 +19132,2196 @@
         "a": 2,
         "why": "At least 500 of the 1,500 hours must be as PIC.",
         "ref": "FCL.1010.TRE(a)(1)"
+      },
+      {
+        "n": 74,
+        "tag": "UK and EASA",
+        "part": 6,
+        "q": "What is the minimum age to be issued an instructor certificate?",
+        "o": [
+          "21",
+          "18",
+          "Part-FCL sets no minimum age",
+          "21, and 25 for an SFI"
+        ],
+        "a": 1,
+        "why": "FCL.915(a) says applicants for the issue of an instructor certificate shall be at least 18 years of age. It is a general rule, with no higher age for the TRI or SFI.",
+        "ref": "FCL.915(a)"
+      },
+      {
+        "n": 75,
+        "tag": "EASA",
+        "part": 6,
+        "q": "A competent authority issues a specific instructor certificate because a new aircraft type has entered an operator's fleet. What limits it?",
+        "o": [
+          "Valid for 3 years like any instructor certificate, but only on the new type",
+          "Limited to the new type, with no time limit while it stays in service",
+          "Limited to the training flights needed, and valid for no more than 1 year",
+          "Valid for 2 years, renewable once if the type stays in service"
+        ],
+        "a": 2,
+        "why": "Special conditions: the certificate covers only the training flights needed for the new aircraft or course, and its validity shall not in any case exceed 1 year. A holder who then wants a normal instructor certificate must meet the prerequisites and revalidation requirements for that category.",
+        "ref": "FCL.900(b)(1)-(2)"
+      },
+      {
+        "n": 76,
+        "tag": "EASA",
+        "part": 6,
+        "q": "No qualified examiner is available for a test. What may the competent authority do?",
+        "o": [
+          "Waive the test and issue the rating on the strength of the training record",
+          "Extend an expired examiner certificate by up to 3 months, case by case",
+          "Let any instructor conduct the test without a specific authorisation",
+          "Authorise inspectors or examiners who lack the instructor, type or class rating, case by case"
+        ],
+        "a": 3,
+        "why": "FCL.1000(b)(3): where no qualified examiner is available, the authority may, case by case, authorise inspectors or examiners who do not meet the relevant instructor, type or class rating requirements in (a). It is an authorisation by the authority, not a general relaxation.",
+        "ref": "FCL.1000(b)(3)"
+      },
+      {
+        "n": 77,
+        "tag": "UK and EASA",
+        "part": 6,
+        "q": "How much flight time as a pilot on multi-pilot aeroplanes does an applicant for a TRI(MPA) certificate need?",
+        "o": [
+          "1 500 hours",
+          "500 hours, of which 100 as an instructor",
+          "1 000 hours, of which 500 as PIC",
+          "1 500 hours, of which 500 as PIC"
+        ],
+        "a": 0,
+        "why": "The TRI(MPA) rule asks for 1 500 hours as a pilot on multi-pilot aeroplanes, with no PIC element. The TRE(A) rule is the one that adds at least 500 hours as PIC to the 1 500 hours.\n\nHow the logic works:\n1. TRI(MPA): 1 500 hours multi-pilot, then 30 route sectors on type in the 12 months before application.\n2. TRE(A): 1 500 hours multi-pilot of which 500 PIC, plus a TRI certificate for the type.\n3. So the 'of which 500 as PIC' options belong to the TRE, not the TRI.",
+        "ref": "FCL.915.TRI(b)(1); FCL.1010.TRE(a)(1)"
+      },
+      {
+        "n": 78,
+        "tag": "UK and EASA",
+        "part": 6,
+        "q": "Which pilot licence must an applicant for a TRI certificate hold?",
+        "o": [
+          "An ATPL only, in the applicable aircraft category",
+          "A CPL, MPL or ATPL in the applicable category",
+          "A PPL with an IR, in the applicable aircraft category",
+          "No licence at all, as the TRI instruction is in a simulator"
+        ],
+        "a": 1,
+        "why": "FCL.915.TRI(a) requires a CPL, MPL or ATPL in the applicable category. Contrast the SFI, where FCL.915.SFI(a) says hold or have held one of those licences.",
+        "ref": "FCL.915.TRI(a); FCL.915.SFI(a)"
+      },
+      {
+        "n": 79,
+        "tag": "UK and EASA",
+        "part": 6,
+        "q": "Which flight instruction counts towards the 50 hours for the initial issue of a TRE(A) certificate?",
+        "o": [
+          "Hours as an examiner of any other category, counted at half their value",
+          "Instruction on the type in the aircraft only, not in any FSTD or simulator",
+          "Instruction as a TRI, FI or SFI on the type, or in an FSTD representing it",
+          "Synthetic instruction as a TRI or SFI on the applicable type, and nothing else"
+        ],
+        "a": 2,
+        "why": "FCL.1010.TRE(a)(4) counts flight instruction as a TRI, FI or SFI in the applicable type or an FSTD representing that type.\n\nHow the logic works:\n1. The SFE rule is narrower: 50 hours of synthetic flight instruction as a TRI(A) or SFI(A) on the type.\n2. The TRE rule is wider because it lists FI hours as well, and allows the type or an FSTD.\n3. Hours as an examiner of another category are not listed in either rule.",
+        "ref": "FCL.1010.TRE(a)(4); FCL.1010.SFE(a)(3)"
+      },
+      {
+        "n": 80,
+        "tag": "UK and EASA",
+        "part": 6,
+        "q": "Which statement about the licence and type rating needed for an initial SFE(A) certificate on multi-pilot aeroplanes is correct?",
+        "o": [
+          "Hold or have held an ATPL(A) and a type rating, and hold an SFI(A) for the type",
+          "Currently hold an ATPL(A) and a valid, current type rating on the type",
+          "Hold an ATPL(A) but no type rating is needed, as the SFI(A) covers it",
+          "Hold an SFI(A) certificate only, with no licence or type rating needed"
+        ],
+        "a": 0,
+        "why": "FCL.1010.SFE(a)(1) says hold or have held an ATPL(A) and a type rating, hold an SFI(A) certificate for the type, and have at least 1 500 hours as a pilot of multi-pilot aeroplanes.\n\nHow the logic works:\n1. 'Hold or have held' means the ATPL and the type rating need not be current.\n2. A type rating is still part of the requirement, so it is not optional.\n3. The SFI certificate for the type is a separate, current requirement.",
+        "ref": "FCL.1010.SFE(a)(1)"
+      },
+      {
+        "n": 81,
+        "tag": "UK and EASA",
+        "part": 6,
+        "q": "How long must you have been a TRE(A) before an (a)(5) privilege to assess TRI and SFI candidates can be given?",
+        "o": [
+          "At least 3 years as a TRE, plus specific training for the assessment",
+          "At least 1 year as a TRE, plus specific training for the assessment",
+          "At least 3 years as a TRE, with no further training being needed",
+          "At least 5 years as a TRE, with no training needed for the assessment"
+        ],
+        "a": 0,
+        "why": "FCL.1005.TRE(a)(5) needs at least 3 years as a TRE and specific training for the assessment of competence under FCL.1015(b). UK Doc 24(A) A10.1.4 repeats this for the SFE(A).\n\nHow the logic works:\n1. Both conditions are needed together: time served and training.\n2. Two years ten months as a TRE, with the training done, is therefore not enough.\n3. The training is the 2 instructor assessments described in FCL.1015(b).",
+        "ref": "FCL.1005.TRE(a)(5); FCL.1005.SFE(a)(5); Doc 24(A) A10.1.4"
+      },
+      {
+        "n": 82,
+        "tag": "UK and EASA",
+        "part": 6,
+        "q": "An SFE(A) conducts the assessment of competence of an SFI. On what device may it be carried out?",
+        "o": [
+          "Only an FFS, because FTDs may not be used for assessments",
+          "Only the aircraft, with the SFI in the right-hand seat",
+          "The applicable FSTD, which need not be an FFS",
+          "Only an FFS of the examiner's own qualified type"
+        ],
+        "a": 2,
+        "why": "FCL.1005.SFE(a) gives the SFE privileges 'in an FFS, or for the assessments in point (5) on the applicable FSTD'. So the SFI's own device can be used, for example an FTD 2/3, when that is the device the SFI is approved on.",
+        "ref": "FCL.1005.SFE(a)"
+      },
+      {
+        "n": 83,
+        "tag": "UK and EASA",
+        "part": 6,
+        "q": "An SFI wants to instruct for the issue of an IR. In addition to holding or having held the IR, what does FCL.905.SFI(a)(2) require?",
+        "o": [
+          "Completion of an IRI training course",
+          "A valid FI certificate",
+          "3 years as an SFI",
+          "An assessment of competence in the aircraft"
+        ],
+        "a": 0,
+        "why": "SFI privileges for revalidation and renewal of an IR need only that the SFI holds or has held the IR. For the issue of an IR, the SFI must also have completed an IRI training course.",
+        "ref": "FCL.905.SFI(a)(1)-(2)"
+      },
+      {
+        "n": 84,
+        "tag": "UK and EASA",
+        "part": 6,
+        "q": "Which privilege of a multi-pilot SFI(A) or TRI(MPA) needs the holder to hold or have held an FI(A) or IRI(A) certificate?",
+        "o": [
+          "MCC training given to a multi-pilot crew in a simulator",
+          "The basic phase of an MPL course",
+          "Renewal of a type rating on a multi-pilot aeroplane",
+          "Renewal of an instrument rating held by an airline pilot"
+        ],
+        "a": 1,
+        "why": "The TRI(MPA) and the multi-pilot SFI(A) may instruct the MPL course on the basic, intermediate and advanced phases, provided that, for the basic phase, they hold or have held an FI(A) or IRI(A). MCC training and type rating work carry no such condition.",
+        "ref": "FCL.905.TRI(a)(4)(iii); FCL.905.SFI(c)(3)"
+      },
+      {
+        "n": 85,
+        "tag": "UK and EASA",
+        "part": 6,
+        "q": "A TRI or SFI wants to conduct EBT practical assessment at an EBT operator. What does Part-FCL say the instructor must comply with?",
+        "o": [
+          "Part-ORO requirements for EBT instructor standardisation at that operator",
+          "An assessment of competence in the aircraft on the same type",
+          "50 hours of EBT instruction on the type, as an instructor",
+          "A TRE certificate on the type being assessed at the operator"
+        ],
+        "a": 0,
+        "why": "TRI and SFI privileges include conducting EBT practical assessment at an EBT operator, provided the instructor complies with the requirements of Part-ORO for EBT instructor standardisation at that operator.",
+        "ref": "FCL.905.TRI(b); FCL.905.SFI(e)"
+      },
+      {
+        "n": 86,
+        "tag": "UK and EASA",
+        "part": 6,
+        "q": "What does a TRI need before instructing for the issue of a TRI or SFI certificate?",
+        "o": [
+          "3 years as a TRI, and a TRE certificate for the type held at the time",
+          "50 hours as a TRI or SFI, and the syllabus conducted to an ATO head of training's satisfaction",
+          "An SFE certificate on the type and 50 hours of instructing in an aircraft",
+          "A 6-hour refresher seminar and 50 hours of examining on the type"
+        ],
+        "a": 1,
+        "why": "FCL.905.TRI(a)(2) lists two conditions together: 50 hours of instructional experience as a TRI or SFI, and having conducted the flight instruction syllabus of the relevant part of the TRI course to the satisfaction of the head of training of an ATO.",
+        "ref": "FCL.905.TRI(a)(2)"
+      },
+      {
+        "n": 87,
+        "tag": "UK and EASA",
+        "part": 7,
+        "q": "A TRI wants to extend privileges to a second type. In the 12 months before applying, they flew 16 route sectors on the new type, 9 of them in an FSTD. They have the technical training and passed the assessment of competence. Is the sector requirement met?",
+        "o": [
+          "Yes: FSTD sectors count in full as long as the total is 15 or more",
+          "Yes: 16 sectors is more than 15",
+          "No: only 7 FSTD sectors can count, so the total is 14 of the 15 needed",
+          "No: 30 sectors are needed to extend to a further type"
+        ],
+        "a": 2,
+        "why": "The extension rule asks for at least 15 route sectors, including take-offs and landings, on the type, and a maximum of 7 of them may be in an FSTD.\n\nHow the logic works:\n1. 16 sectors flown, of which 9 in an FSTD.\n2. Only 7 FSTD sectors may be counted, so the 2 extra FSTD sectors are ignored.\n3. Sectors that count: 7 FSTD + 7 other = 14.\n4. 14 is below 15, so the requirement is not met.\n5. The figure of 30 sectors belongs to the initial issue and renewal of a TRI, not to extension.",
+        "ref": "FCL.910.TRI(b)(1)"
+      },
+      {
+        "n": 88,
+        "tag": "UK and EASA",
+        "part": 7,
+        "q": "To extend a TRI(A) to a further type, to whom must the relevant sections of the assessment of competence be demonstrated?",
+        "o": [
+          "Any TRI who holds the type and has 3 years' experience",
+          "An FIE or a TRE qualified under Subpart K",
+          "An inspector of the authority, and no one else can do it",
+          "The ATO head of training, on behalf of the authority"
+        ],
+        "a": 1,
+        "why": "FCL.910.TRI(b)(3) requires the relevant sections of the assessment of competence to be passed in order to demonstrate the ability to instruct to an FIE or a TRE qualified under Subpart K.",
+        "ref": "FCL.910.TRI(b)(3)"
+      },
+      {
+        "n": 89,
+        "tag": "UK and EASA",
+        "part": 7,
+        "q": "Unless the OSD says otherwise, what is needed to extend an SFI's privileges to a further type in the same category?",
+        "o": [
+          "50 hours of FSTD instruction on the new type, in the 12 months before applying",
+          "A refresher seminar and an FFS proficiency check on the new type",
+          "15 route sectors on the new type and an assessment of competence in the aircraft",
+          "Type rating simulator content, technical and FSTD parts of the TRI course, and 3 hours under a TRE or SFE"
+        ],
+        "a": 3,
+        "why": "FCL.910.SFI lists three items: (a) the simulator content of the relevant type rating course, (b) the relevant technical training and FSTD content of the flight instruction syllabus of the TRI course, and (c) at least 3 hours of flight instruction related to SFI duties on a complete type rating course, under the supervision and to the satisfaction of a TRE or SFE qualified for this purpose.",
+        "ref": "FCL.910.SFI"
+      },
+      {
+        "n": 90,
+        "tag": "UK and EASA",
+        "part": 7,
+        "q": "What are an SFI's privileges restricted to?",
+        "o": [
+          "The FSTD types that are listed on the holder's TRI certificate",
+          "The FTD 2/3 or FFS of the type in which the SFI course was taken",
+          "The FFS only, never an FTD, even on the type the SFI trained on",
+          "Any FSTD of any type in the same category of aircraft as the course"
+        ],
+        "a": 1,
+        "why": "FCL.910.SFI restricts SFI privileges to the FTD 2/3 or FFS of the type in which the SFI course was taken. Extension to further types needs the steps in the same rule.",
+        "ref": "FCL.910.SFI"
+      },
+      {
+        "n": 91,
+        "tag": "UK and EASA",
+        "part": 7,
+        "q": "A licence shows 'TRI/r LIFUS LT'. What does it mean?",
+        "o": [
+          "A TRI restricted to rating renewals, with LIFUS and landing training privileges",
+          "A TRI trained in FSTDs only (restricted), with LIFUS and landing training in the aircraft",
+          "A TRI renewed in an FSTD, with a line check and a landing check completed",
+          "A TRI restricted to the aircraft, with LIFUS and landing training in an FFS"
+        ],
+        "a": 1,
+        "why": "The guidance material annotates FSTD-only TRI training as 'TRI/r' (r for restricted). LIFUS adds the line flying under supervision privilege and 'LT' means landing training, each only if the TRI course included that training.",
+        "ref": "FCL.910.TRI(a); GM1 FCL.910.TRI"
+      },
+      {
+        "n": 92,
+        "tag": "UK and EASA",
+        "part": 7,
+        "q": "What hours does the TRI training course contain for multi-pilot aircraft?",
+        "o": [
+          "25 hours of teaching and learning, 10 hours of technical training and 10 hours of flight instruction",
+          "25 hours of teaching and learning, 5 hours of technical training and 10 hours of flight instruction",
+          "25 hours of teaching and learning, 10 hours of technical training and 5 hours of flight instruction",
+          "15 hours of teaching and learning, 10 hours of technical training and 10 hours of flight instruction"
+        ],
+        "a": 0,
+        "why": "FCL.930.TRI(ab) sets 25 hours of teaching and learning, 10 hours of technical training, and flight instruction of 5 hours for single-pilot aircraft and 10 hours for multi-pilot aircraft (aircraft or FSTD).",
+        "ref": "FCL.930.TRI(ab)"
+      },
+      {
+        "n": 93,
+        "tag": "UK and EASA",
+        "part": 7,
+        "q": "An applicant for an SFI certificate held an FI certificate that has since expired. What credit does the SFI course give?",
+        "o": [
+          "No credit at all, because the earlier FI certificate has expired",
+          "Full credit towards the whole SFI course, including the FSTD content",
+          "Full credit towards the 25 hours of teaching and learning",
+          "Full credit towards the FSTD content of the type rating course"
+        ],
+        "a": 2,
+        "why": "FCL.930.SFI(b)(2): an applicant who holds or has held an instructor certificate is fully credited towards the 25 hours of teaching and learning.\n\nHow the logic works:\n1. 'Holds or has held' covers the expired FI certificate.\n2. The credit is for the teaching and learning item only.\n3. The type rating FSTD content and the technical and FSTD parts of the TRI course still have to be done.\n4. Full credit for the whole course goes only to a holder of a TRI certificate for the type.",
+        "ref": "FCL.930.SFI(a), (b)(1)-(2)"
+      },
+      {
+        "n": 94,
+        "tag": "UK and EASA",
+        "part": 7,
+        "q": "Where is the assessment of competence for a TRI for multi-pilot aeroplanes conducted?",
+        "o": [
+          "In an FFS, and in an aircraft only if no FFS is available or accessible",
+          "In a classroom, as an oral examination covering the TRI syllabus",
+          "In the aircraft, always, with the examiner acting as pilot in command",
+          "In any FSTD, including an FNPT, whether or not an FFS is available"
+        ],
+        "a": 0,
+        "why": "FCL.935.TRI(a): the assessment for a TRI for MPA is conducted in an FFS. If no FFS is available or accessible, an aircraft is used.",
+        "ref": "FCL.935.TRI(a)"
+      },
+      {
+        "n": 95,
+        "tag": "UK and EASA",
+        "part": 7,
+        "q": "During an instructor's assessment of competence in an FSTD, where does the applicant sit and who acts as the 'student'?",
+        "o": [
+          "In the instructor seat, with an examiner, another instructor or a real crew member as student",
+          "In the instructor seat, with only the examiner acting as the student pilot",
+          "In the pilot seat, with the examiner flying as instructor throughout",
+          "In the pilot seat, with a student pilot who has never flown the type"
+        ],
+        "a": 0,
+        "why": "AMC1 FCL.935(d): the applicant occupies the seat normally used by the instructor (the instructor seat in an FSTD, the pilot seat in an aircraft). The examiner, another instructor or, for MPA in an FFS, a real crew member under instruction acts as the student.",
+        "ref": "AMC1 FCL.935(d)"
+      },
+      {
+        "n": 96,
+        "tag": "UK and EASA",
+        "part": 7,
+        "q": "An applicant fails one exercise during an instructor's assessment of competence. In principle, what follows?",
+        "o": [
+          "A retest after the instructor refresher seminar has been repeated",
+          "A retest covering all exercises, except those retaken separately",
+          "No retest, if the failure is within 6 months of the expiry date",
+          "A retest of the failed exercise only, within the same 6 months"
+        ],
+        "a": 1,
+        "why": "AMC1 FCL.935(f): all exercises should be completed within 6 months, and where possible on the same day. In principle, failure in any exercise requires a retest covering all exercises, apart from those that may be retaken separately. The examiner may also end the assessment at any stage if a retest is needed.",
+        "ref": "AMC1 FCL.935(f)"
+      },
+      {
+        "n": 97,
+        "tag": "UK and EASA",
+        "part": 7,
+        "q": "What is the minimum content of an SFI's assessment of competence?",
+        "o": [
+          "At least 1 hour of instruction related to SFI duties on the applicable FFS",
+          "At least 3 hours of instruction in the aircraft, in the right-hand seat",
+          "At least 6 hours of classroom teaching and learning, with no flying",
+          "At least 3 hours of instruction related to SFI duties on the FFS or FTD 2/3"
+        ],
+        "a": 3,
+        "why": "AMC4 FCL.935 sets this minimum for the SFI. UK Doc 24(A) A10.2.3 repeats it.",
+        "ref": "AMC4 FCL.935; Doc 24(A) A10.2.3"
+      },
+      {
+        "n": 98,
+        "tag": "UK and EASA",
+        "part": 7,
+        "q": "How is the refresher training for revalidation of a TRI or SFI certificate provided under the AMC?",
+        "o": [
+          "A 6-hour seminar, by e-learning, online meetings or face-to-face",
+          "A 16-hour face-to-face course held at an ATO, with no online option",
+          "A 3-hour simulator session on the type, with a completion certificate",
+          "12 hours of flight instruction, half of them in the aircraft itself"
+        ],
+        "a": 0,
+        "why": "AMC1 FCL.940.TRI and SFI: the revalidation refresher should be a seminar of 6 hours of learning, in any mix of e-learning, two-way online meetings and face-to-face seminars, with content selected from the listed items. Renewal is different: the ATO decides the amount case by case.",
+        "ref": "AMC1 FCL.940.TRI(a)(1)(ii); FCL.940.SFI(a)(2)"
+      },
+      {
+        "n": 99,
+        "tag": "UK and EASA",
+        "part": 7,
+        "q": "After refresher training for renewal of a TRI or SFI, what should the ATO issue and to whom is it shown?",
+        "o": [
+          "A letter to the authority, which the instructor shows at the next medical",
+          "A seminar certificate, which is shown to the examiner after the assessment",
+          "A logbook stamp only, with nothing shown to the examiner at all",
+          "A training completion certificate, shown to the examiner before the assessment"
+        ],
+        "a": 3,
+        "why": "AMC1 FCL.940: after refresher training the ATO issues a training completion certificate (or other document specified by the authority) describing the evaluation and training received. It should be presented to the examiner prior to the assessment of competence. The seminar completion certificate is for revalidation seminars.",
+        "ref": "AMC1 FCL.940.TRI/SFI (c)(2)"
+      },
+      {
+        "n": 100,
+        "tag": "UK and EASA",
+        "part": 8,
+        "q": "You provided 30 % of the required flight instruction on a rating course. May you conduct the skill test for the issue of that rating?",
+        "o": [
+          "Yes: the limit is 50 % of the required flight instruction on the course",
+          "Yes, if the authority is told in writing before the test takes place",
+          "Only if the applicant agrees in writing to be examined by you",
+          "No: more than 25 % of the required instruction bars you from the skill test"
+        ],
+        "a": 3,
+        "why": "FCL.1005(a) bars skill tests or assessments of competence for issue where the examiner provided more than 25 % of the required flight instruction. 30 % is above 25 %.",
+        "ref": "FCL.1005(a)"
+      },
+      {
+        "n": 101,
+        "tag": "UK and EASA",
+        "part": 8,
+        "q": "The candidate for a proficiency check is a close friend of the examiner. What does FCL.1005(b) say?",
+        "o": [
+          "Do not conduct it whenever you feel your objectivity may be affected",
+          "The check may go ahead if the friendship is noted on the report form",
+          "The rule applies to skill tests only, and not to proficiency checks",
+          "The rule applies only if you gave more than 25 % of the instruction"
+        ],
+        "a": 0,
+        "why": "FCL.1005(b) is separate from the 25 % rule in (a). It covers skill tests, proficiency checks and assessments of competence, and the guidance gives relatives, friends and economic interests as examples.\n\nHow the logic works:\n1. (a) is a numeric limit on skill tests and assessments for issue.\n2. (b) is a judgement test and names proficiency checks as well.\n3. So the friendship is dealt with under (b), whatever the instruction share.",
+        "ref": "FCL.1005(b); GM1 FCL.1005(b)"
+      },
+      {
+        "n": 102,
+        "tag": "UK and EASA",
+        "part": 8,
+        "q": "You hold an examiner certificate from authority X. The candidate's licence is from authority Y. What must you do before conducting the check?",
+        "o": [
+          "Nothing extra, because Part-FCL is the same in every Member State",
+          "Ask the candidate to hold a licence issued by authority X instead",
+          "Review the latest information on Y's national procedures and declare it on the report",
+          "Obtain written approval from authority Y before each check you conduct"
+        ],
+        "a": 2,
+        "why": "FCL.1015(c) says examiners shall not test applicants whose competent authority is not the one that issued the examiner's certificate unless they have reviewed the latest available information on that authority's national procedures. FCL.1030(b)(3)(iv) requires the report to declare it, and (v) a copy of the examiner certificate showing the scope of privileges.",
+        "ref": "FCL.1015(c); FCL.1030(b)(3)(iv)-(v)"
+      },
+      {
+        "n": 103,
+        "tag": "UK and EASA",
+        "part": 8,
+        "q": "What is the minimum length of an examiner standardisation course for examiners other than FE and FIE, under the AMC?",
+        "o": [
+          "5 days: 2 days of theory and 3 days of practical training",
+          "3 days: 1 of theory and at least 2 of practical training",
+          "1 day, divided between theory and practice, for all examiner categories",
+          "2 days: 1 day of theory and 1 day of practical training"
+        ],
+        "a": 1,
+        "why": "AMC1 FCL.1015(b): at least 1 day for the FE and FIE, and at least 3 days for other examiners, made up of 1 day of theory and at least 2 days of practical training with real or role-played checks. FCL.1015(b)(1) also requires the conduct of 2 tests, checks or assessments.",
+        "ref": "FCL.1015(b); AMC1 FCL.1015(b)"
+      },
+      {
+        "n": 104,
+        "tag": "UK and EASA",
+        "part": 8,
+        "q": "Who may assess an examiner applicant's competence for an examiner certificate?",
+        "o": [
+          "Any examiner with 3 years' experience, if the ATO agrees in writing",
+          "A TRE who holds the (a)(5) privilege on the applicant's type",
+          "An inspector of the authority, or a senior examiner it has specifically authorised",
+          "The head of training of the ATO where the examiner trained"
+        ],
+        "a": 2,
+        "why": "FCL.1020 requires the demonstration to an inspector of the competent authority or a senior examiner specifically authorised, covering briefing, conduct, assessment of the candidate, debriefing and recording. A TRE's (a)(5) privilege is for instructor assessments, not examiner assessments.",
+        "ref": "FCL.1020; AMC1 FCL.1020; FCL.1025"
+      },
+      {
+        "n": 105,
+        "tag": "UK and EASA",
+        "part": 8,
+        "q": "Which of your examiner events in the 12 months before expiry must meet an additional condition for revalidation?",
+        "o": [
+          "One event must involve two candidates checked in a single briefing",
+          "One event must be an instructor assessment of competence on the type",
+          "One event must be assessed by an inspector or authorised senior examiner",
+          "One event must be an EBT evaluation phase, assessed by the operator"
+        ],
+        "a": 2,
+        "why": "FCL.1025(b)(3): one of the events counted under (b)(1) must take place in the 12 months before expiry and either be assessed by an inspector or authorised senior examiner, or comply with FCL.1020.",
+        "ref": "FCL.1025(b)(3)"
+      },
+      {
+        "n": 106,
+        "tag": "EASA",
+        "part": 8,
+        "q": "You hold TRE and SFE certificates expiring on the same date. You complete 6 events and the refresher course, and pass an examiner assessment of competence for one of them in agreement with the authority. What follows under Part-FCL?",
+        "o": [
+          "Both lapse, because each certificate needs its own assessment",
+          "All your examiner privileges may be revalidated",
+          "Only the category in which you were assessed is revalidated",
+          "Only the SFE is revalidated"
+        ],
+        "a": 1,
+        "why": "FCL.1025(b) says that if an applicant holds privileges for more than one category of examiner, all examiner privileges may be revalidated if (b)(1), (b)(2) and FCL.1020 are met for one of the categories, in agreement with the authority. UK Doc 24(A) 10.7 is narrower: a combined TRE/SFE revalidation applies where the TRE is FFS only.",
+        "ref": "FCL.1025(b) (last paragraph); Doc 24(A) 10.7"
+      },
+      {
+        "n": 107,
+        "tag": "UK and EASA",
+        "part": 8,
+        "q": "After a test or check you must send the signed report to authorities. To which, and when?",
+        "o": [
+          "Applicant's licence authority and your certificate authority, without delay",
+          "Your own authority only, with the applicant's copy kept by you",
+          "The applicant's licence authority only, within 30 days of the check",
+          "The ATO only, with a summary sent at the end of the month"
+        ],
+        "a": 0,
+        "why": "FCL.1030(b)(3): provide the applicant with a signed report and submit without delay copies to the competent authority responsible for the applicant's licence and the one that issued the examiner certificate.",
+        "ref": "FCL.1030(b)(3)"
+      },
+      {
+        "n": 108,
+        "tag": "UK and EASA",
+        "part": 8,
+        "q": "For how long must an examiner keep records of the tests, checks and assessments of competence they performed?",
+        "o": [
+          "1 year",
+          "3 years",
+          "5 years",
+          "10 years"
+        ],
+        "a": 2,
+        "why": "FCL.1030(c): examiners shall maintain records for 5 years with details of all skill tests, proficiency checks and assessments of competence performed and their results.",
+        "ref": "FCL.1030(c)"
+      },
+      {
+        "n": 109,
+        "tag": "UK and EASA",
+        "part": 8,
+        "q": "An applicant has a partial pass or fail in a skill test or proficiency check. What must the examiner tell them?",
+        "o": [
+          "They must wait 28 days before a retest, and may fly meanwhile",
+          "They may exercise the privileges in a simulator only, until retested",
+          "They may not exercise the rating privileges until a full pass, and are told of further training and appeal",
+          "They may exercise the privileges until the next examiner reviews the check"
+        ],
+        "a": 2,
+        "why": "FCL.1030(b)(1): the examiner informs the applicant of the result. For a partial pass or fail, the applicant is told they may not exercise the privileges of the rating until a full pass, with any further training requirement and the right of appeal explained.",
+        "ref": "FCL.1030(b)(1)"
+      },
+      {
+        "n": 110,
+        "tag": "UK and EASA",
+        "part": 8,
+        "q": "On a pass in a proficiency check for revalidation, who may endorse the licence with the new expiry date?",
+        "o": [
+          "The head of training of the ATO, on the examiner's report",
+          "Only the authority that issued the licence, never an examiner",
+          "Any examiner, in every case, whatever the authority's wishes",
+          "The examiner, if specifically authorised by the applicant's licence authority"
+        ],
+        "a": 3,
+        "why": "FCL.1030(b)(2): the examiner endorses the licence or certificate with the new expiry date if specifically authorised by the competent authority responsible for the applicant's licence.",
+        "ref": "FCL.1030(b)(2)"
+      },
+      {
+        "n": 111,
+        "tag": "UK and EASA",
+        "part": 8,
+        "q": "What additional condition applies to an examiner who conducts a check in the aircraft rather than in an FFS?",
+        "o": [
+          "Have a second examiner present, who observes the whole check",
+          "Be qualified to act as PIC in the aircraft during the check",
+          "Hold a TRI certificate with FFS privileges only on the type",
+          "Hold an FI certificate on the type, with an instructor's seat entry"
+        ],
+        "a": 1,
+        "why": "FCL.1000(a)(2): examiners shall be qualified to act as PIC in the aircraft during a skill test, proficiency check or assessment of competence if conducted on the aircraft.\n\nHow the logic works:\n1. Acting as PIC means exercising the privileges of a CPL, MPL or ATPL.\n2. Under MED.A.030(c)(5), the holder of those licences shall hold a valid class 1 medical certificate when exercising them.\n3. So an aircraft check brings in the licence and the class 1 medical for the examiner in a way an FFS check does not.",
+        "ref": "FCL.1000(a)(2); MED.A.030(c)(5)"
+      },
+      {
+        "n": 112,
+        "tag": "UK",
+        "part": 8,
+        "q": "Under UK Doc 24(A), what may be appropriate if an examiner's recency falls below 2 events per year?",
+        "o": [
+          "An immediate return to the examiner standardisation course at the ATO",
+          "Surrender of the certificate to the CAA until recency is restored",
+          "Observation by a Senior Examiner or experienced examiner to confirm competence",
+          "The certificate lapses immediately, and a renewal is required at once"
+        ],
+        "a": 2,
+        "why": "Doc 24(A) 9.4: the requirement is 6 events over three years, and if the recency falls below 2 events per year observation by a Senior Examiner or experienced examiner may be appropriate. Heads of Training should decide, with CAA guidance if in doubt.",
+        "ref": "Doc 24(A) 9.4"
+      },
+      {
+        "n": 113,
+        "tag": "UK",
+        "part": 9,
+        "q": "How far ahead must an application for a UK examiner revalidation assessment of competence (EAoC) be sent to examiners@caa.co.uk?",
+        "o": [
+          "At least 4 weeks before the requested date, with the fee",
+          "At least 2 weeks before the requested date, with the fee",
+          "At least 8 weeks before the requested date, with the fee",
+          "At least 16 weeks before the requested date, with the fee"
+        ],
+        "a": 2,
+        "why": "Doc 24(A) 13.1.2: for a revalidation, the EAoC application and fee are first sent a minimum of eight weeks before the requested date. 16 weeks is the normal period for an initial application, once the standardisation course has been booked (13.1.1).",
+        "ref": "Doc 24(A) 13.1.1-13.1.2"
+      },
+      {
+        "n": 114,
+        "tag": "UK",
+        "part": 9,
+        "q": "For an initial UK examiner application, how long before the requested EAoC should the application normally be submitted?",
+        "o": [
+          "At least 16 weeks, once the standardisation course is booked",
+          "At least 8 weeks, counted from the day the standardisation course ends",
+          "At least 4 weeks, before the standardisation course has been booked",
+          "At least 6 months, with the fee paid on the day of the EAoC itself"
+        ],
+        "a": 0,
+        "why": "Doc 24(A) 13.1.1: once the Examiner Standardisation course has been booked, the applicant submits an application and fee to examiners@caa.co.uk, normally at least 16 weeks before the requested EAoC.",
+        "ref": "Doc 24(A) 13.1.1"
+      },
+      {
+        "n": 115,
+        "tag": "UK",
+        "part": 9,
+        "q": "Which UK EAoCs must always be conducted by a UK CAA Training Inspector?",
+        "o": [
+          "Renewal EAoCs only, because they follow a lapse in privileges",
+          "Initial TRE EAoCs only, with SFE EAoCs left to Senior Examiners",
+          "Every revalidation EAoC, whatever the examiner's experience",
+          "Initial SFE and TRE EAoCs, and each third revalidation"
+        ],
+        "a": 3,
+        "why": "Doc 24(A) EAoC 14.3.1: initial SFE, TRE, and each third revalidation EAoCs shall always be conducted by a UK CAA Training Inspector. Senior Examiner AoCs also always go to a Training Inspector. Renewal AoCs may be delegated to a suitable Senior Examiner, though Flight Operations may require a Training Inspector.",
+        "ref": "Doc 24(A) EAoC 14.3.1"
+      },
+      {
+        "n": 116,
+        "tag": "UK",
+        "part": 9,
+        "q": "What does the UK say about the crew under check in an EAoC?",
+        "o": [
+          "A crew of two examiners is acceptable, as it speeds up scheduling",
+          "Representative and properly constituted: two examiners as crew is not acceptable",
+          "It should include a Senior Examiner as one of the candidates",
+          "Instructors should be scheduled routinely as the candidates"
+        ],
+        "a": 1,
+        "why": "EAoC A1.2: the crew should be representative and properly constituted, should not normally contain a Senior Examiner or another examiner, and two examiners or Senior Examiners is not acceptable. For initial EAoCs the crew should contain no examiners. The reason is that their presence may compromise the assessor's judgement.",
+        "ref": "Doc 24(A) EAoC A1.2"
+      },
+      {
+        "n": 117,
+        "tag": "UK",
+        "part": 9,
+        "q": "A UK EAoC for the initial issue or revalidation is conducted in a simulator. Which basis is NOT acceptable?",
+        "o": [
+          "Observation of an LOE",
+          "A skill test",
+          "An operator proficiency check",
+          "A licence proficiency check"
+        ],
+        "a": 0,
+        "why": "EAoC A1.3: in a simulator the check shall be a skill test, licence proficiency check, operator proficiency check, or a combination. Observation of an LOE is not acceptable, and an EAoC may not be conducted wholly or partly in the SBT phase of a mixed EBT programme.",
+        "ref": "Doc 24(A) EAoC A1.3"
+      },
+      {
+        "n": 118,
+        "tag": "UK",
+        "part": 9,
+        "q": "A UK examiner holds (a)(5) privileges. Which of these is acceptable, and encouraged, for revalidating the examiner certificate?",
+        "o": [
+          "Nothing: only a skill test or proficiency check may be observed",
+          "Observation of an instructor assessment of competence they conduct",
+          "Observation of an LOE",
+          "Observation of a type rating lecture"
+        ],
+        "a": 1,
+        "why": "EAoC A1.3: for examiners holding (a)(5) privileges, observation of an instructor AoC is acceptable for revalidating an examiner certificate and is to be encouraged.",
+        "ref": "Doc 24(A) EAoC A1.3"
+      },
+      {
+        "n": 119,
+        "tag": "UK",
+        "part": 9,
+        "q": "A UK examiner wants to extend the certificate to a further type. Is an EAoC required?",
+        "o": [
+          "Yes, a full EAoC is needed on every new type added to the certificate",
+          "Yes, but only if the further type is added with aircraft privileges",
+          "No, but extra practical training and a further examiner check may be required",
+          "No, and nothing more is ever needed once the type rating is held"
+        ],
+        "a": 2,
+        "why": "EAoC A1.4: extension to further types does not need an assessment of competence, but further practical training may be required, at least one test or check profile under supervision on the type. Adding aircraft privileges is different: it needs an EAoC.",
+        "ref": "Doc 24(A) EAoC A1.4"
+      },
+      {
+        "n": 120,
+        "tag": "UK",
+        "part": 9,
+        "q": "A UK TRE has FFS privileges on type A and aircraft privileges on type B. What does revalidation need?",
+        "o": [
+          "One assessment is enough if it is flown on the longer-validity type",
+          "One assessment of competence in the FFS on type A covers both",
+          "Two separate assessments of competence",
+          "One assessment of competence in the aircraft on type B covers both"
+        ],
+        "a": 2,
+        "why": "EAoC 10.10: if an examiner holds FFS privileges on one type and aircraft privileges on another type, two separate assessments of competence are required.",
+        "ref": "Doc 24(A) EAoC 10.10"
+      },
+      {
+        "n": 121,
+        "tag": "UK",
+        "part": 9,
+        "q": "What result fails a UK EAoC?",
+        "o": [
+          "Two grades of 2 in separate competencies",
+          "Any competency graded below 4",
+          "An average grade below 3",
+          "A grade of 1 in any competency"
+        ],
+        "a": 3,
+        "why": "EAoC A1.7.5: a grade of 1 in any competency fails the EAoC, and remedial training is required before another AoC. A failed EAoC is recorded on SRG2199 or the TS10 failure form.",
+        "ref": "Doc 24(A) EAoC A1.7.5"
+      },
+      {
+        "n": 122,
+        "tag": "UK",
+        "part": 9,
+        "q": "After a successful UK EAoC, if required, a provisional authority or temporary certificate is issued. For what period is it dated?",
+        "o": [
+          "2 weeks",
+          "8 weeks",
+          "6 months",
+          "4 weeks"
+        ],
+        "a": 1,
+        "why": "EAoC A1.7.5(a): on a pass, complete TS10 and email it to examiners@caa.co.uk, and if required issue a provisional authority or temporary certificate dated for an 8-week validity.",
+        "ref": "Doc 24(A) EAoC A1.7.5 a)"
+      },
+      {
+        "n": 123,
+        "tag": "UK",
+        "part": 9,
+        "q": "You are renewing an expired UK examiner certificate. You did the examiner refresher course on 14 January 2026 and the EAoC is on 20 February 2027. What is the position?",
+        "o": [
+          "The course is 13 months old and valid for one year only, so repeat it",
+          "Only the EAoC date counts, so no refresher course is needed at all",
+          "The course is valid until the next EAoC, whenever that may be held",
+          "The course is still valid, as an examiner refresher course lasts 3 years"
+        ],
+        "a": 0,
+        "why": "Doc 24(A) EAoC 11.1 notes that an examiner refresher course is valid for one year, and FCL.1025(c) needs the refresher in the 12 months immediately before the renewal application.\n\nHow the logic works:\n1. 14 January 2026 to 20 February 2027 is 13 months.\n2. That is outside the 12-month window.\n3. So the course does not count and must be repeated.",
+        "ref": "Doc 24(A) EAoC 11.1; FCL.1025(b)(2), (c)"
+      },
+      {
+        "n": 124,
+        "tag": "UK",
+        "part": 9,
+        "q": "A UK Senior Examiner is to conduct an EAoC and the candidate has not yet done the refresher course. What may happen?",
+        "o": [
+          "It proceeds and counts as passed for a provisional 8 weeks",
+          "It may not proceed at all until the refresher course is completed",
+          "It proceeds and the SRG1100A is issued anyway on the AoC date",
+          "It may proceed, but no SRG1100A or signed certificate is issued until the course is done"
+        ],
+        "a": 3,
+        "why": "EAoC 14.3.1: the AoC may proceed, because that is within the applicant's rights, but an SRG1100A shall not be issued or an examiner certificate signed, and the candidate must be reminded they cannot exercise privileges beyond the current expiry until the course is complete. With less than 8 weeks' validity left, evidence of completion lets an SRG1100A be issued based on the AoC date.",
+        "ref": "Doc 24(A) EAoC 14.3.1"
+      },
+      {
+        "n": 125,
+        "tag": "UK",
+        "part": 9,
+        "q": "A restricted TRI holds FFS and aircraft take-off and landing privileges. Who should assess this TRI's competence?",
+        "o": [
+          "Any TRE holding (a)(5) privileges on the type",
+          "An SFE who holds (a)(5) privileges on the type",
+          "Only an inspector of the CAA, whatever the privileges",
+          "A TRE with the same TRI privileges"
+        ],
+        "a": 3,
+        "why": "A10.1.2: because of the principle of equivalence, examiners with (a)(5) privileges should be qualified at least to the same level as the instructors they assess. A restricted TRI with FFS and aircraft take-off and landing privileges should be assessed by a TRE with the same TRI privileges.",
+        "ref": "Doc 24(A) A10.1.2; FCL.1000(a)(1)"
+      },
+      {
+        "n": 126,
+        "tag": "UK",
+        "part": 9,
+        "q": "What must the training for (a)(5) privileges include under UK Doc 24(A)?",
+        "o": [
+          "Conduct of 6 instructor AoCs, all live, with an inspector of the CAA",
+          "Conduct of 2 instructor AoCs, role-played or live under supervision, with an (a)(5) tutor",
+          "One instructor AoC, conducted on a type the examiner has not held",
+          "Four weeks in an ATO, with no instructor AoC conducted at all"
+        ],
+        "a": 1,
+        "why": "A10.4.2: the tutor shall be an examiner with (a)(5) privileges, preferably on the same type, and the training must include conducting 2 instructor AoCs (role-played or live events under supervision) and instruction on the requirements. This follows FCL.1015(b).",
+        "ref": "Doc 24(A) A10.4.2; FCL.1015(b)"
+      },
+      {
+        "n": 127,
+        "tag": "UK",
+        "part": 9,
+        "q": "Is training of the instructor appropriate during an instructor's assessment of competence?",
+        "o": [
+          "Yes, whenever the instructor makes an error",
+          "Yes, but only for the first exercise",
+          "No",
+          "Yes, if the instructor asks"
+        ],
+        "a": 2,
+        "why": "A10.2.1(d): training of the instructor is not appropriate during an assessment of competence. All training must have been done earlier at an ATO, on an approved course.",
+        "ref": "Doc 24(A) A10.2.1(d)"
+      },
+      {
+        "n": 128,
+        "tag": "UK",
+        "part": 9,
+        "q": "A UK instructor fails to pass the assessment before the instructor certificate expires. What applies?",
+        "o": [
+          "They may not use the certificate's privileges until the assessment is passed",
+          "They may continue to use the privileges until their next medical",
+          "They keep the privileges for a further 90 days from the failure",
+          "They may instruct in an FFS only, until the assessment is passed"
+        ],
+        "a": 0,
+        "why": "A10.3(f): an applicant who fails to achieve a pass before expiry shall not exercise the privileges of that certificate until successfully assessed. Examiners use the 5Rs format to inform the candidate.",
+        "ref": "Doc 24(A) A10.3(f)"
+      },
+      {
+        "n": 129,
+        "tag": "UK and EASA",
+        "part": 9,
+        "q": "Which of these is a competency an examiner must assess during an instructor's assessment of competence?",
+        "o": [
+          "Complete the technical log and sign the simulator's defect record",
+          "Plan the fuel for the training flight and complete the load sheet",
+          "Maintain flight test tolerances in a go-around, as the flying pilot",
+          "Integrate threat and error management and CRM"
+        ],
+        "a": 3,
+        "why": "A10.3(e) lists the FCL.920 competencies: prepare resources; create a climate conducive to learning; present knowledge; integrate TEM and CRM; manage time to achieve training objectives; facilitate learning; assess trainee performance; monitor and review progress; evaluate training sessions; report outcome.",
+        "ref": "Doc 24(A) A10.3(e); FCL.920"
+      },
+      {
+        "n": 130,
+        "tag": "UK",
+        "part": 9,
+        "q": "If refresher training was done as part of an instructor revalidation, what must be presented to the examiner conducting the AoC?",
+        "o": [
+          "A copy of the instructor's logbook only",
+          "A certificate confirming completion",
+          "Nothing, because the ATO notifies the CAA",
+          "The SRG1100"
+        ],
+        "a": 1,
+        "why": "A10.2.1(b): all training must be by an ATO on an approved course, and if refresher training was completed as part of the revalidation, a completion certificate should be presented to the examiner.",
+        "ref": "Doc 24(A) A10.2.1(b)"
+      },
+      {
+        "n": 131,
+        "tag": "UK",
+        "part": 9,
+        "q": "An SFI who holds no licence passes the revalidation AoC. How may the proof of the proficiency checks be given?",
+        "o": [
+          "By a licence endorsement made by the SFI",
+          "By a medical certificate copy",
+          "It cannot be proved, so the SFI cannot be revalidated",
+          "By other means, such as an SRG2199"
+        ],
+        "a": 3,
+        "why": "A10.2.1(e): an SFI may not possess a licence, so proof of completion of the proficiency checks may be given by other means such as an SRG2199.",
+        "ref": "Doc 24(A) A10.2.1(e)"
+      },
+      {
+        "n": 132,
+        "tag": "UK",
+        "part": 9,
+        "q": "UK temporary certificates (TCs) can be used for the issue or revalidation of instructor ratings. When are they not available?",
+        "o": [
+          "Where the assessment of competence was carried out in an FFS",
+          "Where the instructor holds more than one type in the same category",
+          "The initial issue of licences, and where the licence or certificate is subject to CAA licensing action",
+          "Where the certificate is within 3 months of its expiry date"
+        ],
+        "a": 2,
+        "why": "Doc 24(A) 14.2.1 allows SRG1100 TCs for instructor ratings including CRI, SFI and TRI. Under 14.1.2, TCs are not available for initial issue of licences, or to anyone whose licence or certificate is subject to licensing action, including suspension or restriction where conditions have not been discharged.",
+        "ref": "Doc 24(A) 14.1.2, 14.2.1"
+      },
+      {
+        "n": 133,
+        "tag": "UK",
+        "part": 9,
+        "q": "An examiner wants to use an aircraft rather than a simulator for a Part-FCL test outside an AOC operation. What must they do?",
+        "o": [
+          "Notify testnotifications@caa.co.uk at least four weeks ahead, explaining why no simulator is available",
+          "Notify the CAA at least 7 days before the check, giving the date",
+          "Tell the Head of Training on the day, and record the reason afterwards",
+          "Nothing: an aircraft may always be used for any Part-FCL test"
+        ],
+        "a": 0,
+        "why": "A5.4.1: an examiner outside an AOC operation who intends to use an aircraft for Part-FCL purposes must notify testnotifications@caa.co.uk at least four weeks before the intended check, giving the reason a simulator is not available, the proposed date and the scope.",
+        "ref": "Doc 24(A) A5.4.1"
+      },
+      {
+        "n": 134,
+        "tag": "UK and EASA",
+        "part": 10,
+        "q": "Which medical certificate must the holder of an ATPL, CPL or MPL hold when exercising the privileges of the licence?",
+        "o": [
+          "A class 1 medical for instruction and a class 2 for checks",
+          "A valid class 2 medical certificate",
+          "A valid class 1 medical certificate",
+          "A valid LAPL medical certificate"
+        ],
+        "a": 2,
+        "why": "MED.A.030(c)(5): when exercising the privileges of a CPL, MPL or ATPL, the pilot shall hold a valid class 1 medical certificate. Part-FCL Subparts J and K do not themselves list a medical; it comes through the licence privileges, and UK Doc 24(A) 7.3 separately requires a TRE to hold a valid Class 1.",
+        "ref": "MED.A.030(c)(5); Doc 24(A) 7.3"
+      },
+      {
+        "n": 135,
+        "tag": "UK and EASA",
+        "part": 10,
+        "q": "What is the validity of a class 1 medical certificate for a licence holder who has reached the age of 60?",
+        "o": [
+          "3 months",
+          "12 months",
+          "24 months",
+          "6 months"
+        ],
+        "a": 3,
+        "why": "MED.A.045(a)(1) gives class 1 a validity of 12 months, and (a)(2) shortens it to 6 months for licence holders who have reached 60, or who are 40 or over and in single-pilot commercial air transport carrying passengers.",
+        "ref": "MED.A.045(a)(1)-(2)"
+      },
+      {
+        "n": 136,
+        "tag": "UK and EASA",
+        "part": 10,
+        "q": "A class 1 medical expires on 30 September 2027. The revalidation examination is on 22 August 2027. The holder is 52. What is the new expiry?",
+        "o": [
+          "30 September 2028",
+          "22 February 2028",
+          "22 August 2028",
+          "30 September 2029"
+        ],
+        "a": 0,
+        "why": "How the logic works:\n1. Revalidation examinations may be done up to 45 days before expiry (MED.A.045(b)).\n2. 22 August to 30 September is 39 days, so this counts as a revalidation.\n3. For a revalidation, the new validity runs from the expiry date of the previous certificate, not the examination date (MED.A.045(a)(5)).\n4. Aged 52, the class 1 validity is 12 months, so 30 September 2027 plus 12 months is 30 September 2028.",
+        "ref": "MED.A.045(a)(1), (a)(5), (b)"
+      },
+      {
+        "n": 137,
+        "tag": "UK and EASA",
+        "part": 10,
+        "q": "A class 1 medical expires on 30 September 2027. The holder has the examination on 1 August 2027, 60 days early. From when does the new validity run?",
+        "o": [
+          "From 1 September 2027, the start of the month before expiry",
+          "From the date of the examination, because it was too early to be a revalidation",
+          "From 30 September 2027, because the old medical was valid when examined",
+          "From the date the AME signs the report to the authority"
+        ],
+        "a": 1,
+        "why": "How the logic works:\n1. A revalidation examination may be done up to 45 days before expiry (MED.A.045(b)).\n2. 60 days is outside that window, so under (c)(1) it is a renewal examination, not a revalidation.\n3. For initial issue and renewal, validity is calculated from the date of the examination (MED.A.045(a)(5)).\n4. So the 12 months run from 1 August 2027, and the holder loses about 2 months compared with examination inside the window.",
+        "ref": "MED.A.045(a)(5), (b), (c)(1)"
+      },
+      {
+        "n": 138,
+        "tag": "UK and EASA",
+        "part": 10,
+        "q": "A class 1 medical expired 3 years ago. What does the AeMC or AME do?",
+        "o": [
+          "Does nothing: the licensing authority renews the certificate by letter",
+          "Conducts a routine revalidation examination, as for any current certificate",
+          "Conducts the examination required for the initial issue of the certificate",
+          "Conducts the renewal examination only after assessing the aero-medical records"
+        ],
+        "a": 3,
+        "why": "MED.A.045(c)(2): expired less than 2 years, a routine revalidation examination; more than 2 but less than 5 years, the renewal examination only after assessment of the aero-medical records; more than 5 years, initial issue examination requirements apply. 3 years falls in the middle band.",
+        "ref": "MED.A.045(c)(2)"
+      },
+      {
+        "n": 139,
+        "tag": "UK and EASA",
+        "part": 10,
+        "q": "A class 1 holder has had a surgical operation and wants to exercise their licence privileges again. Whose advice must they seek?",
+        "o": [
+          "A GMP, who signs the certificate and assesses fitness for the licence",
+          "An AeMC or AME, who assesses fitness and decides whether to resume",
+          "The licensing authority, which must approve any return to flying duties",
+          "The ATO's medical officer, who decides on behalf of the operator"
+        ],
+        "a": 1,
+        "why": "MED.A.020(b)(1) lists a surgical operation or invasive procedure, and (c)(1) says class 1 and 2 holders seek the advice of an AeMC or AME, who assesses their fitness and decides whether they may resume. GMPs are for LAPL certificates.",
+        "ref": "MED.A.020(b)-(c)"
+      },
+      {
+        "n": 140,
+        "tag": "UK",
+        "part": 10,
+        "q": "In a UK LST in an FFS, a pilot not under test forms part of the crew. What medical does that pilot need?",
+        "o": [
+          "A valid class 1 medical, held at the time of the simulator detail",
+          "A class 2 medical certificate, valid at the time of the check",
+          "A medical, but only if the pilot is an SFI on the type",
+          "None, if there are no health and safety limitations; in an aircraft a medical is needed"
+        ],
+        "a": 3,
+        "why": "A1.14.5: for a stand-in pilot in an FFS the minimum is a valid UK licence and type rating, having passed the LST or being another LST candidate or qualified UK SFI on type. A medical certificate is not required provided there are no health and safety limitations. In an aircraft a pilot must hold a valid licence, medical and rating privileges as applicable.",
+        "ref": "Doc 24(A) A1.14.5"
+      },
+      {
+        "n": 141,
+        "tag": "UK",
+        "part": 10,
+        "q": "A UK LPC applicant cannot present their licence, for reasons the examiner accepts. How does this differ from an expired medical?",
+        "o": [
+          "The test may proceed in a simulator, but the certificate is not signed, and the SRG2199 notes it",
+          "The test may not be done at all, in a simulator or in the aircraft",
+          "The test may be done in either the aircraft or the simulator",
+          "No difference: the certificate is signed normally in both cases"
+        ],
+        "a": 0,
+        "why": "A1.14.2 (licence not presented): simulator only, the Certificate of Revalidation cannot be signed in the normal manner, and the examiner signs the SRG2199 noting that the licence was not presented. A1.14.3 (expired, missing or suspended medical): simulator only, but the Certificate of Revalidation is signed in the normal way, with the applicant told they cannot exercise the rating privileges until they have a valid medical.",
+        "ref": "Doc 24(A) A1.14.2, A1.14.3"
+      },
+      {
+        "n": 142,
+        "tag": "UK",
+        "part": 10,
+        "q": "As an essential part of each UK test, check or assessment of competence, which documents must the examiner check?",
+        "o": [
+          "The licence only, because the medical is the candidate's responsibility",
+          "Neither, if the applicant is an instructor with a valid certificate",
+          "The medical certificate only, because the licence is checked by the ATO",
+          "Licence and medical certificate; the UK licence must be intact, not cut up"
+        ],
+        "a": 3,
+        "why": "A7.8.1: examiners are required to check the applicant's licence and medical certificate at an appropriate point during a test, and the UK CAA licence must be intact and not cut up.",
+        "ref": "Doc 24(A) A7.8.1"
+      },
+      {
+        "n": 143,
+        "tag": "UK",
+        "part": 10,
+        "q": "A UK TRE loses Class 1 medical certification and continues FFS testing under Doc 24(A) 9.5.1. Which temporary certificates are issued?",
+        "o": [
+          "SRG2199 for both, issued by the examiner on the day of the check",
+          "SRG1100a for the SFI and SRG1100 for the SFE, issued by the ATO",
+          "SRG1100 for the SFI and SRG1100a for the SFE, by a UK CAA inspector",
+          "SRG1158 for both, issued by an authorised UK CAA inspector"
+        ],
+        "a": 2,
+        "why": "9.5.1 lists, among its conditions, acceptance by UK CAA Flight Operations and a temporary licensing certificate (SRG1100) for the SFI and a temporary examiner certificate (SRG1100a) for the SFE, issued by an authorised UK CAA inspector. The examiner and the ATO must also state they have adopted the risk.",
+        "ref": "Doc 24(A) 9.5.1"
+      },
+      {
+        "n": 144,
+        "tag": "UK and EASA",
+        "part": 11,
+        "q": "A TRI's certificate expired 14 months ago. In the 12 months before applying to renew, they flew 33 route sectors on type, 20 of them in an FFS. They passed the assessment of competence and did the refresher training. Is the route sector requirement met?",
+        "o": [
+          "Yes: FFS sectors count in full for a renewal of the TRI certificate",
+          "Yes: 33 is more than the 30 sectors needed, whatever the device used",
+          "No: renewal needs 50 sectors, all of them flown on the aircraft itself",
+          "No: only 15 FFS sectors count, so 28 of the 30 needed"
+        ],
+        "a": 3,
+        "why": "FCL.940.TRI(b)(1) needs at least 30 route sectors, including take-offs and landings, on the aeroplane type, of which a maximum of 15 may be in an FFS.\n\nHow the logic works:\n1. 33 flown, of which 20 in an FFS and 13 not.\n2. Only 15 FFS sectors count, so 5 FFS sectors are ignored.\n3. Counted: 13 + 15 = 28.\n4. 28 is less than 30, so the requirement is not met and the TRI cannot be renewed yet.",
+        "ref": "FCL.940.TRI(b)(1)"
+      },
+      {
+        "n": 145,
+        "tag": "UK and EASA",
+        "part": 11,
+        "q": "A TRI(A) certificate expires on 15 September 2027. The holder did a 3-hour simulator session on 1 September 2026 and refresher training on 2 October 2026, and has taken no assessment of competence. Is revalidation met?",
+        "o": [
+          "No: the assessment of competence is mandatory every time",
+          "Yes: items from any time in the 3 years count",
+          "Yes: the session and the refresher are 2 of the 3 items",
+          "No: only the refresher falls in the 12-month window, which is 1 of the 3 items"
+        ],
+        "a": 3,
+        "why": "How the logic works:\n1. The rule is any two of the three items, each within the 12 months immediately before expiry.\n2. The window runs from 16 September 2026 to 15 September 2027.\n3. The refresher on 2 October 2026 is inside it, so it counts.\n4. The session on 1 September 2026 is two weeks before the window opens, so it does not count.\n5. That is 1 of the 3 items. A second item is needed before expiry, and the assessment of competence is only compulsory at least every alternate revalidation, not every time.",
+        "ref": "FCL.940.TRI(a)(1), (a)(3)"
+      },
+      {
+        "n": 146,
+        "tag": "UK Part-CAT",
+        "part": 12,
+        "q": "Under the performance class A take-off rule, the take-off distance may not exceed TODA. What limits the clearway that can be counted in that distance?",
+        "o": [
+          "Clearway counts only up to a fixed 300 m",
+          "Clearway counts only up to half of the TORA",
+          "Clearway counts only up to the accelerate-stop distance",
+          "Clearway counts only up to the full TORA"
+        ],
+        "a": 1,
+        "why": "CAT.POL.A.205(b) requires the take-off distance not to exceed TODA, with the clearway distance not exceeding half of the TORA. A long clearway cannot therefore stand in for runway.",
+        "ref": "CAT.POL.A.205(b)(2)"
+      },
+      {
+        "n": 147,
+        "tag": "UK Part-CAT",
+        "part": 12,
+        "q": "How many V1 values may be used for the rejected and the continued take-off in the performance class A calculation?",
+        "o": [
+          "One for each flap setting chosen on the day, applied separately to each outcome",
+          "Two: a lower V1 for rejecting and a higher V1 for continuing",
+          "Two, if the runway is wet",
+          "One single V1"
+        ],
+        "a": 3,
+        "why": "CAT.POL.A.205(b)(4) says a single V1 value shall be used for both the rejected and the continued take-off. The two outcomes are calculated against that one speed.",
+        "ref": "CAT.POL.A.205(b)(4)"
+      },
+      {
+        "n": 148,
+        "tag": "UK Part-CAT",
+        "part": 12,
+        "q": "Which wind components are taken into account when calculating the take-off performance?",
+        "o": [
+          "50 % of the headwind and 150 % of the tailwind",
+          "100 % of the headwind and 150 % of the tailwind",
+          "50 % of the headwind and 50 % of the tailwind",
+          "100 % of the headwind and 100 % of the tailwind"
+        ],
+        "a": 0,
+        "why": "CAT.POL.A.205(c)(5) factors the wind so that headwind credit is reduced and tailwind penalty is increased. A reported 20 kt headwind gives 10 kt credit, and a reported 10 kt tailwind is treated as 15 kt.",
+        "ref": "CAT.POL.A.205(c)(5)"
+      },
+      {
+        "n": 149,
+        "tag": "UK Part-CAT",
+        "part": 12,
+        "q": "Which of these must the take-off performance calculation allow for in addition to altitude, temperature, surface condition and slope?",
+        "o": [
+          "Landing mass at the destination aerodrome",
+          "Climb gradient required by the departure",
+          "Runway length lost to aeroplane alignment",
+          "Fuel burned during the taxi to the runway"
+        ],
+        "a": 2,
+        "why": "CAT.POL.A.205(c)(6) lists the length of runway lost to alignment of the aeroplane before take-off among the factors to be accounted for. The usable length is shorter than the declared one.",
+        "ref": "CAT.POL.A.205(c)(6)"
+      },
+      {
+        "n": 150,
+        "tag": "UK Part-CAT",
+        "part": 12,
+        "q": "A runway is wet or contaminated. How does the permitted take-off mass compare with the dry-runway limit under the same conditions?",
+        "o": [
+          "It must not exceed the dry-runway take-off mass",
+          "It is unrelated to the dry-runway mass",
+          "It must be at least 15 % lower than the dry-runway mass in every case",
+          "It may exceed the dry-runway mass if the AFM has wet data"
+        ],
+        "a": 0,
+        "why": "CAT.POL.A.205(b)(5) caps the mass on a wet or contaminated runway at the mass allowed on a dry runway in the same conditions. Wet or contaminated data can lower the figure but never raise it.",
+        "ref": "CAT.POL.A.205(b)(5)"
+      },
+      {
+        "n": 151,
+        "tag": "Part-FCL Appendix 9",
+        "part": 12,
+        "q": "In a skill test or proficiency check on a multi-pilot aeroplane, when is the engine failure in item 2.5.1 simulated?",
+        "o": [
+          "At V1, with the first officer pilot flying",
+          "Not before 500 ft above the runway end in every aeroplane",
+          "Immediately after rotation, before V2",
+          "Shortly after reaching V2"
+        ],
+        "a": 3,
+        "why": "Item 2.5.1 reads take-offs with simulated engine failure shortly after reaching V2. The 500 ft minimum applies to aeroplanes not certificated as transport or commuter category, and the instructor may use the V2 timing where performance matches a transport category aeroplane.",
+        "ref": "Appendix 9, item 2.5.1"
+      },
+      {
+        "n": 152,
+        "tag": "Part-FCL Appendix 9",
+        "part": 12,
+        "q": "An engine failure between V1 and V2 (item 2.5.2) is part of a type rating skill test. Where may it be done?",
+        "o": [
+          "In the aeroplane at a safe height",
+          "In either an FFS or the aeroplane, on the instructor's decision",
+          "In an FFS only, because an aeroplane shall not be used for it",
+          "In an FSTD of any type or in the aeroplane"
+        ],
+        "a": 2,
+        "why": "Item 2.5.2 is marked mandatory for the check and carries the note FFS only. Failing the engine so close to the ground in the aircraft is not permitted.",
+        "ref": "Appendix 9, item 2.5.2"
+      },
+      {
+        "n": 153,
+        "tag": "Part-FCL Appendix 9",
+        "part": 12,
+        "q": "What does Appendix 9 say about the speed of the rejected take-off in item 2.6?",
+        "o": [
+          "Any speed up to and including V2",
+          "A reasonable speed before reaching V1",
+          "Exactly V1 minus 10 kt on every occasion",
+          "Only a speed above 100 kt"
+        ],
+        "a": 1,
+        "why": "Item 2.6 is described as a rejected take-off at a reasonable speed before reaching V1. It is marked mandatory for the skill test or check.",
+        "ref": "Appendix 9, item 2.6"
+      },
+      {
+        "n": 154,
+        "tag": "UK Doc 24(A)",
+        "part": 12,
+        "q": "When the engine failure on take-off is flown in an aeroplane (not an FFS), when is the failure simulated, according to Doc 24(A) A2.4(b)?",
+        "o": [
+          "Above 3 000 ft, with a real engine shut-down",
+          "After V2, once safely away, with a touch drill shut-down",
+          "Before V1, with a full shut-down on the way up",
+          "At V1 at 35 ft, with a full checklist drill"
+        ],
+        "a": 1,
+        "why": "A2.4(b) places the failure in the aircraft after V2 once safely away from the ground. The shut-down is a touch drill, and the operator states the minimum height in Part D of the Operations Manual.",
+        "ref": "Doc 24(A) A2.4(b)"
+      },
+      {
+        "n": 155,
+        "tag": "UK Doc 24(A)",
+        "part": 12,
+        "q": "When two applicants are examined together, what does A2.4(j) of Doc 24(A) say about their engine failure on take-off scenarios?",
+        "o": [
+          "They may differ only in the speed of the failure",
+          "They should be identical so the results can be compared",
+          "They must differ only in which engine is failed",
+          "They should differ, for example in runway, weight or weather"
+        ],
+        "a": 3,
+        "why": "A2.4(j) asks for the scenarios not to be carbon copies. A second applicant who has watched the first one cannot anticipate the event.",
+        "ref": "Doc 24(A) A2.4(j)"
+      },
+      {
+        "n": 156,
+        "tag": "UK Doc 24(A)",
+        "part": 12,
+        "q": "Doc 24(A) A2.4(i) deals with the speed at which the engine fails between V1 and V2. What does it say?",
+        "o": [
+          "Always fail the engine at V2 so the results compare",
+          "Always fail the engine at V1 to give the toughest case",
+          "Let the applicant choose the failure speed in the briefing",
+          "Avoid failures close to V1 with a large V1/VR split, and vary the speed"
+        ],
+        "a": 3,
+        "why": "A2.4(i) discourages routine failures close to V1 where VR is well above V1, and asks examiners to vary the failure speed, over a 3-year cycle for CAT operators.",
+        "ref": "Doc 24(A) A2.4(i)"
+      },
+      {
+        "n": 157,
+        "tag": "UK Doc 24(A)",
+        "part": 12,
+        "q": "In a simulator, A2.4(e) of Doc 24(A) says the examiner acts as ATC during the engine failure on take-off. What is the examiner assumed to know?",
+        "o": [
+          "Only that a failure happened, and not which engine",
+          "Nothing, unless the crew transmit PAN or MAYDAY",
+          "The failure, but only during the first applicant's test",
+          "The failure, so that ATC can clear the area at once"
+        ],
+        "a": 1,
+        "why": "A2.4(e) says the examiner as ATC is unaware of the failure unless a PAN or MAYDAY is transmitted. Reducing speed, holding or extending the final is for the crew to ask for.",
+        "ref": "Doc 24(A) A2.4(e)"
+      },
+      {
+        "n": 158,
+        "tag": "UK Doc 24(A)",
+        "part": 12,
+        "q": "Doc 24(A) A2.4(h) mentions a track error after an engine failure on take-off. What track error 600 m beyond the departure end may compromise obstacle clearance?",
+        "o": [
+          "About 7 degrees off the runway centreline",
+          "About 2 degrees off the runway centreline",
+          "About 20 degrees off the runway centreline",
+          "About 15 degrees off the runway centreline"
+        ],
+        "a": 0,
+        "why": "A2.4(h) says the examiner judges technique and whether obstacle clearance was ever compromised, and notes that a track more than about 7 degrees off centreline at 600 m beyond the end may compromise it.",
+        "ref": "Doc 24(A) A2.4(h)"
+      },
+      {
+        "n": 159,
+        "tag": "UK Doc 24(A)",
+        "part": 12,
+        "q": "Doc 24(A) A2.4(d) requires the engine failure on take-off to be flown in a particular way. Which?",
+        "o": [
+          "Visually all the way, with instruments as a backup",
+          "By sole reference to instruments, with no visual cues even on the runway",
+          "By sole reference to instruments, with visual cues during rotation",
+          "With a hood on from the start of the take-off roll"
+        ],
+        "a": 2,
+        "why": "A2.4(d) says Part-FCL requires the procedure to be flown by sole reference to instruments, while visual cues are still available during rotation.",
+        "ref": "Doc 24(A) A2.4(d)"
+      },
+      {
+        "n": 160,
+        "tag": "UK Doc 24(A)",
+        "part": 12,
+        "q": "A2.4(c) says that where the profile depends on obstacle clearance, the profiles flown by the applicant should be handled how?",
+        "o": [
+          "Always fly the same profile for consistency",
+          "Alternate the profiles flown and record which was used",
+          "Let the applicant choose the profile before the test",
+          "Always fly the profile with the lowest acceleration height"
+        ],
+        "a": 1,
+        "why": "A2.4(c) asks examiners to alternate the profiles (for example straight out or a turn to follow an engine-out procedure) and to record which was flown, so that the whole range is tested over time.",
+        "ref": "Doc 24(A) A2.4(c)"
+      },
+      {
+        "n": 161,
+        "tag": "UK Part-CAT",
+        "part": 13,
+        "q": "Under CAT.POL.A.210, by what vertical margin must the take-off flight path clear obstacles?",
+        "o": [
+          "At least 35 ft",
+          "At least 90 m",
+          "At least 15 ft",
+          "At least 50 ft in all cases"
+        ],
+        "a": 0,
+        "why": "CAT.POL.A.210(a) requires the net flight path to clear all obstacles by at least 35 ft vertically, or by the horizontal distance of 90 m plus 0.125 D.",
+        "ref": "CAT.POL.A.210(a)"
+      },
+      {
+        "n": 162,
+        "tag": "UK Part-CAT",
+        "part": 13,
+        "q": "What is the horizontal clearance from an obstacle that the take-off flight path may use instead of the 35 ft vertical margin?",
+        "o": [
+          "At least 60 m plus 0.125 x D",
+          "At least 90 m plus 0.25 x D",
+          "At least 90 m plus 0.125 x D",
+          "At least 300 m"
+        ],
+        "a": 2,
+        "why": "CAT.POL.A.210(a) gives the alternative as 90 m plus 0.125 D, where D is the horizontal distance the aeroplane has travelled from the end of the take-off distance available.",
+        "ref": "CAT.POL.A.210(a)"
+      },
+      {
+        "n": 163,
+        "tag": "UK Part-CAT",
+        "part": 13,
+        "q": "For an aeroplane with a wingspan of less than 60 m, what alternative horizontal clearance may be used?",
+        "o": [
+          "Half the wingspan plus 0.125 x D only",
+          "Half the wingspan plus 60 m plus 0.125 x D",
+          "The wingspan plus 60 m plus 0.125 x D",
+          "Half the wingspan plus 90 m plus 0.125 x D"
+        ],
+        "a": 1,
+        "why": "The rule allows a smaller horizontal allowance of half the wingspan plus 60 m plus 0.125 D for wingspans under 60 m. It reflects the narrower lateral area an aeroplane of that size actually sweeps.",
+        "ref": "CAT.POL.A.210(a)"
+      },
+      {
+        "n": 164,
+        "tag": "UK Part-CAT",
+        "part": 13,
+        "q": "What bank angle limit is assumed for the take-off flight path up to 400 ft?",
+        "o": [
+          "No more than 25 degrees",
+          "No more than 15 degrees",
+          "No more than 10 degrees",
+          "No more than 20 degrees"
+        ],
+        "a": 1,
+        "why": "CAT.POL.A.210(b)(2) assumes bank of not more than 15° up to 400 ft. Above 400 ft, more than 15° but not more than 25° may be scheduled.",
+        "ref": "CAT.POL.A.210(b)(2)"
+      },
+      {
+        "n": 165,
+        "tag": "UK Part-CAT",
+        "part": 13,
+        "q": "What is the maximum bank angle that may be scheduled above 400 ft without a special approval?",
+        "o": [
+          "30 degrees",
+          "20 degrees",
+          "25 degrees",
+          "15 degrees"
+        ],
+        "a": 2,
+        "why": "Above 400 ft, banks greater than 15° but not more than 25° may be scheduled. Bank of up to 20° between 200 ft and 400 ft, or up to 30° above 400 ft, needs approval under CAT.POL.A.240.",
+        "ref": "CAT.POL.A.210(b)(2), (b)(4)"
+      },
+      {
+        "n": 166,
+        "tag": "UK Part-CAT",
+        "part": 13,
+        "q": "What approval does an operator need to schedule 20 degrees of bank between 200 ft and 400 ft, or 30 degrees above 400 ft?",
+        "o": [
+          "No approval, because the AFM already allows it",
+          "Approval from the aerodrome operator only",
+          "Prior approval from the CAA under CAT.POL.A.240",
+          "Approval only when the runway is wet"
+        ],
+        "a": 2,
+        "why": "CAT.POL.A.210(b)(4) refers these larger angles to CAT.POL.A.240, which requires prior approval from the CAA. The operator must show approved AFM data, visual guidance, weather and wind limits and crew knowledge.",
+        "ref": "CAT.POL.A.210(b)(4), CAT.POL.A.240"
+      },
+      {
+        "n": 167,
+        "tag": "UK Part-CAT",
+        "part": 13,
+        "q": "Which item is NOT one of the conditions the operator must show to obtain an increased bank angle approval under CAT.POL.A.240?",
+        "o": [
+          "Weather minima and wind limitations for each runway",
+          "A minimum crew of three pilots",
+          "Visual guidance for navigation accuracy",
+          "Approved AFM data for the higher speeds and flight path construction"
+        ],
+        "a": 1,
+        "why": "CAT.POL.A.240(b) lists AFM data, visual guidance, weather and wind limits for each runway, and flight crew knowledge of the route and procedures. Crew size is not one of the conditions.",
+        "ref": "CAT.POL.A.240(b)"
+      },
+      {
+        "n": 168,
+        "tag": "UK Part-CAT",
+        "part": 13,
+        "q": "When is a track change permitted in the take-off flight path?",
+        "o": [
+          "Not until height reaches half the wingspan, and at least 50 ft above the TORA end",
+          "Not until the landing gear is fully retracted",
+          "Not until the aeroplane is clear of the runway end",
+          "Not until the aeroplane has reached 400 ft above the runway"
+        ],
+        "a": 0,
+        "why": "CAT.POL.A.210(b)(2) bars track changes until the height equals half the wingspan, and at least 50 ft above the elevation of the end of the take-off run available.",
+        "ref": "CAT.POL.A.210(b)(2)"
+      },
+      {
+        "n": 169,
+        "tag": "UK Part-CAT",
+        "part": 13,
+        "q": "Where the track change is 15 degrees or less, obstacles beyond what lateral distance need not be considered if the required navigational accuracy can be achieved?",
+        "o": [
+          "300 m",
+          "600 m",
+          "150 m",
+          "900 m"
+        ],
+        "a": 0,
+        "why": "CAT.POL.A.210(b)(6) uses 300 m where navigational accuracy can be maintained in the obstacle accountability area, and 600 m in all other cases.",
+        "ref": "CAT.POL.A.210(b)(6)"
+      },
+      {
+        "n": 170,
+        "tag": "UK Part-CAT",
+        "part": 13,
+        "q": "Where the track change is more than 15 degrees and navigational accuracy can be maintained, obstacles beyond what lateral distance need not be considered?",
+        "o": [
+          "1 200 m",
+          "300 m",
+          "600 m",
+          "900 m"
+        ],
+        "a": 2,
+        "why": "CAT.POL.A.210(b)(7) uses 600 m for a track change of more than 15° where navigational accuracy can be maintained, and 900 m in all other cases.",
+        "ref": "CAT.POL.A.210(b)(7)"
+      },
+      {
+        "n": 171,
+        "tag": "UK Part-CAT",
+        "part": 13,
+        "q": "For a track change of 15 degrees or less with no assured navigational accuracy, what lateral distance is used for obstacles?",
+        "o": [
+          "900 m",
+          "600 m",
+          "1 800 m",
+          "300 m"
+        ],
+        "a": 1,
+        "why": "In (b)(6) the 300 m semi-width is used only where required navigational accuracy can be maintained. In all other cases the 600 m distance applies.",
+        "ref": "CAT.POL.A.210(b)(6)"
+      },
+      {
+        "n": 172,
+        "tag": "UK Part-CAT",
+        "part": 13,
+        "q": "What vertical clearance is required from obstacles within the horizontal limits when the bank angle exceeds 15 degrees?",
+        "o": [
+          "At least 35 ft",
+          "At least 15 ft",
+          "At least 50 ft",
+          "At least 90 ft"
+        ],
+        "a": 2,
+        "why": "CAT.POL.A.210(b)(3) says that where the bank angle exceeds 15°, obstacles within the horizontal distances must be cleared by at least 50 ft vertically, rather than the normal 35 ft.",
+        "ref": "CAT.POL.A.210(b)(3)"
+      },
+      {
+        "n": 173,
+        "tag": "UK Part-CAT",
+        "part": 13,
+        "q": "CAT.POL.A.210(c) requires the operator to establish contingency procedures. What must they provide?",
+        "o": [
+          "A climb at V2 to 3 000 ft before any turn",
+          "A safe obstacle-free route to the en-route phase or to a landing at the departure or alternate",
+          "A route straight ahead only, whatever the obstacles may be",
+          "A return to the departure aerodrome on every occasion"
+        ],
+        "a": 1,
+        "why": "CAT.POL.A.210(c) requires contingency procedures that satisfy the obstacle rules and give a safe route to meet the en-route performance requirements or to land at the departure aerodrome or take-off alternate.",
+        "ref": "CAT.POL.A.210(c)"
+      },
+      {
+        "n": 174,
+        "tag": "UK Part-CAT",
+        "part": 13,
+        "q": "Which effect must be allowed for when the take-off flight path includes bank?",
+        "o": [
+          "The effect of bank on fuel flow only",
+          "The effect of bank on speed, flight path and distance",
+          "The effect of bank on cabin pressure only",
+          "Nothing, because bank is ignored in the net flight path"
+        ],
+        "a": 1,
+        "why": "CAT.POL.A.210(b)(5) requires the effect of bank on speed, flight path and distance to be taken into account in the flight path.",
+        "ref": "CAT.POL.A.210(b)(5)"
+      },
+      {
+        "n": 175,
+        "tag": "UK Part-CAT",
+        "part": 14,
+        "q": "On a dry runway, within what portion of the landing distance available must a turbojet be able to land?",
+        "o": [
+          "80 %",
+          "70 %",
+          "60 %",
+          "50 %"
+        ],
+        "a": 2,
+        "why": "CAT.POL.A.230(a)(1) requires a full stop within 60 % of the LDA for turbojet aeroplanes. Turbopropeller aeroplanes use 70 %.",
+        "ref": "CAT.POL.A.230(a)(1)"
+      },
+      {
+        "n": 176,
+        "tag": "UK Part-CAT",
+        "part": 14,
+        "q": "On a dry runway, within what portion of the LDA must a turbopropeller aeroplane be able to land?",
+        "o": [
+          "80 %",
+          "115 %",
+          "60 %",
+          "70 %"
+        ],
+        "a": 3,
+        "why": "CAT.POL.A.230(a)(2) sets 70 % of the LDA for turbopropeller aeroplanes, against 60 % for turbojets.",
+        "ref": "CAT.POL.A.230(a)(2)"
+      },
+      {
+        "n": 177,
+        "tag": "UK Part-CAT",
+        "part": 14,
+        "q": "What portion of the LDA applies to a landing under reduced landing distance operations approved under CAT.POL.A.255?",
+        "o": [
+          "80 %",
+          "60 %",
+          "70 %",
+          "100 %"
+        ],
+        "a": 0,
+        "why": "CAT.POL.A.230(a)(3) allows landing within 80 % of the LDA for reduced landing distance operations. It is a special approval, not a normal dispatch case.",
+        "ref": "CAT.POL.A.230(a)(3)"
+      },
+      {
+        "n": 178,
+        "tag": "UK Part-CAT",
+        "part": 14,
+        "q": "Which wind components are used for landing distance calculation?",
+        "o": [
+          "100 % of the headwind and 100 % of the tailwind",
+          "The headwind only, with the tailwind ignored completely",
+          "50 % of the headwind and 150 % of the tailwind",
+          "50 % of the headwind and 50 % of the tailwind"
+        ],
+        "a": 2,
+        "why": "CAT.POL.A.230(d)(1) uses the same wind factoring as take-off. The landing distance therefore never receives more than half the headwind credit.",
+        "ref": "CAT.POL.A.230(d)(1)"
+      },
+      {
+        "n": 179,
+        "tag": "UK Part-CAT",
+        "part": 14,
+        "q": "The AFM has no wet runway landing distance. What does CAT.POL.A.235(a)(2) require for a wet runway?",
+        "o": [
+          "At least 100 % of the required dry landing distance",
+          "At least 130 % of the required dry landing distance",
+          "At least 115 % of the required dry landing distance",
+          "At least 60 % of the required dry landing distance"
+        ],
+        "a": 2,
+        "why": "CAT.POL.A.235(a)(2) applies a 15 % increase to the required landing distance where the AFM contains no wet data. It is the same factor used in contaminated cases.",
+        "ref": "CAT.POL.A.235(a)(2)"
+      },
+      {
+        "n": 180,
+        "tag": "UK Part-CAT",
+        "part": 14,
+        "q": "What does CAT.POL.A.235(b)(1) require of the landing distance available for a contaminated runway?",
+        "o": [
+          "Exactly the dry runway distance with no addition",
+          "At least 60 % of the wet runway distance",
+          "At least 50 % of the approved contaminated distance",
+          "The wet distance, or 115 % of the contaminated data if greater"
+        ],
+        "a": 3,
+        "why": "The rule takes the greater of the wet-runway distance and 115 % of the contaminated landing distance from approved data.",
+        "ref": "CAT.POL.A.235(b)(1)"
+      },
+      {
+        "n": 181,
+        "tag": "UK Part-CAT",
+        "part": 14,
+        "q": "On a specially prepared winter runway, where the AFM gives specific data, what is the lower limit of the landing distance used?",
+        "o": [
+          "It may be shorter, but not below 115 % of the AFM distance",
+          "It may be as short as 60 % of the LDA",
+          "It may be as short as the dry runway figure",
+          "It may be as short as the AFM figure with no margin"
+        ],
+        "a": 0,
+        "why": "CAT.POL.A.235(b)(2) allows a shorter figure on specially prepared winter runways but it must still be at least 115 % of the AFM landing distance.",
+        "ref": "CAT.POL.A.235(b)(2)"
+      },
+      {
+        "n": 182,
+        "tag": "UK Part-CAT",
+        "part": 14,
+        "q": "When does CAT.POL.A.235(c) say the 15 % increment need not be applied for a contaminated runway?",
+        "o": [
+          "When the runway is longer than 3 000 m available",
+          "When the increment is already in the approved data",
+          "When autobrake is selected for the landing roll",
+          "When the crew are experienced on the aeroplane type"
+        ],
+        "a": 1,
+        "why": "CAT.POL.A.235(c) avoids double counting. If the approved data already contain the 15 % margin, a second 15 % is not added.",
+        "ref": "CAT.POL.A.235(c)"
+      },
+      {
+        "n": 183,
+        "tag": "UK Part-CAT",
+        "part": 14,
+        "q": "At dispatch, the aeroplane cannot meet the still-air requirement on the most favourable runway at a destination with possible contaminated conditions and the landing depends on a specific wind component. What does CAT.POL.A.235(f) require?",
+        "o": [
+          "No alternate, because the destination is the planned landing",
+          "Two alternate aerodromes must be designated",
+          "Three alternate aerodromes",
+          "One alternate aerodrome"
+        ],
+        "a": 1,
+        "why": "CAT.POL.A.235(f) requires two alternates in that case. Where the requirement for the runway most likely to be assigned cannot be met at a destination with possible wet or contaminated conditions, (g) requires one alternate.",
+        "ref": "CAT.POL.A.235(f)-(g)"
+      },
+      {
+        "n": 184,
+        "tag": "UK Part-CAT",
+        "part": 14,
+        "q": "What does CAT.POL.A.235(g) require where the destination has possible wet or contaminated conditions and the aeroplane cannot meet the requirement for the runway most likely to be assigned?",
+        "o": [
+          "No alternate is needed at all in this case",
+          "Two alternate aerodromes must be designated",
+          "The flight may not be dispatched at all",
+          "One alternate aerodrome must be designated"
+        ],
+        "a": 3,
+        "why": "CAT.POL.A.235(g) requires one alternate in that case, while (f) requires two where the landing depends on a specific wind component.",
+        "ref": "CAT.POL.A.235(g)"
+      },
+      {
+        "n": 185,
+        "tag": "UK Part-CAT",
+        "part": 14,
+        "q": "What does CAT.POL.A.225(a) require of the landing mass at the destination and at the alternate?",
+        "o": [
+          "It shall not exceed the maximum take-off mass",
+          "It shall not exceed 60 % of the maximum take-off mass",
+          "It shall not exceed the maximum for the altitude and temperature",
+          "It shall be the same at both aerodromes at any altitude"
+        ],
+        "a": 2,
+        "why": "CAT.POL.A.225(a) links the landing mass to the AFM maximum for the aerodrome altitude and temperature expected at the time of landing.",
+        "ref": "CAT.POL.A.225(a)"
+      },
+      {
+        "n": 186,
+        "tag": "UK Doc 24(A)",
+        "part": 15,
+        "q": "What does Doc 24(A) mean by manually in item 3.8.3.1, a manual 3D approach without flight director?",
+        "o": [
+          "Without flight director only, with autopilot allowed",
+          "Without flight director, autopilot and auto-thrust",
+          "With the autopilot engaged but the flight director off",
+          "Without autopilot only, with flight director and auto-thrust allowed"
+        ],
+        "a": 1,
+        "why": "The table for item 3.8.3.1 defines manually as without flight director, autopilot and auto-thrust. Raw data navaids must be displayed and monitored.",
+        "ref": "Doc 24(A) item 3.8.3.1"
+      },
+      {
+        "n": 187,
+        "tag": "UK Doc 24(A)",
+        "part": 15,
+        "q": "For item 3.8.3.1, which approach type does A2.15(a) of Doc 24(A) prefer?",
+        "o": [
+          "An angular approach such as ILS or LPV",
+          "A constant-displacement approach such as LNAV/VNAV",
+          "A visual approach",
+          "An NDB approach"
+        ],
+        "a": 0,
+        "why": "A2.15(a) prefers an angular approach so the examiner can assess flying close to the DA/H, where indications are sensitive. L/VNAV is a constant-displacement approach.",
+        "ref": "Doc 24(A) A2.15(a)"
+      },
+      {
+        "n": 188,
+        "tag": "UK Doc 24(A)",
+        "part": 15,
+        "q": "Doc 24(A) A2.15(b) says what about combining other items with the manual raw data approach, item 3.8.3.1?",
+        "o": [
+          "Other items should not be combined, to avoid overload",
+          "The go-around must always be added to it",
+          "The engine failure must always be added to it",
+          "Other items should always be combined to save time"
+        ],
+        "a": 0,
+        "why": "A2.15(b) calls the exercise demanding and says to avoid combining other items with it.",
+        "ref": "Doc 24(A) A2.15(b)"
+      },
+      {
+        "n": 189,
+        "tag": "UK Doc 24(A)",
+        "part": 15,
+        "q": "For a skill test, what does A2.15(c) say about the thrust used for item 3.8.3.1?",
+        "o": [
+          "Manual thrust on all types, selected before leaving the platform altitude",
+          "Auto-thrust on all types, to reduce the workload",
+          "Manual thrust, selected after glide path capture",
+          "Manual thrust only on four-engine aeroplane types"
+        ],
+        "a": 0,
+        "why": "A2.15(c) requires manual thrust on all types for skill tests, with manual thrust selected before leaving the platform altitude.",
+        "ref": "Doc 24(A) A2.15(c)"
+      },
+      {
+        "n": 190,
+        "tag": "UK Doc 24(A)",
+        "part": 15,
+        "q": "An AFM says an RNP APCH may need autopilot or flight director. Which approach does A2.15(d) suggest for item 3.8.3.1?",
+        "o": [
+          "A visual approach flown with reference to the runway",
+          "A circling approach to another runway",
+          "The RNP APCH flown with the autopilot engaged",
+          "An approach such as an ILS that respects the AFM limit"
+        ],
+        "a": 3,
+        "why": "A2.15(d) and the Appendix 9 note direct examiners to choose a manual approach that respects the AFM limits, for example an ILS for item 3.8.3.1.",
+        "ref": "Doc 24(A) A2.15(d), Appendix 9 note to 3.8.3"
+      },
+      {
+        "n": 191,
+        "tag": "UK Doc 24(A)",
+        "part": 15,
+        "q": "For item 3.8.3.4, a manual 3D approach with one engine inoperative, when is the autopilot and auto-thrust to be disengaged, according to the Doc 24(A) table?",
+        "o": [
+          "Before localiser intercept, or when the engine fails if that is below 1 000 ft",
+          "At 200 ft AAL in every case, whenever the failure occurs",
+          "After the final approach configuration is complete",
+          "At the outer marker, whenever the engine fails"
+        ],
+        "a": 0,
+        "why": "The item 3.8.3.4 table says the autopilot and auto-thrust shall be disengaged before localiser intercept, or at the same time as the failure if it is below 1 000 ft. A2.16 adds that it is before final configuration.",
+        "ref": "Doc 24(A) item 3.8.3.4, A2.16"
+      },
+      {
+        "n": 192,
+        "tag": "UK Doc 24(A)",
+        "part": 15,
+        "q": "According to Doc 24(A) A2.16, what DH/A is normally not exceeded for the one-engine-inoperative approach item 3.8.3.4?",
+        "o": [
+          "450 ft AAL",
+          "200 ft AAL",
+          "300 ft AAL",
+          "600 ft AAL"
+        ],
+        "a": 0,
+        "why": "A2.16 says the approach should use company minima that give a DH/A not normally greater than 450 ft AAL.",
+        "ref": "Doc 24(A) A2.16"
+      },
+      {
+        "n": 193,
+        "tag": "Part-FCL Appendix 9",
+        "part": 15,
+        "q": "Item 3.8.3.4 has two options for when the engine is failed during final approach. What are they?",
+        "o": [
+          "At the outer marker, and at the middle marker",
+          "Above 3 000 ft aal, and below 3 000 ft aal",
+          "Before passing 1 000 ft aal, and after passing 1 000 ft aal",
+          "Before the final approach fix, and after glide path capture"
+        ],
+        "a": 2,
+        "why": "Appendix 9 item 3.8.3.4 lists (i) before passing 1 000 ft above aerodrome level and (ii) after passing 1 000 ft. Doc 24(A) asks examiners to vary between the two.",
+        "ref": "Appendix 9, item 3.8.3.4"
+      },
+      {
+        "n": 194,
+        "tag": "UK Doc 24(A)",
+        "part": 15,
+        "q": "If a missed approach is flown from the one-engine-inoperative approach item 3.8.3.4, how may it be credited, according to the Doc 24(A) table?",
+        "o": [
+          "It cannot be credited toward any other item",
+          "It must be repeated as a separate go-around",
+          "It is assessed only as item 4.1, all engines",
+          "It may be assessed as item 4.4, even if started above the DH"
+        ],
+        "a": 3,
+        "why": "The table note says the missed approach may be assessed as item 4.4, even if it started above DH/MDH/MAPt.",
+        "ref": "Doc 24(A) item 3.8.3.4 note"
+      },
+      {
+        "n": 195,
+        "tag": "UK Doc 24(A)",
+        "part": 15,
+        "q": "Where the aeroplane has highly reliable fourth-generation auto-thrust, what does the Doc 24(A) footnote to item 3.8.3.4 allow?",
+        "o": [
+          "Auto-thrust must always be disengaged, with no exceptions",
+          "The examiner may let it stay engaged if manual competence is never in doubt",
+          "The approach must be flown with auto-thrust and trim off",
+          "The autopilot may stay engaged down to the DH"
+        ],
+        "a": 1,
+        "why": "The footnote allows auto-thrust to stay engaged on such types, with the proviso that competence in manual thrust and trim must never be in doubt.",
+        "ref": "Doc 24(A) item 3.8.3.4 footnote"
+      },
+      {
+        "n": 196,
+        "tag": "Part-FCL Appendix 9",
+        "part": 15,
+        "q": "For an aeroplane that is not a transport or commuter category aeroplane, where is the approach with simulated engine failure and the ensuing go-around initiated?",
+        "o": [
+          "With the circling approach, with the go-around at 300 ft above the runway",
+          "With the 3D approach, with the go-around at 200 ft above the runway",
+          "With a visual approach, with the go-around at 1 000 ft above the runway",
+          "With the 2D approach, with the go-around at OCH/A and not later than 500 ft MDH/A"
+        ],
+        "a": 3,
+        "why": "Appendix 9 item 3.8.3.4 says the go-around is initiated when reaching the published OCH/A, not later than an MDH/A of 500 ft above the runway threshold. Where the aeroplane performs like a transport category aeroplane, the instructor may use the normal 3.8.3.4 method.",
+        "ref": "Appendix 9, item 3.8.3.4 note"
+      },
+      {
+        "n": 197,
+        "tag": "UK Doc 24(A)",
+        "part": 15,
+        "q": "What does Doc 24(A) say about autopilot and auto-thrust on the landing with one engine inoperative, item 5.5?",
+        "o": [
+          "They must be disengaged no later than 50 ft AAL",
+          "They must be disengaged no later than 200 ft AAL",
+          "They must be disengaged by 1 000 ft AAL at the latest",
+          "They must stay engaged right down to touchdown"
+        ],
+        "a": 1,
+        "why": "The item 5.5 table says autopilot and auto-thrust must be disengaged no later than 200 ft AAL, with SOP applying for auto-throttle.",
+        "ref": "Doc 24(A) item 5.5"
+      },
+      {
+        "n": 198,
+        "tag": "UK Doc 24(A)",
+        "part": 15,
+        "q": "Doc 24(A) A2.20 says the landing with two engines inoperative (item 5.6) has what relationship to item 5.5?",
+        "o": [
+          "It is flown instead of 5.5 on three-engine types only",
+          "It replaces item 5.5 whenever item 5.6 is flown",
+          "It does not replace 5.5; both are mandatory for an LST",
+          "It is optional in an LST, while item 5.5 is mandatory"
+        ],
+        "a": 2,
+        "why": "A2.20 says the two-engine landing does not replace item 5.5, and both are mandatory for an LST. Appendix 9 shows 5.6 as FFS only and skill test only.",
+        "ref": "Doc 24(A) A2.20, Appendix 9 item 5.6"
+      },
+      {
+        "n": 199,
+        "tag": "Part-FCL Appendix 9",
+        "part": 15,
+        "q": "Where may the item 5.6 landing with two engines inoperative be done?",
+        "o": [
+          "In the aeroplane or an FFS",
+          "In an FFS only, and in the skill test only",
+          "In an FFS, in the skill test and the proficiency check",
+          "In an FSTD of any level, in the skill test only"
+        ],
+        "a": 1,
+        "why": "Appendix 9 marks item 5.6 as FFS only and skill test only. A three-engine aeroplane has the centre and one outboard engine failed, a four-engine aeroplane two engines on one side.",
+        "ref": "Appendix 9, item 5.6"
+      },
+      {
+        "n": 200,
+        "tag": "UK Doc 24(A)",
+        "part": 15,
+        "q": "What does Doc 24(A) say about doing a rejected take-off in an aeroplane?",
+        "o": [
+          "It must be done in an aircraft on every test",
+          "It may be done in an aircraft at up to 80 kt",
+          "It must not be done in an aircraft, except as a static touch drill",
+          "It may be done in an aircraft at up to V1 minus 10 kt"
+        ],
+        "a": 2,
+        "why": "A2.5(c) says an RTO must not be performed in an aircraft except as a static touch drill. The full item is flown in the simulator.",
+        "ref": "Doc 24(A) A2.5(c)"
+      },
+      {
+        "n": 201,
+        "tag": "UK Doc 24(A)",
+        "part": 15,
+        "q": "In a simulator, what does A2.5(e) of Doc 24(A) say about telling the applicant about the rejected take-off?",
+        "o": [
+          "The applicant is not told when, and it happens at a reasonable speed",
+          "The applicant is told only if the runway is wet",
+          "The applicant is told at V1 minus 5 kt on the day",
+          "The applicant is briefed on the exact speed beforehand"
+        ],
+        "a": 0,
+        "why": "A2.5(e) says the applicant should not be told when the RTO will happen. The speed is a reasonable one for the circumstances, not necessarily a high one.",
+        "ref": "Doc 24(A) A2.5(e)"
+      },
+      {
+        "n": 202,
+        "tag": "UK Doc 24(A)",
+        "part": 15,
+        "q": "What does Doc 24(A) A2.5(a) say about how far the rejected take-off should be taken?",
+        "o": [
+          "Only until the aeroplane is below 20 kt",
+          "To full conclusion, including what happens after stopping",
+          "Only until the examiner says freeze the simulator",
+          "Only until the stop call has been made"
+        ],
+        "a": 1,
+        "why": "A2.5(a) says the RTO should be taken to full conclusion, for example taxi, brake cooling, evacuation or a further take-off.",
+        "ref": "Doc 24(A) A2.5(a)"
+      },
+      {
+        "n": 203,
+        "tag": "UK Doc 24(A)",
+        "part": 16,
+        "q": "How does Doc 24(A) A2.18(a) say the manual go-around with the critical engine inoperative (item 4.4) must start?",
+        "o": [
+          "Promptly, with height loss consistent with the type",
+          "Only after the aeroplane has reached the missed approach point",
+          "At the examiner's instruction only",
+          "After a pause to stabilise"
+        ],
+        "a": 0,
+        "why": "A2.18(a) asks for a prompt start with height loss consistent with the type. Excessive height loss suggests incorrect technique and the item should be repeated or failed.",
+        "ref": "Doc 24(A) A2.18(a)"
+      },
+      {
+        "n": 204,
+        "tag": "UK Doc 24(A)",
+        "part": 16,
+        "q": "What does A2.18(a) of Doc 24(A) say about height loss if the operator adds an increment to MDAs to make DAs?",
+        "o": [
+          "Height loss may be up to twice the increment",
+          "Height loss is not assessed on this item",
+          "Height loss must always be zero in the go-around",
+          "Height loss should not exceed the increment"
+        ],
+        "a": 3,
+        "why": "A2.18(a) ties the permitted height loss to the increment the operator has added to the MDA to make it a DA.",
+        "ref": "Doc 24(A) A2.18(a)"
+      },
+      {
+        "n": 205,
+        "tag": "UK Doc 24(A)",
+        "part": 16,
+        "q": "How is the go-around in item 4.4 to be flown, according to A2.18(b)-(c)?",
+        "o": [
+          "With the autopilot engaged and manual thrust",
+          "With the autopilot engaged for lateral navigation only",
+          "Manually, with no autopilot or auto-throttle, bar automatic go-around thrust",
+          "With autopilot and auto-thrust engaged throughout the go-around"
+        ],
+        "a": 2,
+        "why": "A2.18(b)-(c) require the approach to be flown asymmetric and the go-around manually, without autopilot or auto-throttle, except for automatic auto-thrust engagement on go-around.",
+        "ref": "Doc 24(A) A2.18(b)-(c)"
+      },
+      {
+        "n": 206,
+        "tag": "UK Doc 24(A)",
+        "part": 16,
+        "q": "In item 4.4, when is the go-around normally considered complete, according to Doc 24(A) A2.18(e)?",
+        "o": [
+          "After acceleration, with the after take-off or go-around checklist complete",
+          "On reaching the missed approach altitude, with flaps retracted",
+          "When the landing gear is selected up and locked",
+          "When the aeroplane first levels off at the platform altitude"
+        ],
+        "a": 0,
+        "why": "A2.18(e) says completion is normally after acceleration with the after take-off or go-around checklist complete. It also allows an alternative, covered in the next question.",
+        "ref": "Doc 24(A) A2.18(e)"
+      },
+      {
+        "n": 207,
+        "tag": "UK Doc 24(A)",
+        "part": 16,
+        "q": "What alternative completion point does A2.18(e) of Doc 24(A) allow for the go-around in item 4.4?",
+        "o": [
+          "At any point above 500 ft AAL, if handling is not in doubt",
+          "At the missed approach holding fix, and not before it",
+          "At any point above 3 000 ft AAL, if handling is not in doubt",
+          "At any point above 1 500 ft AAL once handling is not in doubt"
+        ],
+        "a": 3,
+        "why": "A2.18(e) allows completion at any point above 1 500 ft AAL once handling is not in doubt. This helps operators whose SOP continues to the first platform altitude.",
+        "ref": "Doc 24(A) A2.18(e)"
+      },
+      {
+        "n": 208,
+        "tag": "UK Doc 24(A)",
+        "part": 16,
+        "q": "What does Doc 24(A) say about the go-around path flown in item 4.4?",
+        "o": [
+          "Always fly straight ahead, to keep it simple",
+          "Always fly the published missed approach with no variation",
+          "Let the applicant choose the path in the briefing",
+          "Vary it, prefer a published or ATC missed approach, avoid constant straight ahead"
+        ],
+        "a": 3,
+        "why": "A2.18(d) asks for variation, prefers a published or ATC-modified missed approach, and says to avoid continuous straight-ahead go-arounds.",
+        "ref": "Doc 24(A) A2.18(d)"
+      },
+      {
+        "n": 209,
+        "tag": "UK Doc 24(A)",
+        "part": 16,
+        "q": "In item 4.4, if auto-thrust can be disconnected, what does the Doc 24(A) table say?",
+        "o": [
+          "It stays disengaged until the go-around is complete",
+          "It may be re-engaged by the applicant at any time",
+          "It is re-engaged at the acceleration altitude",
+          "It is re-engaged once the aeroplane passes 400 ft AAL"
+        ],
+        "a": 0,
+        "why": "The item 4.4 table says that if auto-thrust can be disconnected, it stays disengaged until the go-around is complete.",
+        "ref": "Doc 24(A) item 4.4 table"
+      },
+      {
+        "n": 210,
+        "tag": "UK Doc 24(A)",
+        "part": 16,
+        "q": "What does the Doc 24(A) note say about auto-callouts when deciding to go around?",
+        "o": [
+          "Auto-callouts are switched off by the examiner for the test",
+          "Pilots must wait for the auto-callout before going around",
+          "Auto-callouts decide the DA/DH for the applicant on the day",
+          "Pilots should not rely on auto-callouts to decide to go around"
+        ],
+        "a": 3,
+        "why": "The A2.18 note reads the DA/DH as the first action required by the manufacturer or operator SOP, and says pilots should not rely on auto-callouts to decide to go around.",
+        "ref": "Doc 24(A) A2.18 note"
+      },
+      {
+        "n": 211,
+        "tag": "UK Doc 24(A)",
+        "part": 16,
+        "q": "Doc 24(A) suggests challenges for the all-engines go-around (item 4.1). Which does it name?",
+        "o": [
+          "A higher platform altitude, with a simple procedure only",
+          "A go-around flown from a circling approach only",
+          "A lower platform or acceleration altitude, or a complex procedure",
+          "A go-around flown with the autopilot failed"
+        ],
+        "a": 2,
+        "why": "The item 4.1 note says that high-performance go-arounds should be assessed periodically, with challenges such as a lower platform or acceleration altitude or a complex procedure.",
+        "ref": "Doc 24(A) item 4.1"
+      },
+      {
+        "n": 212,
+        "tag": "Part-FCL Appendix 9",
+        "part": 16,
+        "q": "What is the tolerance for starting a go-around at decision height or altitude?",
+        "o": [
+          "Plus 50 ft and minus 0 ft",
+          "Plus 100 ft and minus 100 ft",
+          "Plus 0 ft and minus 50 ft",
+          "Plus 25 ft and minus 25 ft"
+        ],
+        "a": 0,
+        "why": "Appendix 9 gives the limits for starting a go-around at DH/A, and for MDH and the MAPt, as +50 ft/-0 ft. The aeroplane may not go below the minimum.",
+        "ref": "Appendix 9, flight test tolerances"
+      },
+      {
+        "n": 213,
+        "tag": "Part-FCL Appendix 9",
+        "part": 16,
+        "q": "What heading tolerance applies with a simulated engine failure?",
+        "o": [
+          "Plus or minus 5 degrees",
+          "Plus or minus 2 degrees",
+          "Plus or minus 10 degrees",
+          "Plus or minus 15 degrees"
+        ],
+        "a": 2,
+        "why": "Appendix 9 gives heading as ±5° with all engines operating and ±10° with a simulated engine failure.",
+        "ref": "Appendix 9, flight test tolerances"
+      },
+      {
+        "n": 214,
+        "tag": "Part-FCL Appendix 9",
+        "part": 16,
+        "q": "What speed tolerance applies with a simulated engine failure?",
+        "o": [
+          "Plus or minus 5 knots",
+          "Plus 5 knots and minus 10 knots",
+          "Plus or minus 10 knots",
+          "Plus 10 knots and minus 5 knots"
+        ],
+        "a": 3,
+        "why": "Appendix 9 gives speed as ±5 kt with all engines operating, and +10 kt/-5 kt with a simulated engine failure.",
+        "ref": "Appendix 9, flight test tolerances"
+      },
+      {
+        "n": 215,
+        "tag": "Part-FCL Appendix 9",
+        "part": 16,
+        "q": "What tracking tolerance applies on an ILS, for angular deviations?",
+        "o": [
+          "Full-scale deflection in azimuth and half-scale on the glide path",
+          "One dot in azimuth, two dots on the glide path",
+          "Plus or minus 5 degrees",
+          "Half-scale deflection, in azimuth and glide path"
+        ],
+        "a": 3,
+        "why": "Appendix 9 gives half-scale deflection for angular deviations, for example LPV, ILS, MLS and GLS, in both azimuth and glide path.",
+        "ref": "Appendix 9, flight test tolerances"
+      },
+      {
+        "n": 216,
+        "tag": "Part-FCL Appendix 9",
+        "part": 16,
+        "q": "On a 3D linear vertical approach such as RNP APCH with baro VNAV, what is the vertical tolerance at or below 1 000 ft above aerodrome level?",
+        "o": [
+          "Not more than 100 ft above or below at any time",
+          "Not more than 50 ft below and 100 ft above",
+          "Not more than 75 ft below and 150 ft above",
+          "Not more than 75 ft below at any time, and not more than 75 ft above"
+        ],
+        "a": 3,
+        "why": "Appendix 9 says not more than -75 ft below the vertical profile at any time, and not more than +75 ft above it at or below 1 000 ft above aerodrome level.",
+        "ref": "Appendix 9, flight test tolerances"
+      },
+      {
+        "n": 217,
+        "tag": "Part-FCL Appendix 9",
+        "part": 16,
+        "q": "Item 4.5 is a rejected landing with all engines operating. For an aeroplane that is not a transport or commuter category aeroplane, where must the rejected landing be initiated?",
+        "o": [
+          "At DA/H only, and never below it",
+          "At 1 000 ft above the runway only",
+          "At the final approach fix only",
+          "Below MDA/H, or after touchdown"
+        ],
+        "a": 3,
+        "why": "Appendix 9 item 4.5 says in such aeroplanes the rejected landing with all engines operating shall be initiated below MDA/H or after touchdown.",
+        "ref": "Appendix 9, item 4.5"
+      },
+      {
+        "n": 218,
+        "tag": "Part-FCL Appendix 9",
+        "part": 16,
+        "q": "What is the required equipment level for the go-around with the critical engine inoperative (item 4.4) in the skill test?",
+        "o": [
+          "A training item only, and it is not tested",
+          "Mandatory (M); an FFS or an aeroplane may be used",
+          "Optional, and it may only be done in an aeroplane",
+          "Mandatory, and it may be done in an FFS only"
+        ],
+        "a": 1,
+        "why": "Item 4.4 is marked M in the skill test or proficiency check column, and has no FFS-only note, so an FFS or an aeroplane may be used.",
+        "ref": "Appendix 9, item 4.4"
+      },
+      {
+        "n": 219,
+        "tag": "Part-FCL Appendix 9",
+        "part": 16,
+        "q": "How many items may be failed in a multi-pilot type rating skill test before the whole test must be repeated?",
+        "o": [
+          "More than five items failed means the whole test is repeated",
+          "More than three items failed means the whole test is repeated",
+          "Any single item failed means the whole test is repeated",
+          "More than eight items failed means the whole test is repeated"
+        ],
+        "a": 0,
+        "why": "Appendix 9 says failure in more than five items requires the applicant to take the entire test or check again. Five or fewer items can be taken again.",
+        "ref": "Appendix 9, para 2 (aeroplane category)"
       }
     ]
   }
