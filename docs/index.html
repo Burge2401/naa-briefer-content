@@ -30,6 +30,7 @@ details{border-top:1px solid var(--line);padding-top:8px}summary{cursor:pointer;
 .qtag{font-size:.75rem;border:1px solid var(--acc);color:var(--acc);border-radius:6px;padding:2px 8px;justify-self:start}
 .qwhy{border-left:4px solid var(--acc);background:var(--chip);padding:10px 12px;border-radius:0 8px 8px 0}
 .qall,.qlogic{margin-top:8px}.qall ul,.qlogic ol{margin:4px 0 0 18px;padding:0}
+.qpre{border:1px solid var(--acc);border-radius:8px;padding:8px 12px;margin:8px 0}
 .qbar{height:6px;background:var(--chip);border-radius:3px;overflow:hidden}.qbar>i{display:block;height:100%;background:var(--acc)}
 select{font:inherit;max-width:100%;padding:6px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:var(--ink)}
 .seg{display:flex;gap:0;border:1px solid var(--line);border-radius:10px;overflow:hidden}
@@ -109,10 +110,10 @@ function qDraw(){const Q=C.quiz,box=$("quiz");box.textContent="";
   const q=qs.list[qs.i],ans=qs.picked!==null;
   const bar=el("div","qbar"),bi=el("i");bi.style.width=Math.round(qs.i/qs.list.length*100)+"%";bar.append(bi);box.append(bar);
   box.append(el("p","src","Question "+(qs.i+1)+" of "+qs.list.length+" · score "+qs.score),el("span","qtag",q.tag),el("div",null,q.n+". "+q.q));
-  q.o.forEach((t,j)=>{const b=el("button","qopt"+(ans?(j===q.a?" good":(j===qs.picked?" bad":"")):""),"ABC"[j]+".  "+t);b.type="button";b.disabled=ans;
+  if(q.all){const a=el("div","qall qpre");a.append(el("b",null,q.all.title+" (memory jogger):"));const ul=el("ul");q.all.items.forEach(t=>ul.append(el("li",null,t)));a.append(ul);box.append(a)}q.o.forEach((t,j)=>{const b=el("button","qopt"+(ans?(j===q.a?" good":(j===qs.picked?" bad":"")):""),"ABC"[j]+".  "+t);b.type="button";b.disabled=ans;
     b.onclick=()=>{qs.picked=j;if(j===q.a)qs.score++;qDraw()};box.append(b)});
   if(ans){const w=el("div","qwhy");w.append(el("b",null,qs.picked===q.a?"Correct. ":"Not quite. The answer is "+"ABC"[q.a]+". "),document.createTextNode(q.why));
-    if(q.all){const a=el("div","qall");a.append(el("b",null,q.all.title+":"));const ul=el("ul");q.all.items.forEach(t=>ul.append(el("li",null,t)));a.append(ul);w.append(a)}if(q.logic){const l=el("div","qlogic");l.append(el("b",null,"How the logic works:"));const ol=el("ol");q.logic.forEach(t=>ol.append(el("li",null,t)));l.append(ol);w.append(l)}const r=el("div","src"),u=safeUrl(q.url);if(u){const a=el("a",null,q.ref);a.href=u;a.target="_blank";a.rel="noopener";r.append(a)}else r.textContent=q.ref;w.append(r);box.append(w);
+    if(q.logic){const l=el("div","qlogic");l.append(el("b",null,"How the logic works:"));const ol=el("ol");q.logic.forEach(t=>ol.append(el("li",null,t)));l.append(ol);w.append(l)}const r=el("div","src"),u=safeUrl(q.url);if(u){const a=el("a",null,q.ref);a.href=u;a.target="_blank";a.rel="noopener";r.append(a)}else r.textContent=q.ref;w.append(r);box.append(w);
     const n=el("button","btn",qs.i+1<qs.list.length?"Next":"See score");n.type="button";n.onclick=()=>{if(qs.i+1<qs.list.length){qs.i++;qs.picked=null}else qs.done=true;qDraw();box.scrollIntoView({block:"start"})};box.append(n)}}
 function qShow(on){$("quiz").hidden=!on;$("out").hidden=on;$("common").hidden=on;$("quizBtn").textContent=on?"Back to briefer":"Quiz";if(on){qStart(-1);$("quiz").scrollIntoView({block:"start"})}}
 $("quizBtn").onclick=()=>qShow($("quiz").hidden);
