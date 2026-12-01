@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "2026-12-01e",
+  "contentVersion": "2026-12-01f",
   "checkedDate": "2026-12-01",
   "eddIssue": "2026/Q4",
   "atEasa": "**No autothrottle rule.** The raw-data ILS is “manually, without flight director” only; brief your policy and note it on the form. Manual flight (3.1): no autopilot, no autothrust. EASA FEM Module 5.1 (V2021.1) gives no autothrust rule for items 3.8.3.1, 3.8.3.4 or 4.4, and does not say what to do if autothrust engages in a go-around.",
@@ -18304,7 +18304,7 @@
           "Yes, the proficiency check counts as the second item"
         ],
         "a": 0,
-        "why": "Both 50 h in total and 15 h in the last 12 months are needed. The proficiency check is extra, not one of the three.\n\nThe 3 SFI revalidation items:\n1. Hours as instructor or examiner in FSTDs (a minimum total, and a minimum within the last 12 months)\n2. Refresher training\n3. An assessment of competence (AoC)\n\nHow the logic works:\n1. Hours item: you have 40 h, but 50 h are needed in total, so the hours item is not met (the 20 recent hours would have been enough on their own).\n2. Refresher training is done, so that item is met.\n3. The AoC is not done, so it is not met.\n4. That is 1 of 3, and you need 2.\n5. The FFS proficiency check is an extra requirement on top of the 3 items. It is not one of them, so it cannot make up the gap.",
+        "why": "Both 50 h in total and 15 h in the last 12 months are needed. The proficiency check is extra, not one of the three.\n\nThe 3 SFI revalidation items:\n1. Hours as instructor or examiner in FSTDs: 50 hours in total, with at least 15 of them in the 12 months before expiry (both parts must be met)\n2. Refresher training\n3. An assessment of competence (AoC)\n\nHow the logic works:\n1. Hours item: you have 40 h, but 50 h are needed in total, so the hours item is not met (the 20 recent hours would have been enough on their own).\n2. Refresher training is done, so that item is met.\n3. The AoC is not done, so it is not met.\n4. That is 1 of 3, and you need 2.\n5. The FFS proficiency check is an extra requirement on top of the 3 items. It is not one of them, so it cannot make up the gap.",
         "ref": "FCL.940.SFI(a), (b)"
       },
       {
@@ -18318,7 +18318,7 @@
           "Yes, if the AoC is also passed"
         ],
         "a": 0,
-        "why": "The item has two parts and both must be met.\n\nThe 3 SFI revalidation items:\n1. Hours as instructor or examiner in FSTDs (a minimum total, and a minimum within the last 12 months)\n2. Refresher training\n3. An assessment of competence (AoC)\n\nHow the logic works:\n1. The hours item has two parts: 50 h in total and 15 h in the 12 months before expiry.\n2. You have 60 h, so the total part is met.\n3. You have 10 recent hours, which is under 15, so the recent part is not met.\n4. Both parts must be met, so the hours item fails. A higher total does not make up for it, and passing the AoC would count as a separate item, not as repairing the hours.",
+        "why": "The item has two parts and both must be met.\n\nThe 3 SFI revalidation items:\n1. Hours as instructor or examiner in FSTDs: 50 hours in total, with at least 15 of them in the 12 months before expiry (both parts must be met)\n2. Refresher training\n3. An assessment of competence (AoC)\n\nHow the logic works:\n1. The hours item has two parts: 50 h in total and 15 h in the 12 months before expiry.\n2. You have 60 h, so the total part is met.\n3. You have 10 recent hours, which is under 15, so the recent part is not met.\n4. Both parts must be met, so the hours item fails. A higher total does not make up for it, and passing the AoC would count as a separate item, not as repairing the hours.",
         "ref": "FCL.940.SFI(a)(1)"
       },
       {
@@ -18346,7 +18346,7 @@
           "Yes, if the SFI no longer flies"
         ],
         "a": 0,
-        "why": "Two of three is not enough without the FFS proficiency check for each type held.\n\nThe 3 SFI revalidation items:\n1. Hours as instructor or examiner in FSTDs (a minimum total, and a minimum within the last 12 months)\n2. Refresher training\n3. An assessment of competence (AoC)\n\nHow the logic works:\n1. Hours item: 80 h is over 50 and 25 recent hours is over 15, so it is met.\n2. Refresher training is done, so it is met.\n3. That makes 2 of 3 items, and the AoC is not needed.\n4. But for an SFI there is an additional requirement: an FFS proficiency check for each type held. It has not been done.\n5. Two of three is not enough on its own, so the answer is No.",
+        "why": "Two of three is not enough without the FFS proficiency check for each type held.\n\nThe 3 SFI revalidation items:\n1. Hours as instructor or examiner in FSTDs: 50 hours in total, with at least 15 of them in the 12 months before expiry (both parts must be met)\n2. Refresher training\n3. An assessment of competence (AoC)\n\nHow the logic works:\n1. Hours item: 80 h is over 50 and 25 recent hours is over 15, so it is met.\n2. Refresher training is done, so it is met.\n3. That makes 2 of 3 items, and the AoC is not needed.\n4. But for an SFI there is an additional requirement: an FFS proficiency check for each type held. It has not been done.\n5. Two of three is not enough on its own, so the answer is No.",
         "ref": "FCL.940.SFI(b)"
       },
       {
@@ -18726,7 +18726,7 @@
           "Revalidating the SFE revalidates the SFI automatically for another three years"
         ],
         "a": 1,
-        "why": "Only 1 of 3 SFI items is met. A second is needed before expiry, and one of the two must be the AoC if the last revalidation had none.\n\nThe 3 SFI revalidation items:\n1. Hours as instructor or examiner in FSTDs (a minimum total, and a minimum within the last 12 months)\n2. Refresher training\n3. An assessment of competence (AoC)\n\nHow the logic works:\n1. SFI refresher: done, so 1 item met.\n2. 30 FSTD hours is under the 50 needed, so the hours item is not met.\n3. AoC: not done, so not met.\n4. That is 1 of 3. The FFS proficiency check is extra and does not count as an item.\n5. A second item is needed before expiry, and one of the two must be the AoC if the last revalidation had none.\n6. Without a valid SFI you cannot examine on the SFE, so the answer is B.",
+        "why": "Only 1 of 3 SFI items is met. A second is needed before expiry, and one of the two must be the AoC if the last revalidation had none.\n\nThe 3 SFI revalidation items:\n1. Hours as instructor or examiner in FSTDs: 50 hours in total, with at least 15 of them in the 12 months before expiry (both parts must be met)\n2. Refresher training\n3. An assessment of competence (AoC)\n\nHow the logic works:\n1. SFI refresher: done, so 1 item met.\n2. 30 FSTD hours is under the 50 needed, so the hours item is not met.\n3. AoC: not done, so not met.\n4. That is 1 of 3. The FFS proficiency check is extra and does not count as an item.\n5. A second item is needed before expiry, and one of the two must be the AoC if the last revalidation had none.\n6. Without a valid SFI you cannot examine on the SFE, so the answer is B.",
         "ref": "FCL.940.SFI(a), (c); FCL.1000(a)(1); FCL.1025(d)"
       },
       {
@@ -19021,7 +19021,7 @@
           "Yes: two of the three items are met, plus the check"
         ],
         "a": 2,
-        "why": "The hours are one option, not a minimum for everyone.\n\nThe 3 SFI revalidation items:\n1. Hours as instructor or examiner in FSTDs (a minimum total, and a minimum within the last 12 months)\n2. Refresher training\n3. An assessment of competence (AoC)\n\nHow the logic works:\n1. Hours item: you have none, so it is not met. But hours are one option, not a minimum for everyone.\n2. Refresher: met. AoC: met. That is 2 of 3.\n3. The FFS proficiency check is also done, so the extra requirement is met.\n4. So the SFI can be revalidated.",
+        "why": "The hours are one option, not a minimum for everyone.\n\nThe 3 SFI revalidation items:\n1. Hours as instructor or examiner in FSTDs: 50 hours in total, with at least 15 of them in the 12 months before expiry (both parts must be met)\n2. Refresher training\n3. An assessment of competence (AoC)\n\nHow the logic works:\n1. Hours item: you have none, so it is not met. But hours are one option, not a minimum for everyone.\n2. Refresher: met. AoC: met. That is 2 of 3.\n3. The FFS proficiency check is also done, so the extra requirement is met.\n4. So the SFI can be revalidated.",
         "ref": "FCL.940.SFI(a), (b)"
       },
       {
