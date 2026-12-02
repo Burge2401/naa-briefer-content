@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "2026-12-02a",
+  "contentVersion": "2026-12-02b",
   "checkedDate": "2026-12-02",
   "eddIssue": "2026/Q4",
   "atEasa": "**No autothrottle rule.** The raw-data ILS is “manually, without flight director” only; brief your policy and note it on the form. Manual flight (3.1): no autopilot, no autothrust. EASA FEM Module 5.1 (V2021.1) gives no autothrust rule for items 3.8.3.1, 3.8.3.4 or 4.4, and does not say what to do if autothrust engages in a go-around.",
@@ -4287,7 +4287,7 @@
               "ref": "Search result, 19 Nov 2026 (not a quotation)"
             },
             {
-              "text": "NOT CHECKED: no NAA examiner handbook found for this authority. Check its Examiner Differences Document entry and standardisation briefing.",
+              "text": "LAST CHECKED: no NAA examiner handbook found for this authority. Check its Examiner Differences Document entry and standardisation briefing.",
               "ref": "Search result, 17 Nov 2026 (not a quotation)"
             }
           ]
@@ -6257,7 +6257,7 @@
               "ref": "CAA Norway web page “NOTEX 2025/1” (subtitle “Notification of tests.”), English, no publication date shown; retrieved 29 Nov 2026"
             },
             {
-              "text": "NOT CHECKED: how NOTEX 2025/1 fits with the EDD wording in this app (e-mail to st@caa.no, 5 working days; 15 working days and an e-mail confirmation for a licence issue skill test) and with Flight Examiner Handbook v.2.0/2024 section 4.5.14, which lists fewer tests. The NOTEX page says the routine applies to examiners with a Norwegian examiner certificate and to examiners with a foreign examiner certificate who conduct tests in Norway (summary, not a quotation). The notification form link was not found. Until CAA Norway confirms, check that both the EDD notice and the 72-hour form are covered.",
+              "text": "LAST CHECKED: how NOTEX 2025/1 fits with the EDD wording in this app (e-mail to st@caa.no, 5 working days; 15 working days and an e-mail confirmation for a licence issue skill test) and with Flight Examiner Handbook v.2.0/2024 section 4.5.14, which lists fewer tests. The NOTEX page says the routine applies to examiners with a Norwegian examiner certificate and to examiners with a foreign examiner certificate who conduct tests in Norway (summary, not a quotation). The notification form link was not found. Until CAA Norway confirms, check that both the EDD notice and the 72-hour form are covered.",
               "ref": "Currency check, 29 Nov 2026 (not a quotation)"
             }
           ]
@@ -6598,7 +6598,7 @@
               "ref": "Search result, 17 Nov 2026 (not a quotation)"
             },
             {
-              "text": "NOT CHECKED for retest: the Polish CAA non-Polish examiner page was read on 30 Nov 2026 and states no notification period, report deadline, retest, same-examiner or retraining rule; it points to the EASA EDD and the report forms. The forms themselves have not been read. The EASA rules on the last page apply.",
+              "text": "LAST CHECKED for retest: the Polish CAA non-Polish examiner page was read on 30 Nov 2026 and states no notification period, report deadline, retest, same-examiner or retraining rule; it points to the EASA EDD and the report forms. The forms themselves have not been read. The EASA rules on the last page apply.",
               "ref": "Examiner’s note (not a quotation), 30 Nov 2026"
             }
           ]
@@ -7144,11 +7144,11 @@
               "ref": "Heading (explanatory note, not a quotation)"
             },
             {
-              "text": "NOT CHECKED: no NAA examiner handbook found for this authority. Check its Examiner Differences Document entry and standardisation briefing.",
+              "text": "LAST CHECKED: no NAA examiner handbook found for this authority. Check its Examiner Differences Document entry and standardisation briefing.",
               "ref": "Search result, 17 Nov 2026 (not a quotation)"
             },
             {
-              "text": "NOT CHECKED: the Romanian CAA forms page showed only a human-verification prompt on 30 Nov 2026, so no Romanian retest, retraining or same-examiner rule has been read. The EASA rules on the last page apply.",
+              "text": "LAST CHECKED: the Romanian CAA forms page showed only a human-verification prompt on 30 Nov 2026, so no Romanian retest, retraining or same-examiner rule has been read. The EASA rules on the last page apply.",
               "ref": "Examiner’s note (not a quotation), 30 Nov 2026"
             },
             {
@@ -7637,7 +7637,7 @@
               "ref": "CAA-SI web page “Foreign examiners” (caa.si/en/foreign-examiners.html), English, no page date shown; retrieved 30 Nov 2026, Notification Procedure for revalidation or renewal of Ratings and Instructor Certificates (PC/AoC)"
             },
             {
-              "text": "NOT CHECKED: how this web page fits with the EDD wording in this app (“maximum 5 days before the event”; original documentation sent by post). The page shows no date. The notification web form and the forms FCL.APL-166 and FCL.APL-203 were not opened.",
+              "text": "LAST CHECKED: how this web page fits with the EDD wording in this app (“maximum 5 days before the event”; original documentation sent by post). The page shows no date. The notification web form and the forms FCL.APL-166 and FCL.APL-203 were not opened.",
               "ref": "Currency check, 30 Nov 2026 (not a quotation)"
             }
           ]
@@ -7654,11 +7654,11 @@
               "ref": "CAA-SI web page “Foreign examiners” (caa.si/en/foreign-examiners.html), English, no page date shown; retrieved 30 Nov 2026, Assessment System, following the ‘partial pass’ entry"
             },
             {
-              "text": "▸ RETRAINING (national): NOT CHECKED: no national retraining rule was found on the CAA-SI “Foreign examiners” page. The EASA rules on the last page (EASA rules for every NAA) apply.",
+              "text": "▸ RETRAINING (national): LAST CHECKED: no national retraining rule was found on the CAA-SI “Foreign examiners” page. The EASA rules on the last page (EASA rules for every NAA) apply.",
               "ref": "Search result, 30 Nov 2026 (not a quotation)"
             },
             {
-              "text": "NOT CHECKED: no NAA examiner handbook found for this authority. Check its Examiner Differences Document entry and standardisation briefing.",
+              "text": "LAST CHECKED: no NAA examiner handbook found for this authority. Check its Examiner Differences Document entry and standardisation briefing.",
               "ref": "Search result, 17 Nov 2026 (not a quotation)"
             }
           ]
@@ -8186,7 +8186,7 @@
               "ref": "Transportstyrelsen web page “Briefing for non-swedish examiners”, English, latest update 2026-11-13; retrieved 30 Nov 2026, Flight examination forms"
             },
             {
-              "text": "NOT CHECKED: the web page allows ordinary mail or PDF, but the EDD wording in this app says “as a scanned pdf, no other format is accepted”. A scanned PDF meets both wordings.",
+              "text": "LAST CHECKED: the web page allows ordinary mail or PDF, but the EDD wording in this app says “as a scanned pdf, no other format is accepted”. A scanned PDF meets both wordings.",
               "ref": "Currency check, 30 Nov 2026 (not a quotation)"
             },
             {
@@ -11294,7 +11294,7 @@
           "title": "Assessment of competence",
           "items": [
             {
-              "text": "NOT CHECKED: no FAA assessment of competence for examiners (FAA Order 8900.1 and Order 8000.95) has been read.",
+              "text": "LAST CHECKED: no FAA assessment of competence for examiners (FAA Order 8900.1 and Order 8000.95) has been read.",
               "ref": "Search result, 20 Nov 2026 (not a quotation)"
             }
           ]

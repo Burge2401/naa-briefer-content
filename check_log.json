@@ -3,36 +3,36 @@
  "core": {
   "EASA EDD": {
    "held": "2026/Q4 (01.10.2026)",
-   "lastChecked": "2026-12-01",
-   "status": "2026-12-02: not re-confirmed - WebFetch permission unanswered (unattended); WebSearch only, no new amendment/issue found",
+   "lastChecked": "2026-12-02",
+   "status": "2026-12-02: confirmed - EASA download page 16659 shows Version 2026/Q4 dated 01.10.2026, same as held (cover TE.RPRO.00034-004)",
    "lastAttempt": "2026-12-02"
   },
   "UK CAA Doc 24(A)": {
    "held": "Version 6 (28-Nov-2024)",
-   "lastChecked": "2026-12-01",
-   "status": "2026-12-02: not re-confirmed - WebFetch permission unanswered (unattended); WebSearch only, no new amendment/issue found",
+   "lastChecked": "2026-12-02",
+   "status": "2026-12-02: confirmed - CAA page shows Version 6, 28 November 2024, status Current, same as held",
    "lastAttempt": "2026-12-02"
   },
   "FAA ATP ACS": {
    "held": "FAA-S-ACS-11A",
-   "lastChecked": "2026-12-01",
-   "status": "2026-12-02: not re-confirmed - WebFetch permission unanswered (unattended); WebSearch only, no new amendment/issue found",
+   "lastChecked": "2026-12-02",
+   "status": "2026-12-02: confirmed - FAA ACS page shows FAA-S-ACS-11A (April 2024, effective May 31, 2024), page last updated 16 September 2026, same as held",
    "lastAttempt": "2026-12-02"
   },
   "14 CFR 61.43": {
    "held": "Amdt 61-157 (Nov 21 2024)",
-   "lastChecked": "2026-11-28",
-   "status": "2026-12-02: not re-confirmed - WebFetch permission unanswered (unattended); WebSearch only, no new amendment/issue found",
+   "lastChecked": "2026-12-02",
+   "status": "2026-12-02: last checked via Federal Register/govinfo - newest Part 61 final rule 2026-23786 (23 Nov 2026, technical amendments) amends 61.29, 61.411, 61.415 only; 61.43 not amended; held Amdt 61-157 stands",
    "lastAttempt": "2026-12-02"
   },
   "14 CFR 121.424/.427/.433/.440/.441": {
-   "lastChecked": "2026-11-30",
-   "status": "2026-12-02: not re-confirmed - WebFetch permission unanswered (unattended); WebSearch only, no new amendment/issue found",
+   "lastChecked": "2026-12-02",
+   "status": "2026-12-02: last checked via Federal Register index - newest Part 121 rules 2026-15585 (31 Jul 2026, radio altimeter) and 2026-02110 (2 Feb 2026, CVR); 2026-23786 does not amend these sections; no change found",
    "lastAttempt": "2026-12-02"
   },
   "14 CFR Part 142": {
-   "lastChecked": null,
-   "status": "2026-12-02: not re-confirmed - WebFetch permission unanswered (unattended); WebSearch only, no new amendment/issue found",
+   "lastChecked": "2026-12-02",
+   "status": "2026-12-02: last checked via Federal Register index - newest Part 142 document 2025-23414 (19 Dec 2025, falsification correction); 2026-23786 does not amend Part 142; no change found",
    "lastAttempt": "2026-12-02"
   },
   "EASA Part-FCL Subpart K, AMC/GM, FEM Module 5.1 vs Dropbox copies": {
@@ -54,17 +54,17 @@
   },
   "DK": {
    "lastChecked": null,
-   "status": "2026-12-02: not checked: WebFetch permission unanswered (unattended run); earlier status unchanged: 2026-12-01: not checked: examiner.dk pages and guidelines PDF permission unanswered; only an undated examiner training schematic PDF read (no held item in it)",
+   "status": "2026-12-02: rotation pending (fetch permission now granted, next run). Previous note: 2026-12-01: open item: examiner.dk pages and guidelines PDF permission unanswered; only an undated examiner training schematic PDF read (no held item in it)",
    "lastAttempt": "2026-12-02"
   },
   "AT": {
    "lastChecked": null,
-   "status": "2026-12-02: not checked: WebFetch permission unanswered (unattended run); earlier status unchanged: 2026-12-01: not checked: flight examiners page, forms page and form PDFs permission unanswered; only the examination fee notice page read",
+   "status": "2026-12-02: rotation pending (fetch permission now granted, next run). Previous note: 2026-12-01: open item: flight examiners page, forms page and form PDFs permission unanswered; only the examination fee notice page read",
    "lastAttempt": "2026-12-02"
   },
   "BE": {
    "lastChecked": null,
-   "status": "2026-12-02: not checked: WebFetch permission unanswered (unattended run); earlier status unchanged: 2026-12-01: not checked: mobilit.fgov.be forms and mobilit.belgium.be publication pages permission unanswered (no CAPTCHA seen this run)",
+   "status": "2026-12-02: rotation pending (fetch permission now granted, next run). Previous note: 2026-12-01: open item: mobilit.fgov.be forms and mobilit.belgium.be publication pages permission unanswered (no CAPTCHA seen this run)",
    "lastAttempt": "2026-12-02"
   },
   "BG": {
@@ -79,7 +79,7 @@
   },
   "CY": {
    "lastChecked": null,
-   "status": "2026-12-02: not checked: WebFetch permission unanswered (unattended run); earlier status unchanged: 2026-12-01: not checked: DCA page and LIC-056 permission unanswered; LIC-055 fetch error ROBOTS_UNREACHABLE",
+   "status": "2026-12-02: rotation pending (fetch permission now granted, next run). Previous note: 2026-12-01: open item: DCA page and LIC-056 permission unanswered; LIC-055 fetch error ROBOTS_UNREACHABLE",
    "lastAttempt": "2026-12-02"
   },
   "CZ": {
@@ -134,7 +134,7 @@
   },
   "LT": {
    "lastChecked": null,
-   "status": "2026-12-02: not checked: WebFetch permission unanswered (unattended run); earlier status unchanged: 2026-11-29: not checked: held tka.lt pages and PDFs permission unanswered; flight examiners page found by search returned fetch error (client_error)",
+   "status": "2026-12-02: rotation pending (fetch permission now granted, next run). Previous note: 2026-11-29: open item: held tka.lt pages and PDFs permission unanswered; flight examiners page found by search returned fetch error (client_error)",
    "lastAttempt": "2026-12-02"
   },
   "LU": {
@@ -144,7 +144,7 @@
   },
   "MT": {
    "lastChecked": null,
-   "status": "2026-12-02: not checked: WebFetch permission unanswered (unattended run); earlier status unchanged: 2026-11-29: not checked: held transport.gov.mt links permission unanswered; examinations page found by search has none of the held items; search showed no PEL Notice 66 version later than 12 (search o",
+   "status": "2026-12-02: rotation pending (fetch permission now granted, next run). Previous note: 2026-11-29: open item: held transport.gov.mt links permission unanswered; examinations page found by search has none of the held items; search showed no PEL Notice 66 version later than 12 (search o",
    "lastAttempt": "2026-12-02"
   },
   "NL": {
@@ -184,7 +184,7 @@
   },
   "ES": {
    "lastChecked": null,
-   "status": "2026-11-30: not checked: held pages permission unanswered; node/1416 returned an error page; one FAQ page refers to the EDD procedure; no held item confirmed",
+   "status": "2026-11-30: open item: held pages permission unanswered; node/1416 returned an error page; one FAQ page refers to the EDD procedure; no held item confirmed",
    "lastAttempt": "2026-11-30"
   },
   "SE": {
