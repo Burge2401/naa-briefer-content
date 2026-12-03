@@ -22,7 +22,7 @@ select{font:inherit;padding:6px 10px;border-radius:8px;border:1px solid var(--li
 .qtag{font:500 .72rem var(--f-mono);border:1px solid var(--cyan);color:var(--cyan);border-radius:6px;padding:2px 8px}
 .qwhy{border-left:4px solid var(--ok);background:var(--chip);padding:10px 12px;border-radius:0 8px 8px 0}
 .qbar{height:6px;background:var(--chip);border-radius:3px;overflow:hidden}.qbar>i{display:block;height:100%;background:var(--cyan)}
-.note{background:var(--warnbg);border:1px solid var(--warn);border-radius:8px;padding:10px 12px;font-size:.92rem}
+.qnav{position:sticky;bottom:0;background:var(--panel);border-top:1px solid var(--line);padding:10px 0;margin:0 -4px;display:flex;gap:10px;align-items:center;justify-content:space-between;z-index:2}.btn:disabled{opacity:.45;cursor:default}.btn.ghost{background:transparent;color:var(--magenta);border:1px solid var(--magenta)}.note{background:var(--warnbg);border:1px solid var(--warn);border-radius:8px;padding:10px 12px;font-size:.92rem}
 </style></head><body><div class="wrap">
 <div><h1>Instructor Quiz</h1><p class="sub">TRI, SFI, TRE and SFE: validity, revalidation, renewal, medicals, assessments of competence and aircraft performance.</p></div>
 <div class="note">219 multiple-choice questions. Pick a part, or take them all. The reasoning and the rule reference appear straight after each answer. Rules change: check the current EASA Part-FCL and UK CAA text before relying on any answer.</div>
@@ -32,11 +32,18 @@ let QUIZ={"parts": ["Part 1. The basics", "Part 2. Revalidation", "Part 3. Renew
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const quizEl=document.getElementById("quiz");
 let qs={part:-1,i:0,score:0,done:false,picked:null,list:[],rnd:false};
-function qStart(part){qs.part=part;qs.list=QUIZ.questions.filter(q=>part<0||q.part===part);if(qs.rnd)qs.list=qs.list.slice().sort(()=>Math.random()-.5);qs.i=0;qs.score=0;qs.done=false;qs.picked=null;qDraw()}
+const BK="instructorQuizBookmark:";
+function bmGet(part){try{return JSON.parse(localStorage.getItem(BK+part)||"null")}catch(e){return null}}
+function bmSet(part,v){try{if(v)localStorage.setItem(BK+part,JSON.stringify(v));else localStorage.removeItem(BK+part)}catch(e){}}
+function qStart(part,fresh){qs.part=part;qs.list=QUIZ.questions.filter(q=>part<0||q.part===part);qs.i=0;qs.score=0;qs.done=false;qs.picked=null;
+ if(qs.rnd)qs.list=qs.list.slice().sort(()=>Math.random()-.5);
+ else if(fresh)bmSet(part,null);
+ else{const b=bmGet(part);if(b){const k=qs.list.findIndex(q=>q.n===b.n);if(k>=0){qs.i=k;qs.picked=(typeof b.pick==="number")?b.pick:null;qs.score=b.score||0}}}
+ qDraw()}
 function qDraw(){
  const head=`<header><h2>Quiz</h2><span class="badge">Study aid</span></header>
  <div class="src">${QUIZ.questions.length} questions. Answers show straight away.</div>
- <div class="row"><label for="qpart">Part</label><select id="qpart"><option value="-1">All parts</option>${QUIZ.parts.map((p,i)=>`<option value="${i}"${qs.part===i?" selected":""}>${esc(p)}</option>`).join("")}</select><label><input type="checkbox" id="qrnd"${qs.rnd?" checked":""}> Random order</label></div>`;
+ <div class="row"><label for="qpart">Part</label><select id="qpart"><option value="-1">All parts</option>${QUIZ.parts.map((p,i)=>`<option value="${i}"${qs.part===i?" selected":""}>${esc(p)}</option>`).join("")}</select><label><input type="checkbox" id="qrnd"${qs.rnd?" checked":""}> Random order</label><button class="btn ghost" id="qrestart" type="button">Start from the beginning</button></div>`;
  let body;
  if(qs.done){body=`<div class="at"><strong>Score ${qs.score} of ${qs.list.length}</strong></div><div><button class="btn" id="qagain" type="button">Try again</button></div>`}
  else{const q=qs.list[qs.i],ans=qs.picked!==null;
@@ -44,13 +51,15 @@ function qDraw(){
  <div class="src">Question ${qs.i+1} of ${qs.list.length} · score ${qs.score}</div><div><span class="qtag">${esc(q.tag)}</span></div>
  <div class="q" style="font-size:1.1rem">${q.n}. ${esc(q.q)}</div>
  <div>${q.o.map((o,j)=>`<button type="button" class="qopt${ans?(j===q.a?" good":(j===qs.picked?" bad":"")):""}" data-o="${j}"${ans?" disabled":""}><span class="l">${"ABCD"[j]}</span>${esc(o)}</button>`).join("")}</div>
- ${ans?`<div class="qwhy"><b>${qs.picked===q.a?"Correct.":"Not quite. The answer is "+"ABCD"[q.a]+"."}</b> ${esc(q.why)}<div class="src">${esc(q.ref)}</div></div><div><button class="btn" id="qnext" type="button">${qs.i+1<qs.list.length?"Next":"See score"}</button></div>`:""}`}
+ ${ans?`<div class="qwhy"><b>${qs.picked===q.a?"Correct.":"Not quite. The answer is "+"ABCD"[q.a]+"."}</b> ${esc(q.why)}<div class="src">${esc(q.ref)}</div></div>`:""}
+ <div class="qnav"><span class="src">${ans?"":"Choose an answer"}</span><button class="btn" id="qnext" type="button"${ans?"":" disabled"}>${qs.i+1<qs.list.length?"Next":"See score"}</button></div>`}
  quizEl.innerHTML=head+body;
  document.getElementById("qpart").onchange=e=>qStart(+e.target.value);
- document.getElementById("qrnd").onchange=e=>{qs.rnd=e.target.checked;qStart(qs.part)};
- quizEl.querySelectorAll("[data-o]").forEach(b=>b.onclick=()=>{qs.picked=+b.dataset.o;if(qs.picked===qs.list[qs.i].a)qs.score++;qDraw()});
- const nx=document.getElementById("qnext");if(nx)nx.onclick=()=>{if(qs.i+1<qs.list.length){qs.i++;qs.picked=null}else qs.done=true;qDraw();quizEl.scrollIntoView({block:"start"})};
- const ag=document.getElementById("qagain");if(ag)ag.onclick=()=>qStart(qs.part);
+ document.getElementById("qrestart").onchange=null;document.getElementById("qrestart").onclick=()=>qStart(qs.part,true);
+ document.getElementById("qrnd").onchange=e=>{qs.rnd=e.target.checked;qStart(qs.part,qs.rnd)};
+ quizEl.querySelectorAll("[data-o]").forEach(b=>b.onclick=()=>{qs.picked=+b.dataset.o;const cq=qs.list[qs.i];if(qs.picked===cq.a)qs.score++;if(!qs.rnd)bmSet(qs.part,qs.i+1<qs.list.length?{n:cq.n,pick:qs.picked,score:qs.score}:null);qDraw();const w=quizEl.querySelector(".qwhy");if(w)w.scrollIntoView({block:"nearest"})});
+ const nx=document.getElementById("qnext");if(nx&&!nx.disabled)nx.onclick=()=>{if(qs.i+1<qs.list.length){qs.i++;qs.picked=null}else qs.done=true;qDraw();quizEl.scrollIntoView({block:"start"})};
+ const ag=document.getElementById("qagain");if(ag)ag.onclick=()=>qStart(qs.part,true);
 }
 qStart(-1);
 fetch("https://raw.githubusercontent.com/Burge2401/naa-briefer-content/main/content.json",{cache:"no-cache"}).then(r=>r.ok?r.json():null).then(d=>{
