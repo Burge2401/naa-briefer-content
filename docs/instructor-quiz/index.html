@@ -35,10 +35,10 @@ let touched=false;let qs={part:-1,i:0,score:0,done:false,picked:null,list:[],rnd
 const BK="instructorQuizBookmark:";
 function bmGet(part){try{return JSON.parse(localStorage.getItem(BK+part)||"null")}catch(e){return null}}
 function bmSet(part,v){try{if(v)localStorage.setItem(BK+part,JSON.stringify(v));else localStorage.removeItem(BK+part)}catch(e){}}
-function qStart(part,fresh){qs.part=part;qs.list=QUIZ.questions.filter(q=>part<0||q.part===part);qs.i=0;qs.score=0;qs.done=false;qs.picked=null;
+function qStart(part,fresh){qs.part=part;qs.list=QUIZ.questions.filter(q=>part<0||q.part===part);qs.i=0;qs.score=0;qs.done=false;qs.picked=null;qs.hist={};
  if(qs.rnd)qs.list=qs.list.slice().sort(()=>Math.random()-.5);
  else if(fresh)bmSet(part,null);
- else{const b=bmGet(part);if(b){const k=qs.list.findIndex(q=>q.n===b.n);if(k>=0){qs.i=k;qs.picked=(typeof b.pick==="number")?b.pick:null;qs.score=b.score||0}}}
+ else{const b=bmGet(part);if(b){const k=qs.list.findIndex(q=>q.n===b.n);if(k>=0){qs.i=k;qs.picked=(typeof b.pick==="number")?b.pick:null;qs.score=b.score||0;qs.hist=b.h||{};if(qs.picked!==null)qs.hist[k]=qs.picked}}}
  qDraw()}
 function qDraw(){
  const head=`<header><h2>Quiz</h2><span class="badge">Study aid</span></header>
@@ -52,13 +52,14 @@ function qDraw(){
  <div class="q" style="font-size:1.1rem">${q.n}. ${esc(q.q)}</div>
  <div>${q.o.map((o,j)=>`<button type="button" class="qopt${ans?(j===q.a?" good":(j===qs.picked?" bad":"")):""}" data-o="${j}"${ans?" disabled":""}><span class="l">${"ABCD"[j]}</span>${esc(o)}</button>`).join("")}</div>
  ${ans?`<div class="qwhy"><b>${qs.picked===q.a?"Correct.":"Not quite. The answer is "+"ABCD"[q.a]+"."}</b> ${esc(q.why)}<div class="src">${esc(q.ref)}</div></div>`:""}
- <div class="qnav"><span class="src">${ans?"":"Choose an answer"}</span><button class="btn" id="qnext" type="button"${ans?"":" disabled"}>${qs.i+1<qs.list.length?"Next":"See score"}</button></div>`}
+ <div class="qnav"><button class="btn ghost" id="qback" type="button"${qs.i>0?"":" disabled"}>Back</button><span class="src">${ans?"":"Choose an answer"}</span><button class="btn" id="qnext" type="button"${ans?"":" disabled"}>${qs.i+1<qs.list.length?"Next":"See score"}</button></div>`}
  quizEl.innerHTML=head+body;
  document.getElementById("qpart").onchange=e=>qStart(+e.target.value);
  document.getElementById("qrestart").onchange=null;document.getElementById("qrestart").onclick=()=>qStart(qs.part,true);
  document.getElementById("qrnd").onchange=e=>{qs.rnd=e.target.checked;qStart(qs.part,qs.rnd)};
- quizEl.querySelectorAll("[data-o]").forEach(b=>b.onclick=()=>{touched=true;qs.picked=+b.dataset.o;const cq=qs.list[qs.i];if(qs.picked===cq.a)qs.score++;if(!qs.rnd)bmSet(qs.part,qs.i+1<qs.list.length?{n:cq.n,pick:qs.picked,score:qs.score}:null);qDraw();const w=quizEl.querySelector(".qwhy");if(w)w.scrollIntoView({block:"nearest"})});
- const nx=document.getElementById("qnext");if(nx&&!nx.disabled)nx.onclick=()=>{if(qs.i+1<qs.list.length){qs.i++;qs.picked=null}else qs.done=true;qDraw();quizEl.scrollIntoView({block:"start"})};
+ quizEl.querySelectorAll("[data-o]").forEach(b=>b.onclick=()=>{touched=true;qs.picked=+b.dataset.o;qs.hist[qs.i]=qs.picked;const cq=qs.list[qs.i];if(qs.picked===cq.a)qs.score++;if(!qs.rnd)bmSet(qs.part,qs.i+1<qs.list.length?{n:cq.n,pick:qs.picked,score:qs.score,h:qs.hist}:null);qDraw();const w=quizEl.querySelector(".qwhy");if(w)w.scrollIntoView({block:"nearest"})});
+ const nx=document.getElementById("qnext");if(nx&&!nx.disabled)nx.onclick=()=>{if(qs.i+1<qs.list.length){qs.i++;qs.picked=qs.hist[qs.i]!==undefined?qs.hist[qs.i]:null}else qs.done=true;qDraw();quizEl.scrollIntoView({block:"start"})};
+ const bk=document.getElementById("qback");if(bk&&!bk.disabled)bk.onclick=()=>{qs.i--;qs.picked=qs.hist[qs.i]!==undefined?qs.hist[qs.i]:null;qDraw();quizEl.scrollIntoView({block:"start"})};
  const ag=document.getElementById("qagain");if(ag)ag.onclick=()=>qStart(qs.part,true);
 }
 qStart(-1);
