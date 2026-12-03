@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "2026-12-02b",
+  "contentVersion": "2026-12-03a",
   "checkedDate": "2026-12-02",
   "eddIssue": "2026/Q4",
   "atEasa": "**No autothrottle rule.** The raw-data ILS is “manually, without flight director” only; brief your policy and note it on the form. Manual flight (3.1): no autopilot, no autothrust. EASA FEM Module 5.1 (V2021.1) gives no autothrust rule for items 3.8.3.1, 3.8.3.4 or 4.4, and does not say what to do if autothrust engages in a go-around.",
@@ -18252,7 +18252,7 @@
         "n": 11,
         "tag": "UK and EASA",
         "part": 1,
-        "q": "What does a TRI(A) need to revalidate?",
+        "q": "What does a TRI(A) need to revalidate? The TRI(A) revalidation items are: (1) a course session (simulator or air exercise, as part of a complete type rating or recurrent course); (2) TRI refresher training; (3) an assessment of competence (AoC).",
         "o": [
           "Any 2 of 3 items, in the 12 months before expiry",
           "All 3 items, at any time in the 3 years",
@@ -18294,7 +18294,7 @@
         "n": 14,
         "tag": "UK and EASA",
         "part": 1,
-        "q": "Your last TRI revalidation used a course session and refresher training. What must this one include?",
+        "q": "Your last TRI revalidation used a course session and refresher training. What must this one include? The TRI(A) revalidation items are: (1) a course session (simulator or air exercise, as part of a complete type rating or recurrent course); (2) TRI refresher training; (3) an assessment of competence (AoC).",
         "o": [
           "The same two items again",
           "30 route sectors",
@@ -18308,7 +18308,7 @@
         "n": 15,
         "tag": "UK and EASA",
         "part": 1,
-        "q": "SFI: 40 FSTD hours, 20 of them in the last year, plus refresher training. FFS proficiency check done. AoC not done. Revalidate?",
+        "q": "SFI: 40 FSTD hours, 20 of them in the last year, plus refresher training. FFS proficiency check done. AoC not done. Revalidate? The SFI revalidation items are: (1) hours as instructor or examiner in FSTDs, 50 in total with at least 15 of them in the 12 months before expiry; (2) refresher training; (3) an assessment of competence (AoC).",
         "o": [
           "No, the hours item needs 50, so only 1 of 3 is met",
           "Yes, refresher training and recent hours are enough",
@@ -18322,7 +18322,7 @@
         "n": 16,
         "tag": "UK and EASA",
         "part": 1,
-        "q": "SFI: 60 FSTD hours, only 10 in the 12 months before expiry. Is the hours item met?",
+        "q": "SFI: 60 FSTD hours, only 10 in the 12 months before expiry. Is the hours item met? The SFI revalidation items are: (1) hours as instructor or examiner in FSTDs, 50 in total with at least 15 of them in the 12 months before expiry; (2) refresher training; (3) an assessment of competence (AoC).",
         "o": [
           "No, 15 of the hours must be in the last 12 months",
           "Yes, because the total exceeds 50",
@@ -18350,7 +18350,7 @@
         "n": 18,
         "tag": "UK and EASA",
         "part": 1,
-        "q": "An SFI has 80 hours (25 recent) and refresher training, but no FFS proficiency check for the type. Revalidate?",
+        "q": "An SFI has 80 hours (25 recent) and refresher training, but no FFS proficiency check for the type. Revalidate? The SFI revalidation items are: (1) hours as instructor or examiner in FSTDs, 50 in total with at least 15 of them in the 12 months before expiry; (2) refresher training; (3) an assessment of competence (AoC).",
         "o": [
           "No, the proficiency check is an additional requirement",
           "Yes, 2 of 3 are met",
@@ -18730,7 +18730,7 @@
         "n": 45,
         "tag": "UK and EASA",
         "part": 3,
-        "q": "SFI and SFE both expire on 31 August. All SFE items are done. For the SFI you have the SFI refresher, the FFS proficiency check and 30 FSTD hours, but no AoC. Where do you stand?",
+        "q": "SFI and SFE both expire on 31 August. All SFE items are done. For the SFI you have the SFI refresher, the FFS proficiency check and 30 FSTD hours, but no AoC. Where do you stand? The SFI revalidation items are: (1) hours as instructor or examiner in FSTDs, 50 in total with at least 15 of them in the 12 months before expiry; (2) refresher training; (3) an assessment of competence (AoC).",
         "o": [
           "Both can be revalidated, because the examining events also cover the SFI",
           "The SFI is not yet met, and without a valid SFI you cannot examine on the SFE",
@@ -19011,7 +19011,7 @@
         "n": 65,
         "tag": "UK and EASA",
         "part": 5,
-        "q": "You have not instructed at all in the last 12 months. Can a TRI(A) still be revalidated, medical questions aside?",
+        "q": "You have not instructed at all in the last 12 months. Can a TRI(A) still be revalidated, medical questions aside? The TRI(A) revalidation items are: (1) a course session (simulator or air exercise, as part of a complete type rating or recurrent course); (2) TRI refresher training; (3) an assessment of competence (AoC).",
         "o": [
           "No: an instructional session is compulsory",
           "Yes: refresher training and an AoC are two of the three",
@@ -19025,7 +19025,7 @@
         "n": 66,
         "tag": "UK and EASA",
         "part": 5,
-        "q": "You have no FSTD hours as SFI. You have the refresher, the AoC and the FFS proficiency check. Can the SFI be revalidated?",
+        "q": "You have no FSTD hours as SFI. You have the refresher, the AoC and the FFS proficiency check. Can the SFI be revalidated? The SFI revalidation items are: (1) hours as instructor or examiner in FSTDs, 50 in total with at least 15 of them in the 12 months before expiry; (2) refresher training; (3) an assessment of competence (AoC).",
         "o": [
           "No: 50 hours are always required",
           "No: 15 recent hours are always required",
@@ -20202,7 +20202,7 @@
         "n": 145,
         "tag": "UK and EASA",
         "part": 11,
-        "q": "A TRI(A) certificate expires on 15 September 2027. The holder did a 3-hour simulator session on 1 September 2026 and refresher training on 2 October 2026, and has taken no assessment of competence. Is revalidation met?",
+        "q": "A TRI(A) certificate expires on 15 September 2027. The holder did a 3-hour simulator session on 1 September 2026 and refresher training on 2 October 2026, and has taken no assessment of competence. Is revalidation met? The TRI(A) revalidation items are: (1) a course session (simulator or air exercise, as part of a complete type rating or recurrent course); (2) TRI refresher training; (3) an assessment of competence (AoC).",
         "o": [
           "No: the assessment of competence is mandatory every time",
           "Yes: items from any time in the 3 years count",
