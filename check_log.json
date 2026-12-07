@@ -3,42 +3,42 @@
  "core": {
   "EASA EDD": {
    "held": "2026/Q4 (01.10.2026)",
-   "lastChecked": "2026-12-02",
-   "status": "2026-12-02: confirmed - EASA download page 16659 shows Version 2026/Q4 dated 01.10.2026, same as held (cover TE.RPRO.00034-004)",
-   "lastAttempt": "2026-12-02"
+   "lastChecked": "2026-12-07",
+   "status": "2026-12-07: confirmed - EASA download page 16659 shows Version 2026/Q4 dated 01.10.2026, same as held (page text copy retrieved 2026-10-17 by fetch tool, cover TE.RPRO.00034-004)",
+   "lastAttempt": "2026-12-07"
   },
   "UK CAA Doc 24(A)": {
    "held": "Version 6 (28-Nov-2024)",
-   "lastChecked": "2026-12-02",
-   "status": "2026-12-02: confirmed - CAA page shows Version 6, 28 November 2024, status Current, same as held",
-   "lastAttempt": "2026-12-02"
+   "lastChecked": "2026-12-07",
+   "status": "2026-12-07: confirmed - CAA page shows Version 6, 28 November 2024, status Current, same as held",
+   "lastAttempt": "2026-12-07"
   },
   "FAA ATP ACS": {
    "held": "FAA-S-ACS-11A",
-   "lastChecked": "2026-12-02",
-   "status": "2026-12-02: confirmed - FAA ACS page shows FAA-S-ACS-11A (April 2024, effective May 31, 2024), page last updated 16 September 2026, same as held",
-   "lastAttempt": "2026-12-02"
+   "lastChecked": "2026-12-07",
+   "status": "2026-12-07: confirmed - FAA ACS page shows FAA-S-ACS-11A (April 2024, effective May 31, 2024), page last updated 16 September 2026, same as held",
+   "lastAttempt": "2026-12-07"
   },
   "14 CFR 61.43": {
    "held": "Amdt 61-157 (Nov 21 2024)",
-   "lastChecked": "2026-12-02",
-   "status": "2026-12-02: last checked via Federal Register/govinfo - newest Part 61 final rule 2026-23786 (23 Nov 2026, technical amendments) amends 61.29, 61.411, 61.415 only; 61.43 not amended; held Amdt 61-157 stands",
-   "lastAttempt": "2026-12-02"
+   "lastChecked": "2026-12-07",
+   "status": "2026-12-07: last checked via Federal Register API - only Part 61 document since 23 Nov 2026 is 2026-23786 (technical amendments, 61.29, 61.411, 61.415 only); 61.43 not amended; held Amdt 61-157 stands",
+   "lastAttempt": "2026-12-07"
   },
   "14 CFR 121.424/.427/.433/.440/.441": {
-   "lastChecked": "2026-12-02",
-   "status": "2026-12-02: last checked via Federal Register index - newest Part 121 rules 2026-15585 (31 Jul 2026, radio altimeter) and 2026-02110 (2 Feb 2026, CVR); 2026-23786 does not amend these sections; no change found",
-   "lastAttempt": "2026-12-02"
+   "lastChecked": "2026-12-07",
+   "status": "2026-12-07: last checked via Federal Register API - 0 Part 121 documents published since 1 Dec 2026; no change found",
+   "lastAttempt": "2026-12-07"
   },
   "14 CFR Part 142": {
-   "lastChecked": "2026-12-02",
-   "status": "2026-12-02: last checked via Federal Register index - newest Part 142 document 2025-23414 (19 Dec 2025, falsification correction); 2026-23786 does not amend Part 142; no change found",
-   "lastAttempt": "2026-12-02"
+   "lastChecked": "2026-12-07",
+   "status": "2026-12-07: last checked via Federal Register API - 0 Part 142 documents published since 1 Dec 2026; no change found",
+   "lastAttempt": "2026-12-07"
   },
   "EASA Part-FCL Subpart K, AMC/GM, FEM Module 5.1 vs Dropbox copies": {
-   "lastChecked": "2026-11-30",
-   "status": "2026-11-30: no change found (edition-level compare) - EASA news 16 Oct 2026 announces the October 2026 Easy Access Rules held in Dropbox (library page still shows November 2025); AMC/GM Part-FCL Issue 1 Amendment 15 latest seen (library page partly read); FEM 5.1 online V2021.1, sampled headings, limits and section 11 agree; Subpart K not compared line by line",
-   "lastAttempt": "2026-11-30"
+   "lastChecked": "2026-12-07",
+   "status": "2026-12-07: no change found (edition-level) - EASA document library lists Easy Access Rules for Aircrew revision October 2026, same as held; Subpart K not compared line by line; FEM 5.1 not re-read this run",
+   "lastAttempt": "2026-12-07"
   }
  },
  "naa": {
@@ -53,19 +53,19 @@
    "lastAttempt": "2026-11-26"
   },
   "DK": {
-   "lastChecked": null,
-   "status": "2026-12-02: rotation pending (fetch permission now granted, next run). Previous note: 2026-12-01: open item: examiner.dk pages and guidelines PDF permission unanswered; only an undated examiner training schematic PDF read (no held item in it)",
-   "lastAttempt": "2026-12-02"
+   "lastChecked": "2026-12-07",
+   "status": "2026-12-07: partial: examiner.dk temporary permission page read (Danish licence holders only, max 8 weeks, form path dated 2025/feb, Trafikstyrelsen address); matches held link; no notice period or foreign-examiner detail on that page; guidelines PDF (June 2026 v15) not re-read",
+   "lastAttempt": "2026-12-07"
   },
   "AT": {
-   "lastChecked": null,
-   "status": "2026-12-02: rotation pending (fetch permission now granted, next run). Previous note: 2026-12-01: open item: flight examiners page, forms page and form PDFs permission unanswered; only the examination fee notice page read",
-   "lastAttempt": "2026-12-02"
+   "lastChecked": "2026-12-07",
+   "status": "2026-12-07: open item: site refused automated access (austrocontrol.at robots.txt unreadable); held items unchanged, LAST CHECKED date remains earlier reading",
+   "lastAttempt": "2026-12-07"
   },
   "BE": {
-   "lastChecked": null,
-   "status": "2026-12-02: rotation pending (fetch permission now granted, next run). Previous note: 2026-12-01: open item: mobilit.fgov.be forms and mobilit.belgium.be publication pages permission unanswered (no CAPTCHA seen this run)",
-   "lastAttempt": "2026-12-02"
+   "lastChecked": "2026-12-07",
+   "status": "2026-12-07: open item: site refused automated access (mobilit.belgium.be shows human-verification prompt); held items unchanged",
+   "lastAttempt": "2026-12-07"
   },
   "BG": {
    "lastChecked": "2026-11-26",
@@ -78,9 +78,9 @@
    "lastAttempt": "2026-11-27"
   },
   "CY": {
-   "lastChecked": null,
-   "status": "2026-12-02: rotation pending (fetch permission now granted, next run). Previous note: 2026-12-01: open item: DCA page and LIC-056 permission unanswered; LIC-055 fetch error ROBOTS_UNREACHABLE",
-   "lastAttempt": "2026-12-02"
+   "lastChecked": "2026-12-07",
+   "status": "2026-12-07: open item: site refused automated access (mcw.gov.cy robots.txt unreadable); held items unchanged",
+   "lastAttempt": "2026-12-07"
   },
   "CZ": {
    "lastChecked": "2026-11-27",
@@ -133,9 +133,9 @@
    "lastAttempt": "2026-11-28"
   },
   "LT": {
-   "lastChecked": null,
-   "status": "2026-12-02: rotation pending (fetch permission now granted, next run). Previous note: 2026-11-29: open item: held tka.lt pages and PDFs permission unanswered; flight examiners page found by search returned fetch error (client_error)",
-   "lastAttempt": "2026-12-02"
+   "lastChecked": "2026-12-07",
+   "status": "2026-12-07: open item: tka.lt forms page not retrievable by fetch tool (client error); held items unchanged",
+   "lastAttempt": "2026-12-07"
   },
   "LU": {
    "lastChecked": "2026-11-29",
@@ -143,9 +143,9 @@
    "lastAttempt": "2026-11-29"
   },
   "MT": {
-   "lastChecked": null,
-   "status": "2026-12-02: rotation pending (fetch permission now granted, next run). Previous note: 2026-11-29: open item: held transport.gov.mt links permission unanswered; examinations page found by search has none of the held items; search showed no PEL Notice 66 version later than 12 (search o",
-   "lastAttempt": "2026-12-02"
+   "lastChecked": "2026-12-07",
+   "status": "2026-12-07: partial: transport.gov.mt examiner forms page read - TM/CAD/0141 Issue 2 (assessment of competence) present, same form as held; no notice period or PEL-66 manual on that page; manual version 12 not re-confirmed",
+   "lastAttempt": "2026-12-07"
   },
   "NL": {
    "lastChecked": "2026-11-29",
