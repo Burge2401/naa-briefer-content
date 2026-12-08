@@ -3,37 +3,37 @@
  "core": {
   "EASA EDD": {
    "held": "2026/Q4 (01.10.2026)",
-   "lastChecked": "2026-12-07",
-   "status": "2026-12-07: confirmed - EASA download page 16659 shows Version 2026/Q4 dated 01.10.2026, same as held (page text copy retrieved 2026-10-17 by fetch tool, cover TE.RPRO.00034-004)",
-   "lastAttempt": "2026-12-07"
+   "lastChecked": "2026-12-08",
+   "status": "2026-12-08: confirmed - EASA download page 16659 shows Version 2026/Q4 dated 01.10.2026, same as held (page text copy retrieved 2026-10-17 by fetch tool)",
+   "lastAttempt": "2026-12-08"
   },
   "UK CAA Doc 24(A)": {
    "held": "Version 6 (28-Nov-2024)",
-   "lastChecked": "2026-12-07",
-   "status": "2026-12-07: confirmed - CAA page shows Version 6, 28 November 2024, status Current, same as held",
-   "lastAttempt": "2026-12-07"
+   "lastChecked": "2026-12-08",
+   "status": "2026-12-08: confirmed - CAA page shows Version 6, 28-Nov-2024, status Current, same as held (page copy retrieved 2026-12-07)",
+   "lastAttempt": "2026-12-08"
   },
   "FAA ATP ACS": {
    "held": "FAA-S-ACS-11A",
-   "lastChecked": "2026-12-07",
-   "status": "2026-12-07: confirmed - FAA ACS page shows FAA-S-ACS-11A (April 2024, effective May 31, 2024), page last updated 16 September 2026, same as held",
-   "lastAttempt": "2026-12-07"
+   "lastChecked": "2026-12-08",
+   "status": "2026-12-08: confirmed - FAA ACS page shows FAA-S-ACS-11A (April 2024, effective May 31, 2024), page last updated 16 September 2026, same as held",
+   "lastAttempt": "2026-12-08"
   },
   "14 CFR 61.43": {
    "held": "Amdt 61-157 (Nov 21 2024)",
-   "lastChecked": "2026-12-07",
-   "status": "2026-12-07: last checked via Federal Register API - only Part 61 document since 23 Nov 2026 is 2026-23786 (technical amendments, 61.29, 61.411, 61.415 only); 61.43 not amended; held Amdt 61-157 stands",
-   "lastAttempt": "2026-12-07"
+   "lastChecked": "2026-12-08",
+   "status": "2026-12-08: confirmed - eCFR section page lists latest amendment Amdt. 61-157, 89 FR 92484 (page copy retrieved 2026-10-25); govinfo Federal Register contents for 4 and 7 Dec 2026 list no Part 61 item (first 100000 characters of each issue read). Open item: federalregister.gov daily issue pages: site refused automated access; API query waited on a fetch permission",
+   "lastAttempt": "2026-12-08"
   },
   "14 CFR 121.424/.427/.433/.440/.441": {
-   "lastChecked": "2026-12-07",
-   "status": "2026-12-07: last checked via Federal Register API - 0 Part 121 documents published since 1 Dec 2026; no change found",
-   "lastAttempt": "2026-12-07"
+   "lastChecked": "2026-12-08",
+   "status": "2026-12-08: last checked via govinfo Federal Register contents for 4 and 7 Dec 2026 - no Part 121 or 142 item listed. Open item: federalregister.gov daily issue pages: site refused automated access",
+   "lastAttempt": "2026-12-08"
   },
   "14 CFR Part 142": {
-   "lastChecked": "2026-12-07",
-   "status": "2026-12-07: last checked via Federal Register API - 0 Part 142 documents published since 1 Dec 2026; no change found",
-   "lastAttempt": "2026-12-07"
+   "lastChecked": "2026-12-08",
+   "status": "2026-12-08: last checked via govinfo Federal Register contents for 4 and 7 Dec 2026 - no Part 121 or 142 item listed. Open item: federalregister.gov daily issue pages: site refused automated access",
+   "lastAttempt": "2026-12-08"
   },
   "EASA Part-FCL Subpart K, AMC/GM, FEM Module 5.1 vs Dropbox copies": {
    "lastChecked": "2026-12-07",
@@ -43,14 +43,14 @@
  },
  "naa": {
   "IE": {
-   "lastChecked": "2026-11-26",
-   "status": "2026-11-26: partial (periods and forms not checked): examiner, notification of test and briefing document pages load, no change seen; PLAM 004 PDF not readable (URL too long for fetch tool), so Rev 02, notice periods, report address and form editions not confirmed",
-   "lastAttempt": "2026-11-26"
+   "lastChecked": "2026-12-08",
+   "status": "2026-12-08: partial: Examiner Briefing Document page and Notification of Test page load, PLAM 004 still the named briefing, no change seen. Open item: PLAM 004 PDF address exceeds fetch tool length limit; revision, notice periods and form editions LAST CHECKED at earlier reading",
+   "lastAttempt": "2026-12-08"
   },
   "IT": {
-   "lastChecked": "2026-11-26",
-   "status": "2026-11-28: changed, approved by owner and published (content 2026-11-28e): ENAC designation address placed ahead of EDD address. Earlier unread items remain unchecked.",
-   "lastAttempt": "2026-11-26"
+   "lastChecked": "2026-12-08",
+   "status": "2026-12-08: confirmed: ENAC EDD page (01/09/2025) notice periods 7 days / 1 day / 15 days and addresses agree with held; examiners forms page (17/06/2026) lists notification template rev 6. Open item: RPT 01 and CKL 01 editions LAST CHECKED at earlier reading; held forms link ends 'examiners-form' while the page read ends 'examiners-forms/'",
+   "lastAttempt": "2026-12-08"
   },
   "DK": {
    "lastChecked": "2026-12-07",
@@ -68,9 +68,9 @@
    "lastAttempt": "2026-12-07"
   },
   "BG": {
-   "lastChecked": "2026-11-26",
-   "status": "2026-11-26: partial (web pages and forms not checked): Examiners Handbook Issue 2 Rev 1 (10-MAY-13) link loads, same version as held; caa.bg category pages fetch permission unanswered; held ST ATPL-MP Issue 05 form not opened",
-   "lastAttempt": "2026-11-26"
+   "lastChecked": "2026-12-08",
+   "status": "2026-12-08: confirmed: caa.bg forms page lists ST_ATPL_MP dated 04.11.2022 (file name Issue 05) and handbook shows Issue 2 Rev 1 (10-MAY-13), same as held. Open item: notification address and notice periods rest on EDD wording",
+   "lastAttempt": "2026-12-08"
   },
   "HR": {
    "lastChecked": "2026-11-27",
@@ -158,9 +158,9 @@
    "lastAttempt": "2026-11-29"
   },
   "PL": {
-   "lastChecked": null,
-   "status": "2026-11-29: not confirmed: ULC non-Polish examiner pages (updated 22.11.2026) hold no notice period, address or form detail; report forms page and held PDFs permission unanswered",
-   "lastAttempt": "2026-11-29"
+   "lastChecked": "2026-12-08",
+   "status": "2026-12-08: partial: ULC Non-Polish examiner page (Update 20.08.2026, page copy retrieved 2026-10-11) states no notice period or report deadline and links EDD 2026/Q3 copy and forms. Older ULC briefing (April 2013) read: 3 working days notice agrees; it gives report within 3 days, while held EDD wording gives 7 days (legacy document, held wording kept). Open item: forms page waited on a fetch permission",
+   "lastAttempt": "2026-12-08"
   },
   "PT": {
    "lastChecked": "2026-11-30",
@@ -168,9 +168,9 @@
    "lastAttempt": "2026-11-30"
   },
   "RO": {
-   "lastChecked": null,
-   "status": "2026-11-30: blocked: CAPTCHA on caa.ro/en/pages straini, cereri and examinari; held links permission unanswered",
-   "lastAttempt": "2026-11-30"
+   "lastChecked": "2026-12-08",
+   "status": "2026-12-08: open item: site refused automated access (caa.ro/en/pages/straini shows a human-verification prompt); held items unchanged",
+   "lastAttempt": "2026-12-08"
   },
   "SK": {
    "lastChecked": "2026-11-30",
@@ -183,9 +183,9 @@
    "lastAttempt": "2026-11-30"
   },
   "ES": {
-   "lastChecked": null,
-   "status": "2026-11-30: open item: held pages permission unanswered; node/1416 returned an error page; one FAQ page refers to the EDD procedure; no held item confirmed",
-   "lastAttempt": "2026-11-30"
+   "lastChecked": "2026-12-08",
+   "status": "2026-12-08: partial: AESA aeroplane flight test page (20 July 2026) lists LIC-PVLO-P01-F10E Ed_02 and guide LIC-PVLO-P01-GU01 Ed_02, same as held; FAQ on examiners from another authority points to the EDD. Open item: Flight Examiners page waited on a fetch permission; notice period and address LAST CHECKED 30 Nov 2026",
+   "lastAttempt": "2026-12-08"
   },
   "SE": {
    "lastChecked": "2026-11-30",
