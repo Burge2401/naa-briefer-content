@@ -196,6 +196,12 @@
    "lastChecked": "2026-12-01",
    "status": "2026-12-01: difference drafted for approval: dLIS page (applications available; unlisted ones by paper and scan; no extra Flexco notification). Examination Guide ISS 3 REV 7 and Examiner System ISS 1 REV 6 still listed (1 September 2026), both partly read. Forms list titles 60.532 \"ATPL(H)\" under aeroplane heading (reported). 60.530 PDF permission unanswered",
    "lastAttempt": "2026-12-01"
+  },
+  "UK": {
+   "held": "CAA web page 'Test notification requirements' (online form SRG2126 v1, 09-Oct-2023); Doc 24(A) v6 email; IN-2016/003",
+   "lastChecked": "2026-12-09",
+   "status": "2026-12-09: CAA page now directs skill-test notification to online form SRG2126; Doc 24(A) v6 still gives testnotifications@caa.co.uk; IN-2016/003 gives testnotification@caa.co.uk. Conflict shown in app. Open: whether non-UK examiners use the form or the email, and notice period for LPC/AoC (page silent)",
+   "lastAttempt": "2026-12-09"
   }
  }
 }

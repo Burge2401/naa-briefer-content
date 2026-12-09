@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "2026-12-09a",
+  "contentVersion": "2026-12-09b",
   "checkedDate": "2026-12-09",
   "eddIssue": "2026/Q4",
   "atEasa": "**No autothrottle rule.** The raw-data ILS is “manually, without flight director” only; brief your policy and note it on the form. Manual flight (3.1): no autopilot, no autothrust. EASA FEM Module 5.1 (V2021.1) gives no autothrust rule for items 3.8.3.1, 3.8.3.4 or 4.4, and does not say what to do if autothrust engages in a go-around.",
@@ -120,6 +120,12 @@
       "url": "https://www.caa.co.uk/our-work/publications/documents/content/standards-document-24-a/",
       "mode": "contains",
       "expect": "Version 6"
+    },
+    {
+      "name": "UK CAA Test notification requirements page",
+      "url": "https://www.caa.co.uk/commercial-industry/pilot-licences/applications/test-notification-requirements/",
+      "mode": "contains",
+      "expect": "SRG2126"
     }
   ],
   "aoc": {
@@ -9606,8 +9612,32 @@
           "title": "Notification",
           "items": [
             {
-              "text": "For emails relating to designation of examiners for skill tests, applications to use aircraft for tests and informing UK CAA for conducting proficiency checks and assessments of competence when required to do so: testnotifications@caa.co.uk",
-              "ref": "Appendix 14 (contact details)"
+              "text": "▸ CURRENT CAA WEB PAGE: “A test notification request must be made by filling in online form SRG2126 Flight Examiner - Notification of Test prior to conducting the Skill Test.”",
+              "ref": "UK CAA web page “Test notification requirements” (caa.co.uk/commercial-industry/pilot-licences/applications/test-notification-requirements/), no page date shown; retrieved 9 Dec 2026"
+            },
+            {
+              "text": "▸ CURRENT CAA WEB PAGE: “Once the online form has been submitted, both the examiner and the candidate will receive an email copy of the submission. Within that receipt, you will find authorisation to conduct the requested test.”",
+              "ref": "UK CAA web page “Test notification requirements” (caa.co.uk/commercial-industry/pilot-licences/applications/test-notification-requirements/), no page date shown; retrieved 9 Dec 2026"
+            },
+            {
+              "text": "▸ FORM SRG2126 “Flight Examiner - Notification of Test”: online application only; Version 1, version date 09-Oct-2023, status Current. Online form: https://applications.caa.co.uk/CAAPortal/servlet/SmartForm.html?formCode=ENP (short link https://www.caa.co.uk/srg2126).",
+              "ref": "UK CAA publication page for SRG2126 (caa.co.uk/our-work/publications/documents/forms/srg2126); retrieved 9 Dec 2026"
+            },
+            {
+              "text": "▸ CPL, IR AND CB IR SKILL TESTS: booked through the CAA Flight Test Booking Service, online form SRG2153 (https://www.caa.co.uk/srg2153); the CAA designates the examiner and the applicant needs written confirmation before the test.",
+              "ref": "UK CAA web page “Test notification requirements” (caa.co.uk/commercial-industry/pilot-licences/applications/test-notification-requirements/), no page date shown; retrieved 9 Dec 2026"
+            },
+            {
+              "text": "▸ SCOPE ON THE SAME PAGE: the designation procedures “do not apply to proficiency checks or assessments of competence”; for applicants holding a licence from another EASA State, the examiner is designated under that State’s procedures and “should not fill in the CAA’s Notification of Test form”. The page shows no notice period.",
+              "ref": "UK CAA web page “Test notification requirements” (caa.co.uk/commercial-industry/pilot-licences/applications/test-notification-requirements/), no page date shown; retrieved 9 Dec 2026"
+            },
+            {
+              "text": "▸ SOURCES DIFFER ON THE METHOD. (1) The CAA web page above: online form SRG2126. (2) UK CAA Standards Document 24(A) Version 6 (28 Nov 2024), Appendix 14: e-mail to testnotifications@caa.co.uk (next item). (3) CAA Information Notice IN-2016/003 (8 Jan 2016, “in force until further notice”, for non-UK examiners): e-mail to testnotification@caa.co.uk (singular) at least three working days before the test, with the examiner and test details set out in the notice. The web page does not say whether the form replaces the e-mail for non-UK examiners. Both are shown; the examiner decides which applies.",
+              "ref": "Examiner’s note (not a quotation): UK CAA web page, Doc 24(A) v6 Appendix 14 and IN-2016/003 paras 2.3, 3 and 4, compared 9 Dec 2026"
+            },
+            {
+              "text": "▸ UK CAA DOC 24(A) (this is an e-mail, and differs from the web page above): For emails relating to designation of examiners for skill tests, applications to use aircraft for tests and informing UK CAA for conducting proficiency checks and assessments of competence when required to do so: testnotifications@caa.co.uk",
+              "ref": "UK CAA Standards Document 24(A), Version 6 (28 Nov 2024), Appendix 14 (contact details)"
             },
             {
               "text": "A5.4.1 An examiner conducting tests/checks or assessments of competence outside of an AOC operation who intends to use an aircraft for the purposes of Part-FCL must notify, testnotifications@caa.co.uk for permission to do so at least four weeks in advance of the intended check. The application must explain the following: • why a simulator is not available against the criteria above; • the proposed date of the check or test; • the scope of the check.",
@@ -10963,6 +10993,14 @@
         {
           "title": "UK CAA Standards Document 24(A)",
           "url": "https://www.caa.co.uk/our-work/publications/documents/content/standards-document-24-a/"
+        },
+        {
+          "title": "SRG2126 - Flight Examiner - Notification of Test (online application only; Version 1, 09-Oct-2023)",
+          "url": "https://applications.caa.co.uk/CAAPortal/servlet/SmartForm.html?formCode=ENP"
+        },
+        {
+          "title": "UK CAA - Test notification requirements (web page)",
+          "url": "https://www.caa.co.uk/commercial-industry/pilot-licences/applications/test-notification-requirements/"
         },
         {
           "title": "SRG1158 - MPA and SP HPCA Training, Skill Test or Proficiency Check for ATPL, MPL and Type Ratings (Issue 9, June 2024)",
