@@ -3,37 +3,37 @@
  "core": {
   "EASA EDD": {
    "held": "2026/Q4 (01.10.2026)",
-   "lastChecked": "2026-12-08",
-   "status": "2026-12-08: confirmed - EASA download page 16659 shows Version 2026/Q4 dated 01.10.2026, same as held (page text copy retrieved 2026-10-17 by fetch tool)",
-   "lastAttempt": "2026-12-08"
+   "lastChecked": "2026-12-09",
+   "status": "2026-12-09: confirmed - EASA download page 16659 shows Version 2026/Q4 dated 01.10.2026, same as held (page text copy retrieved 2026-10-17 by fetch tool)",
+   "lastAttempt": "2026-12-09"
   },
   "UK CAA Doc 24(A)": {
    "held": "Version 6 (28-Nov-2024)",
-   "lastChecked": "2026-12-08",
-   "status": "2026-12-08: confirmed - CAA page shows Version 6, 28-Nov-2024, status Current, same as held (page copy retrieved 2026-12-07)",
-   "lastAttempt": "2026-12-08"
+   "lastChecked": "2026-12-09",
+   "status": "2026-12-09: confirmed - CAA publication page shows Version 6, 28-Nov-2024, status Current, same as held",
+   "lastAttempt": "2026-12-09"
   },
   "FAA ATP ACS": {
    "held": "FAA-S-ACS-11A",
-   "lastChecked": "2026-12-08",
-   "status": "2026-12-08: confirmed - FAA ACS page shows FAA-S-ACS-11A (April 2024, effective May 31, 2024), page last updated 16 September 2026, same as held",
-   "lastAttempt": "2026-12-08"
+   "lastChecked": "2026-12-09",
+   "status": "2026-12-09: confirmed - FAA ACS page shows FAA-S-ACS-11A (April 2024, effective May 31, 2024), same as held (page copy retrieved 2026-12-08)",
+   "lastAttempt": "2026-12-09"
   },
   "14 CFR 61.43": {
    "held": "Amdt 61-157 (Nov 21 2024)",
-   "lastChecked": "2026-12-08",
-   "status": "2026-12-08: confirmed - eCFR section page lists latest amendment Amdt. 61-157, 89 FR 92484 (page copy retrieved 2026-10-25); govinfo Federal Register contents for 4 and 7 Dec 2026 list no Part 61 item (first 100000 characters of each issue read). Open item: federalregister.gov daily issue pages: site refused automated access; API query waited on a fetch permission",
-   "lastAttempt": "2026-12-08"
+   "lastChecked": "2026-12-09",
+   "status": "2026-12-09: confirmed - eCFR section page lists Amdt. 61-157 (page copy retrieved 2026-10-25); govinfo FR 2026-23786 (23 Nov 2026 technical amendments) amends other Part 61 sections, not 61.43. Open item: 8 and 9 Dec Federal Register contents",
+   "lastAttempt": "2026-12-09"
   },
   "14 CFR 121.424/.427/.433/.440/.441": {
-   "lastChecked": "2026-12-08",
-   "status": "2026-12-08: last checked via govinfo Federal Register contents for 4 and 7 Dec 2026 - no Part 121 or 142 item listed. Open item: federalregister.gov daily issue pages: site refused automated access",
-   "lastAttempt": "2026-12-08"
+   "lastChecked": "2026-12-09",
+   "status": "2026-12-09: last read: govinfo FR 2026-23786 (23 Nov 2026 technical amendments) lists no Part 121 or 142 change. Open item: 8 and 9 Dec Federal Register contents",
+   "lastAttempt": "2026-12-09"
   },
   "14 CFR Part 142": {
-   "lastChecked": "2026-12-08",
-   "status": "2026-12-08: last checked via govinfo Federal Register contents for 4 and 7 Dec 2026 - no Part 121 or 142 item listed. Open item: federalregister.gov daily issue pages: site refused automated access",
-   "lastAttempt": "2026-12-08"
+   "lastChecked": "2026-12-09",
+   "status": "2026-12-09: last read: govinfo FR 2026-23786 (23 Nov 2026 technical amendments) lists no Part 121 or 142 change. Open item: 8 and 9 Dec Federal Register contents",
+   "lastAttempt": "2026-12-09"
   },
   "EASA Part-FCL Subpart K, AMC/GM, FEM Module 5.1 vs Dropbox copies": {
    "lastChecked": "2026-12-07",
@@ -73,9 +73,9 @@
    "lastAttempt": "2026-12-08"
   },
   "HR": {
-   "lastChecked": "2026-11-27",
-   "status": "2026-11-27: partial (forms and periods not checked on NAA site): examiners page loads and gives inoexaminers@ccaa.hr; forms page fetch permission unanswered; EDD 3.4 agrees with app",
-   "lastAttempt": "2026-11-27"
+   "lastChecked": "2026-12-09",
+   "status": "2026-12-09: partial: forms page and forms file read - LIC-FRM-256 Rev 9, 276 Rev 3, 313 Rev 3 (01.09.2026), same as held. Open item: examiners page and FAQ redirect in a loop for the fetch tool (examiners page loaded 2026-11-27); notification address and periods rest on EDD wording",
+   "lastAttempt": "2026-12-09"
   },
   "CY": {
    "lastChecked": "2026-12-07",
@@ -83,29 +83,29 @@
    "lastAttempt": "2026-12-07"
   },
   "CZ": {
-   "lastChecked": "2026-11-27",
-   "status": "2026-11-28: changed, approved by owner and published (content 2026-11-28e): temporary permission copy wording added; notification address unchanged, gov.cz domain still not confirmed for test notification. Earlier unread items remain unchecked.",
-   "lastAttempt": "2026-11-27"
+   "lastChecked": "2026-12-09",
+   "status": "2026-12-09: difference drafted for approval: Czech examiners page (21 Oct 2026) links CAA-ZLP-133 multi-pilot examiner manual, app quotes the 2016 TRE/SFE manual; open item: CAA-ZLP-133 PDF text and portal submission manual (2026-09-10) still to be read. English page and form links agree",
+   "lastAttempt": "2026-12-09"
   },
   "EE": {
-   "lastChecked": "2026-11-27",
-   "status": "2026-11-27: partial (forms page not read): designation application OT_243_K1_V16_r4 (05.12.2025) loads, address agrees; forms page fetch permission unanswered; EDD 3.8 agrees with app",
-   "lastAttempt": "2026-11-27"
+   "lastChecked": "2026-12-09",
+   "status": "2026-12-09: confirmed in part: forms page lists OT_243_K1_V27_r1 and V16_r4 as held; examiner page (updated 27.11.2026) states no notice period. Open item: held forms link ends blanketid, page read ends taotlused-blanketid; notification address and periods rest on EDD wording",
+   "lastAttempt": "2026-12-09"
   },
   "FI": {
-   "lastChecked": "2026-11-27",
-   "status": "2026-11-28: changed, approved by owner and published (content 2026-11-28e): designation page wording placed first, kirjaamo address removed as not on that page. Earlier unread items remain unchecked.",
-   "lastAttempt": "2026-11-27"
+   "lastChecked": "2026-12-09",
+   "status": "2026-12-09: confirmed: Traficom designation page (14/7 days, form) and examiners page (11 Sep 2026, reports to kirjaamo) agree with held",
+   "lastAttempt": "2026-12-09"
   },
   "FR": {
-   "lastChecked": "2026-11-27",
-   "status": "2026-11-28: changed, approved by owner and published (content 2026-11-28e): report deadline, format and change-of-test wording and links added. Earlier unread items remain unchecked.",
-   "lastAttempt": "2026-11-27"
+   "lastChecked": "2026-12-09",
+   "status": "2026-12-09: confirmed: non-French examiners page (updated 26 Nov 2026) and Procedures for Examiners v2.0 (01/10/2026) agree with held notice and report periods. Open item: French TRE guide and forms page rotation pending",
+   "lastAttempt": "2026-12-09"
   },
   "DE": {
-   "lastChecked": "2026-11-28",
-   "status": "2026-11-28: changed, approved by owner and published (content 2026-11-28c): LBA foreign examiner pages added ahead of EDD wording (testnotifications@lba.de, 'in time'); MPA report, notes and web notification form still not read",
-   "lastAttempt": "2026-11-28"
+   "lastChecked": "2026-12-09",
+   "status": "2026-12-09: confirmed: LBA foreign examiners page and familiarization page agree (testnotifications@lba.de, in time); multi-pilot report page dated 08.09.2025; test notification download page dated 03.06.2025",
+   "lastAttempt": "2026-12-09"
   },
   "GR": {
    "lastChecked": "2026-11-28",
