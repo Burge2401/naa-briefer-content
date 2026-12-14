@@ -3,42 +3,42 @@
  "core": {
   "EASA EDD": {
    "held": "2026/Q4 (01.10.2026)",
-   "lastChecked": "2026-12-13",
-   "status": "2026-12-13: confirmed - EASA download page 16659 shows Version 2026/Q4 dated 01.10.2026, same as held (page copy retrieved 2026-10-17 by fetch tool)",
-   "lastAttempt": "2026-12-13"
+   "lastChecked": "2026-12-14",
+   "status": "2026-12-14: confirmed - EASA download page 16659 shows Version 2026/Q4 dated 01.10.2026, same as held (page copy retrieved 2026-10-17 by fetch tool)",
+   "lastAttempt": "2026-12-14"
   },
   "UK CAA Doc 24(A)": {
    "held": "Version 6 (28-Nov-2024)",
-   "lastChecked": "2026-12-13",
-   "status": "2026-12-13: confirmed - CAA publication page shows Version 6, 28-Nov-2024, status Current, same as held",
-   "lastAttempt": "2026-12-13"
+   "lastChecked": "2026-12-14",
+   "status": "2026-12-14: confirmed - CAA publication page shows Version 6, 28-Nov-2024, status Current, same as held",
+   "lastAttempt": "2026-12-14"
   },
   "FAA ATP ACS": {
    "held": "FAA-S-ACS-11A",
-   "lastChecked": "2026-12-13",
-   "status": "2026-12-13: confirmed - FAA ACS page lists FAA-S-ACS-11A, effective 5/31/2024, no newer ATP edition (page copy retrieved 2026-12-12)",
-   "lastAttempt": "2026-12-13"
+   "lastChecked": "2026-12-14",
+   "status": "2026-12-14: confirmed - FAA ACS page lists FAA-S-ACS-11A, effective 5/31/2024, no newer ATP edition (page copy retrieved 2026-12-13)",
+   "lastAttempt": "2026-12-14"
   },
   "14 CFR 61.43": {
    "held": "Amdt 61-157 (Nov 21 2024)",
-   "lastChecked": "2026-12-13",
-   "status": "2026-12-13: confirmed - eCFR section page lists Amdt. 61-157 as latest, same as held (page copy retrieved 2026-10-25)",
-   "lastAttempt": "2026-12-13"
+   "lastChecked": "2026-12-14",
+   "status": "2026-12-14: confirmed - eCFR section page lists Amdt. 61-157 (Nov. 21, 2024) as latest, same as held",
+   "lastAttempt": "2026-12-14"
   },
   "14 CFR 121.424/.427/.433/.440/.441": {
-   "lastChecked": "2026-12-13",
-   "status": "2026-12-13: confirmed at contents level for the Federal Register of 2026-12-11: visible contents list no 14 CFR 121 or Part 142 document (page partly read, first 100,000 characters). Open item: section text on eCFR, site refused automated access",
-   "lastAttempt": "2026-12-13"
+   "lastChecked": "2026-12-14",
+   "status": "2026-12-14: confirmed at contents level for the Federal Register of 2026-12-11: the FAA section lists one document (Boeing 757 special conditions), no 14 CFR 121 or Part 142 item. Open item: contents of the 2026-12-14 issue (front page read for the date only); section text on eCFR",
+   "lastAttempt": "2026-12-14"
   },
   "14 CFR Part 142": {
-   "lastChecked": "2026-12-13",
-   "status": "2026-12-13: confirmed at contents level for the Federal Register of 2026-12-11: visible contents list no 14 CFR 121 or Part 142 document (page partly read, first 100,000 characters). Open item: section text on eCFR, site refused automated access",
-   "lastAttempt": "2026-12-13"
+   "lastChecked": "2026-12-14",
+   "status": "2026-12-14: confirmed at contents level for the Federal Register of 2026-12-11: the FAA section lists one document (Boeing 757 special conditions), no 14 CFR 121 or Part 142 item. Open item: contents of the 2026-12-14 issue (front page read for the date only); section text on eCFR",
+   "lastAttempt": "2026-12-14"
   },
   "EASA Part-FCL Subpart K, AMC/GM, FEM Module 5.1 vs Dropbox copies": {
-   "lastChecked": "2026-12-07",
-   "status": "2026-12-07: no change found (edition-level) - EASA document library lists Easy Access Rules for Aircrew revision October 2026, same as held; Subpart K not compared line by line; FEM 5.1 not re-read this run",
-   "lastAttempt": "2026-12-07"
+   "lastChecked": "2026-12-14",
+   "status": "2026-12-14: confirmed - all 38 app quotations referenced to FCL.10xx match the Dropbox Subpart K (Oct 2026) copy by text comparison; EASA document library lists revision October 2026 as latest (page copy retrieved 2026-10-26); FEM Module 5.1 page shows V2021.1, same as held. A web search title reports the Oct 2026 publication was replaced on 24.11.2026 to add text under FCL.930.FI(b)(3)(i) (flight instructor, Subpart J, outside app scope). Open item: line-by-line compare of the online Subpart K text",
+   "lastAttempt": "2026-12-14"
   }
  },
  "naa": {
@@ -48,9 +48,9 @@
    "lastAttempt": "2026-12-13"
   },
   "IT": {
-   "lastChecked": "2026-12-08",
-   "status": "2026-12-08: confirmed: ENAC EDD page (01/09/2025) notice periods 7 days / 1 day / 15 days and addresses agree with held; examiners forms page (17/06/2026) lists notification template rev 6. Open item: RPT 01 and CKL 01 editions LAST CHECKED at earlier reading; held forms link ends 'examiners-form' while the page read ends 'examiners-forms/'",
-   "lastAttempt": "2026-12-08"
+   "lastChecked": "2026-12-14",
+   "status": "2026-12-14: confirmed: ENAC EDD page (01/09/2025) notice periods 7 days / 1 day / 15 days agree; notification template rev6, RPT 01 and CKL 01 (2025/12) links match held (ENAC EDD page copy retrieved 2026-12-11)",
+   "lastAttempt": "2026-12-14"
   },
   "DK": {
    "lastChecked": "2026-12-12",
@@ -68,14 +68,14 @@
    "lastAttempt": "2026-12-13"
   },
   "BG": {
-   "lastChecked": "2026-12-08",
-   "status": "2026-12-08: confirmed: caa.bg forms page lists ST_ATPL_MP dated 04.11.2022 (file name Issue 05) and handbook shows Issue 2 Rev 1 (10-MAY-13), same as held. Open item: notification address and notice periods rest on EDD wording",
-   "lastAttempt": "2026-12-08"
+   "lastChecked": "2026-12-14",
+   "status": "2026-12-14: confirmed: caa.bg skill test forms list shows ST_ATPL_MP 04.11.2022 (file name Issue 05), same file as held (page copy retrieved 2026-12-08). Open item: notification address and notice periods rest on EDD wording; handbook LAST CHECKED 2026-12-08",
+   "lastAttempt": "2026-12-14"
   },
   "HR": {
-   "lastChecked": "2026-12-09",
-   "status": "2026-12-09: partial: forms page and forms file read - LIC-FRM-256 Rev 9, 276 Rev 3, 313 Rev 3 (01.09.2026), same as held. Open item: examiners page and FAQ redirect in a loop for the fetch tool (examiners page loaded 2026-11-27); notification address and periods rest on EDD wording",
-   "lastAttempt": "2026-12-09"
+   "lastChecked": "2026-12-14",
+   "status": "2026-12-14: confirmed in part: CCAA aircraft pilot examiners page loaded, national-procedures review rule and inoexaminers@ccaa.hr agree with held. Open item: forms LIC-FRM-256, 276, 313 LAST CHECKED 2026-12-09; notice period rests on EDD wording",
+   "lastAttempt": "2026-12-14"
   },
   "CY": {
    "lastChecked": "2026-12-13",
@@ -158,9 +158,9 @@
    "lastAttempt": "2026-12-11"
   },
   "PL": {
-   "lastChecked": "2026-12-08",
-   "status": "2026-12-08: partial: ULC Non-Polish examiner page (Update 20.08.2026, page copy retrieved 2026-10-11) states no notice period or report deadline and links EDD 2026/Q3 copy and forms. Older ULC briefing (April 2013) read: 3 working days notice agrees; it gives report within 3 days, while held EDD wording gives 7 days (legacy document, held wording kept). Open item: forms page waited on a fetch permission",
-   "lastAttempt": "2026-12-08"
+   "lastChecked": "2026-12-14",
+   "status": "2026-12-14: confirmed: ULC Non-Polish examiner page now dated 22.11.2026 (earlier reading 20.08.2026); it states no notice period or report deadline and links the EDD (2026Q3 copy) and report forms, so held wording stands. Open item: report forms page rotation pending",
+   "lastAttempt": "2026-12-14"
   },
   "PT": {
    "lastChecked": "2026-12-11",
@@ -169,8 +169,8 @@
   },
   "RO": {
    "lastChecked": "2026-12-08",
-   "status": "2026-12-08: open item: site refused automated access (caa.ro/en/pages/straini shows a human-verification prompt); held items unchanged",
-   "lastAttempt": "2026-12-08"
+   "status": "2026-12-14: open item: site refused automated access (caa.ro/en/pages/straini shows a human-verification prompt); held items unchanged",
+   "lastAttempt": "2026-12-14"
   },
   "SK": {
    "lastChecked": "2026-12-11",
@@ -183,9 +183,9 @@
    "lastAttempt": "2026-12-11"
   },
   "ES": {
-   "lastChecked": "2026-12-08",
-   "status": "2026-12-08: partial: AESA aeroplane flight test page (20 July 2026) lists LIC-PVLO-P01-F10E Ed_02 and guide LIC-PVLO-P01-GU01 Ed_02, same as held; FAQ on examiners from another authority points to the EDD. Open item: Flight Examiners page waited on a fetch permission; notice period and address LAST CHECKED 30 Nov 2026",
-   "lastAttempt": "2026-12-08"
+   "lastChecked": "2026-12-14",
+   "status": "2026-12-14: partial: AESA guide LIC-PVLO-P01-GU01 Ed_02 read (page copy retrieved 2026-12-09): for other authorities it points to the EDD; aeroplane flight test page shows no rule for examiners of another authority. Open item: Flight Examiners page waited on a fetch permission; F10E Ed_02 LAST CHECKED 2026-12-08; notice period and address LAST CHECKED 30 Nov 2026",
+   "lastAttempt": "2026-12-14"
   },
   "SE": {
    "lastChecked": "2026-12-11",
