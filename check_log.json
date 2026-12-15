@@ -1,207 +1,207 @@
 {
- "note": "Internal check log for the daily currency routine. Not read by the app.",
- "core": {
-  "EASA EDD": {
-   "held": "2026/Q4 (01.10.2026)",
-   "lastChecked": "2026-12-14",
-   "status": "2026-12-14: confirmed - EASA download page 16659 shows Version 2026/Q4 dated 01.10.2026, same as held (page copy retrieved 2026-10-17 by fetch tool)",
-   "lastAttempt": "2026-12-14"
+  "note": "Internal check log for the daily currency routine. Not read by the app.",
+  "core": {
+    "EASA EDD": {
+      "held": "2026/Q4 (01.10.2026)",
+      "lastChecked": "2026-12-15",
+      "status": "2026-12-15: confirmed - EASA download page 16659 shows Version 2026/Q4 dated 01.10.2026, same as held (page copy retrieved 2026-10-17 by fetch tool)",
+      "lastAttempt": "2026-12-15"
+    },
+    "UK CAA Doc 24(A)": {
+      "held": "Version 6 (28-Nov-2024)",
+      "lastChecked": "2026-12-15",
+      "status": "2026-12-15: confirmed - CAA publication page shows Version 6, 28-Nov-2024, status Current, same as held",
+      "lastAttempt": "2026-12-15"
+    },
+    "FAA ATP ACS": {
+      "held": "FAA-S-ACS-11A",
+      "lastChecked": "2026-12-15",
+      "status": "2026-12-15: confirmed - FAA ACS page lists FAA-S-ACS-11A, effective 5/31/2024, no newer ATP edition",
+      "lastAttempt": "2026-12-15"
+    },
+    "14 CFR 61.43": {
+      "held": "Amdt 61-157 (Nov 21 2024)",
+      "lastChecked": "2026-12-15",
+      "status": "2026-12-15: confirmed - eCFR section page lists Amdt. 61-157 (Nov. 21, 2024) as latest amendment citation, same as held (page copy retrieved 2026-10-25)",
+      "lastAttempt": "2026-12-15"
+    },
+    "14 CFR 121.424/.427/.433/.440/.441": {
+      "lastChecked": "2026-12-15",
+      "status": "2026-12-15: confirmed at contents level for the Federal Register of 2026-12-14: the FAA entries read are an Airbus airworthiness directive, a Class C airspace correction and an airport grants notice; no 14 CFR 121 or Part 142 item. Open item: contents of the 2026-12-15 issue; section text on eCFR",
+      "lastAttempt": "2026-12-15"
+    },
+    "14 CFR Part 142": {
+      "lastChecked": "2026-12-15",
+      "status": "2026-12-15: confirmed at contents level for the Federal Register of 2026-12-14: the FAA entries read are an Airbus airworthiness directive, a Class C airspace correction and an airport grants notice; no 14 CFR 121 or Part 142 item. Open item: contents of the 2026-12-15 issue; section text on eCFR",
+      "lastAttempt": "2026-12-15"
+    },
+    "EASA Part-FCL Subpart K, AMC/GM, FEM Module 5.1 vs Dropbox copies": {
+      "lastChecked": "2026-12-14",
+      "status": "2026-12-14: confirmed - all 38 app quotations referenced to FCL.10xx match the Dropbox Subpart K (Oct 2026) copy by text comparison; EASA document library lists revision October 2026 as latest (page copy retrieved 2026-10-26); FEM Module 5.1 page shows V2021.1, same as held. A web search title reports the Oct 2026 publication was replaced on 24.11.2026 to add text under FCL.930.FI(b)(3)(i) (flight instructor, Subpart J, outside app scope). Open item: line-by-line compare of the online Subpart K text",
+      "lastAttempt": "2026-12-14"
+    }
   },
-  "UK CAA Doc 24(A)": {
-   "held": "Version 6 (28-Nov-2024)",
-   "lastChecked": "2026-12-14",
-   "status": "2026-12-14: confirmed - CAA publication page shows Version 6, 28-Nov-2024, status Current, same as held",
-   "lastAttempt": "2026-12-14"
-  },
-  "FAA ATP ACS": {
-   "held": "FAA-S-ACS-11A",
-   "lastChecked": "2026-12-14",
-   "status": "2026-12-14: confirmed - FAA ACS page lists FAA-S-ACS-11A, effective 5/31/2024, no newer ATP edition (page copy retrieved 2026-12-13)",
-   "lastAttempt": "2026-12-14"
-  },
-  "14 CFR 61.43": {
-   "held": "Amdt 61-157 (Nov 21 2024)",
-   "lastChecked": "2026-12-14",
-   "status": "2026-12-14: confirmed - eCFR section page lists Amdt. 61-157 (Nov. 21, 2024) as latest, same as held",
-   "lastAttempt": "2026-12-14"
-  },
-  "14 CFR 121.424/.427/.433/.440/.441": {
-   "lastChecked": "2026-12-14",
-   "status": "2026-12-14: confirmed at contents level for the Federal Register of 2026-12-11: the FAA section lists one document (Boeing 757 special conditions), no 14 CFR 121 or Part 142 item. Open item: contents of the 2026-12-14 issue (front page read for the date only); section text on eCFR",
-   "lastAttempt": "2026-12-14"
-  },
-  "14 CFR Part 142": {
-   "lastChecked": "2026-12-14",
-   "status": "2026-12-14: confirmed at contents level for the Federal Register of 2026-12-11: the FAA section lists one document (Boeing 757 special conditions), no 14 CFR 121 or Part 142 item. Open item: contents of the 2026-12-14 issue (front page read for the date only); section text on eCFR",
-   "lastAttempt": "2026-12-14"
-  },
-  "EASA Part-FCL Subpart K, AMC/GM, FEM Module 5.1 vs Dropbox copies": {
-   "lastChecked": "2026-12-14",
-   "status": "2026-12-14: confirmed - all 38 app quotations referenced to FCL.10xx match the Dropbox Subpart K (Oct 2026) copy by text comparison; EASA document library lists revision October 2026 as latest (page copy retrieved 2026-10-26); FEM Module 5.1 page shows V2021.1, same as held. A web search title reports the Oct 2026 publication was replaced on 24.11.2026 to add text under FCL.930.FI(b)(3)(i) (flight instructor, Subpart J, outside app scope). Open item: line-by-line compare of the online Subpart K text",
-   "lastAttempt": "2026-12-14"
+  "naa": {
+    "IE": {
+      "lastChecked": "2026-12-13",
+      "status": "2026-12-13: partial: Notification of Test page and Examiner Briefing Document page load, PLAM 004 still the named briefing, no change seen. Open item: PLAM 004 PDF address exceeds fetch tool length limit; revision, notice periods and form editions LAST CHECKED at earlier reading",
+      "lastAttempt": "2026-12-13"
+    },
+    "IT": {
+      "lastChecked": "2026-12-14",
+      "status": "2026-12-14: confirmed: ENAC EDD page (01/09/2025) notice periods 7 days / 1 day / 15 days agree; notification template rev6, RPT 01 and CKL 01 (2025/12) links match held (ENAC EDD page copy retrieved 2026-12-11)",
+      "lastAttempt": "2026-12-14"
+    },
+    "DK": {
+      "lastChecked": "2026-12-12",
+      "status": "2026-12-12: partial: examiner.dk temporary-permission procedure page re-read (Danish licence holders only, max 8 weeks, form Temporary Permission to Exercise Privileges), same as held; guidelines PDF rotation pending",
+      "lastAttempt": "2026-12-12"
+    },
+    "AT": {
+      "lastChecked": "2026-12-13",
+      "status": "2026-12-13: open item: site refused automated access (austrocontrol.at robots.txt unreadable); held items unchanged, content LAST CHECKED at earlier reading",
+      "lastAttempt": "2026-12-13"
+    },
+    "BE": {
+      "lastChecked": "2026-12-13",
+      "status": "2026-12-13: open item: site refused automated access (mobilit.belgium.be shows human-verification prompt on the Flight Examiners Difference Document link); held items unchanged",
+      "lastAttempt": "2026-12-13"
+    },
+    "BG": {
+      "lastChecked": "2026-12-14",
+      "status": "2026-12-14: confirmed: caa.bg skill test forms list shows ST_ATPL_MP 04.11.2022 (file name Issue 05), same file as held (page copy retrieved 2026-12-08). Open item: notification address and notice periods rest on EDD wording; handbook LAST CHECKED 2026-12-08",
+      "lastAttempt": "2026-12-14"
+    },
+    "HR": {
+      "lastChecked": "2026-12-14",
+      "status": "2026-12-14: confirmed in part: CCAA aircraft pilot examiners page loaded, national-procedures review rule and inoexaminers@ccaa.hr agree with held. Open item: forms LIC-FRM-256, 276, 313 LAST CHECKED 2026-12-09; notice period rests on EDD wording",
+      "lastAttempt": "2026-12-14"
+    },
+    "CY": {
+      "lastChecked": "2026-12-13",
+      "status": "2026-12-13: open item: site refused automated access (mcw.gov.cy robots.txt unreadable); held items unchanged",
+      "lastAttempt": "2026-12-13"
+    },
+    "CZ": {
+      "lastChecked": "2026-12-15",
+      "status": "2026-12-15: confirmed in part: examiners page still dated 21 Oct 2026. Difference drafted 2026-12-09 still awaits approval; open item: CAA-ZLP-133 PDF text and portal submission manual (2026-09-10) rotation pending",
+      "lastAttempt": "2026-12-15"
+    },
+    "EE": {
+      "lastChecked": "2026-12-15",
+      "status": "2026-12-15: confirmed: examiner page (updated 27.11.2026) states no notice period; information-for-pilots page agrees that notification goes by email (address hidden on page, held fcl@transpordiamet.ee rests on EDD wording); forms page loads. Open item: form revision numbers beyond the first part of the forms page",
+      "lastAttempt": "2026-12-15"
+    },
+    "FI": {
+      "lastChecked": "2026-12-15",
+      "status": "2026-12-15: confirmed: Traficom designation page (14/7 days, e-form, updated 24 Feb 2026) and examiners page (updated 11 Sep 2026, reports to kirjaamo) agree with held (stored page copy)",
+      "lastAttempt": "2026-12-15"
+    },
+    "FR": {
+      "lastChecked": "2026-12-15",
+      "status": "2026-12-15: confirmed in part: non-French examiners page loads (stored copy, list updated 10 Feb 2026). Open item: site refused automated access to the Procedures for Examiners PDF today (robots.txt unreadable, two attempts); held v2.0 text unchanged, last read 2026-12-09",
+      "lastAttempt": "2026-12-15"
+    },
+    "DE": {
+      "lastChecked": "2026-12-15",
+      "status": "2026-12-15: confirmed: LBA foreign examiners page and familiarization page agree with held (testnotifications@lba.de, in time, skill tests only); multi-pilot report page dated 08.09.2025; test notification form page dated 03.06.2025",
+      "lastAttempt": "2026-12-15"
+    },
+    "GR": {
+      "lastChecked": "2026-12-10",
+      "status": "2026-12-10: difference drafted for approval: HCAA I.N.N LIC 01/2023 (designation, 10 days booking, changes up to 3 days prior) and 03/2023 (ATPL skill test application at least 3 weeks before) are not held in the app. PEL-FCL 800 Rev 2 (09/01/2024) seen. Open item: notification page node/451, forms page and PEL-FCL 540 rotation pending (540 LAST CHECKED 28 Nov 2026)",
+      "lastAttempt": "2026-12-10"
+    },
+    "HU": {
+      "lastChecked": "2026-12-10",
+      "status": "2026-12-10: partial: eHivatal examiner page read, registration email exam@ekm.gov.hu agrees; no notice period on that page. Open item: Flight Examiner’s Handbook rotation pending; 48-hour notice rests on EDD wording",
+      "lastAttempt": "2026-12-10"
+    },
+    "IS": {
+      "lastChecked": "2026-12-11",
+      "status": "2026-12-11: confirmed in part: transport authority forms page lists LF-1.240 (fcl@icetra.is), consistent with held; LF-483 still listed (reported earlier). Open item: notice period and examiner@icetra.is rest on EDD wording",
+      "lastAttempt": "2026-12-11"
+    },
+    "LI": {
+      "lastChecked": "2026-12-10",
+      "status": "2026-12-10: confirmed in part: FOCA examiners page lists Examination Guide Aeroplane Version 3.7 (1 September 2026); FOCA forms page (copy retrieved 2026-11-30) shows 60.530 dated 10 July 2025; neither page mentions Liechtenstein",
+      "lastAttempt": "2026-12-10"
+    },
+    "LV": {
+      "lastChecked": "2026-12-10",
+      "status": "2026-12-10: confirmed: Application and report forms page (updated 30.07.2026) and examiners page (updated 18.09.2026) agree with held notice, approval and report wording",
+      "lastAttempt": "2026-12-10"
+    },
+    "LT": {
+      "lastChecked": "2026-12-13",
+      "status": "2026-12-13: open item: tka.lt examiner page, forms page and briefing PDF returned a client error to the fetch tool; held items unchanged, PR-PEL-04 Issue 4 LAST CHECKED 30 Nov 2026",
+      "lastAttempt": "2026-12-13"
+    },
+    "LU": {
+      "lastChecked": "2026-12-10",
+      "status": "2026-12-10: confirmed in part: DAC non-Luxembourg examiner page (03.03.2026) and FAQ (48 hours advance notice) agree with held. Open item: DAC-LIC 111 and 401 PDFs have no readable text to the fetch tool",
+      "lastAttempt": "2026-12-10"
+    },
+    "MT": {
+      "lastChecked": "2026-12-13",
+      "status": "2026-12-13: confirmed: PEL Notices page lists PEL 66 Version 12 and PEL 49 Version 11, PEL 66 header dated 27.07.2026, forms page lists TM/CAD/0141 Issue 2, same as held. Forms page also lists TM/CAD/0161 Issue 22. Open item: PEL 49 text LAST CHECKED at earlier reading",
+      "lastAttempt": "2026-12-13"
+    },
+    "NL": {
+      "lastChecked": "2026-12-10",
+      "status": "2026-12-10: confirmed: Briefing EU examiners (non-Dutch) June 2025 (7 days, notification@ilent.nl) agrees (page copy retrieved 2026-12-07). Open item: ILT FAQ and Dutch-language pages rotation pending",
+      "lastAttempt": "2026-12-10"
+    },
+    "NO": {
+      "lastChecked": "2026-12-11",
+      "status": "2026-12-11: confirmed in part: NOTEX 2025/1 page (72 hours, all tests) and examiner forms list (copy retrieved 2026-11-11) agree with held. Open item: NF-1094 date on the English form page (18.02.2013) differs from the Norwegian list (01.10.2026); Flight Examiner Handbook LAST CHECKED at earlier reading",
+      "lastAttempt": "2026-12-11"
+    },
+    "PL": {
+      "lastChecked": "2026-12-14",
+      "status": "2026-12-14: confirmed: ULC Non-Polish examiner page now dated 22.11.2026 (earlier reading 20.08.2026); it states no notice period or report deadline and links the EDD (2026Q3 copy) and report forms, so held wording stands. Open item: report forms page rotation pending",
+      "lastAttempt": "2026-12-14"
+    },
+    "PT": {
+      "lastChecked": "2026-12-11",
+      "status": "2026-12-11: open item: anac.pt returned a client error to the fetch tool today (handbook PDF, handbook page, forms page, authorisations page); held items unchanged; handbook Revision 1 LAST CHECKED 30 Nov 2026",
+      "lastAttempt": "2026-12-11"
+    },
+    "RO": {
+      "lastChecked": "2026-12-08",
+      "status": "2026-12-15: open item: site refused automated access (caa.ro/en/pages/straini shows a human-verification prompt); held items unchanged",
+      "lastAttempt": "2026-12-15"
+    },
+    "SK": {
+      "lastChecked": "2026-12-11",
+      "status": "2026-12-11: confirmed: forms page lists F448-B v4 (updated 28.05.2025), F052-B v10 and F097-B v2 as held; English examiners page still links the January 2024 procedure and F093-B v8, as noted in the app. Open item: procedure PDF and F448-B text rotation pending",
+      "lastAttempt": "2026-12-11"
+    },
+    "SI": {
+      "lastChecked": "2026-12-11",
+      "status": "2026-12-11: confirmed: Foreign examiners pages (English and Slovene) agree with held notice (5 and 3 working days), second attempt and report wording. Open item: web form and forms FCL.APL-166 / 203 rotation pending",
+      "lastAttempt": "2026-12-11"
+    },
+    "ES": {
+      "lastChecked": "2026-12-14",
+      "status": "2026-12-14: partial: AESA guide LIC-PVLO-P01-GU01 Ed_02 read (page copy retrieved 2026-12-09): for other authorities it points to the EDD; aeroplane flight test page shows no rule for examiners of another authority. Open item: Flight Examiners page waited on a fetch permission; F10E Ed_02 LAST CHECKED 2026-12-08; notice period and address LAST CHECKED 30 Nov 2026",
+      "lastAttempt": "2026-12-14"
+    },
+    "SE": {
+      "lastChecked": "2026-12-11",
+      "status": "2026-12-11: confirmed in part: briefing page (updated 2026-11-13) agrees with held notification, AoC and form submission wording; forms and contact sub-pages (2025-10-31) agree. Open item: conduct of skill tests sub-page returned a client error",
+      "lastAttempt": "2026-12-11"
+    },
+    "CH": {
+      "lastChecked": "2026-12-12",
+      "status": "2026-12-12: partial: FOCA flight-examination landing page read (links to forms and checklists pages only); sub-pages rotation pending; earlier drafted difference (see 2026-12-01 draft) remains awaiting approval",
+      "lastAttempt": "2026-12-12"
+    },
+    "UK": {
+      "held": "CAA web page 'Test notification requirements' (online form SRG2126 v1, 09-Oct-2023); Doc 24(A) v6 email; IN-2016/003",
+      "lastChecked": "2026-12-09",
+      "status": "2026-12-09: CAA page now directs skill-test notification to online form SRG2126; Doc 24(A) v6 still gives testnotifications@caa.co.uk; IN-2016/003 gives testnotification@caa.co.uk. Conflict shown in app. Open: whether non-UK examiners use the form or the email, and notice period for LPC/AoC (page silent)",
+      "lastAttempt": "2026-12-09"
+    }
   }
- },
- "naa": {
-  "IE": {
-   "lastChecked": "2026-12-13",
-   "status": "2026-12-13: partial: Notification of Test page and Examiner Briefing Document page load, PLAM 004 still the named briefing, no change seen. Open item: PLAM 004 PDF address exceeds fetch tool length limit; revision, notice periods and form editions LAST CHECKED at earlier reading",
-   "lastAttempt": "2026-12-13"
-  },
-  "IT": {
-   "lastChecked": "2026-12-14",
-   "status": "2026-12-14: confirmed: ENAC EDD page (01/09/2025) notice periods 7 days / 1 day / 15 days agree; notification template rev6, RPT 01 and CKL 01 (2025/12) links match held (ENAC EDD page copy retrieved 2026-12-11)",
-   "lastAttempt": "2026-12-14"
-  },
-  "DK": {
-   "lastChecked": "2026-12-12",
-   "status": "2026-12-12: partial: examiner.dk temporary-permission procedure page re-read (Danish licence holders only, max 8 weeks, form Temporary Permission to Exercise Privileges), same as held; guidelines PDF rotation pending",
-   "lastAttempt": "2026-12-12"
-  },
-  "AT": {
-   "lastChecked": "2026-12-13",
-   "status": "2026-12-13: open item: site refused automated access (austrocontrol.at robots.txt unreadable); held items unchanged, content LAST CHECKED at earlier reading",
-   "lastAttempt": "2026-12-13"
-  },
-  "BE": {
-   "lastChecked": "2026-12-13",
-   "status": "2026-12-13: open item: site refused automated access (mobilit.belgium.be shows human-verification prompt on the Flight Examiners Difference Document link); held items unchanged",
-   "lastAttempt": "2026-12-13"
-  },
-  "BG": {
-   "lastChecked": "2026-12-14",
-   "status": "2026-12-14: confirmed: caa.bg skill test forms list shows ST_ATPL_MP 04.11.2022 (file name Issue 05), same file as held (page copy retrieved 2026-12-08). Open item: notification address and notice periods rest on EDD wording; handbook LAST CHECKED 2026-12-08",
-   "lastAttempt": "2026-12-14"
-  },
-  "HR": {
-   "lastChecked": "2026-12-14",
-   "status": "2026-12-14: confirmed in part: CCAA aircraft pilot examiners page loaded, national-procedures review rule and inoexaminers@ccaa.hr agree with held. Open item: forms LIC-FRM-256, 276, 313 LAST CHECKED 2026-12-09; notice period rests on EDD wording",
-   "lastAttempt": "2026-12-14"
-  },
-  "CY": {
-   "lastChecked": "2026-12-13",
-   "status": "2026-12-13: open item: site refused automated access (mcw.gov.cy robots.txt unreadable); held items unchanged",
-   "lastAttempt": "2026-12-13"
-  },
-  "CZ": {
-   "lastChecked": "2026-12-09",
-   "status": "2026-12-09: difference drafted for approval: Czech examiners page (21 Oct 2026) links CAA-ZLP-133 multi-pilot examiner manual, app quotes the 2016 TRE/SFE manual; open item: CAA-ZLP-133 PDF text and portal submission manual (2026-09-10) still to be read. English page and form links agree",
-   "lastAttempt": "2026-12-09"
-  },
-  "EE": {
-   "lastChecked": "2026-12-09",
-   "status": "2026-12-09: confirmed in part: forms page lists OT_243_K1_V27_r1 and V16_r4 as held; examiner page (updated 27.11.2026) states no notice period. Open item: held forms link ends blanketid, page read ends taotlused-blanketid; notification address and periods rest on EDD wording",
-   "lastAttempt": "2026-12-09"
-  },
-  "FI": {
-   "lastChecked": "2026-12-09",
-   "status": "2026-12-09: confirmed: Traficom designation page (14/7 days, form) and examiners page (11 Sep 2026, reports to kirjaamo) agree with held",
-   "lastAttempt": "2026-12-09"
-  },
-  "FR": {
-   "lastChecked": "2026-12-09",
-   "status": "2026-12-09: confirmed: non-French examiners page (updated 26 Nov 2026) and Procedures for Examiners v2.0 (01/10/2026) agree with held notice and report periods. Open item: French TRE guide and forms page rotation pending",
-   "lastAttempt": "2026-12-09"
-  },
-  "DE": {
-   "lastChecked": "2026-12-09",
-   "status": "2026-12-09: confirmed: LBA foreign examiners page and familiarization page agree (testnotifications@lba.de, in time); multi-pilot report page dated 08.09.2025; test notification download page dated 03.06.2025",
-   "lastAttempt": "2026-12-09"
-  },
-  "GR": {
-   "lastChecked": "2026-12-10",
-   "status": "2026-12-10: difference drafted for approval: HCAA I.N.N LIC 01/2023 (designation, 10 days booking, changes up to 3 days prior) and 03/2023 (ATPL skill test application at least 3 weeks before) are not held in the app. PEL-FCL 800 Rev 2 (09/01/2024) seen. Open item: notification page node/451, forms page and PEL-FCL 540 rotation pending (540 LAST CHECKED 28 Nov 2026)",
-   "lastAttempt": "2026-12-10"
-  },
-  "HU": {
-   "lastChecked": "2026-12-10",
-   "status": "2026-12-10: partial: eHivatal examiner page read, registration email exam@ekm.gov.hu agrees; no notice period on that page. Open item: Flight Examiner’s Handbook rotation pending; 48-hour notice rests on EDD wording",
-   "lastAttempt": "2026-12-10"
-  },
-  "IS": {
-   "lastChecked": "2026-12-11",
-   "status": "2026-12-11: confirmed in part: transport authority forms page lists LF-1.240 (fcl@icetra.is), consistent with held; LF-483 still listed (reported earlier). Open item: notice period and examiner@icetra.is rest on EDD wording",
-   "lastAttempt": "2026-12-11"
-  },
-  "LI": {
-   "lastChecked": "2026-12-10",
-   "status": "2026-12-10: confirmed in part: FOCA examiners page lists Examination Guide Aeroplane Version 3.7 (1 September 2026); FOCA forms page (copy retrieved 2026-11-30) shows 60.530 dated 10 July 2025; neither page mentions Liechtenstein",
-   "lastAttempt": "2026-12-10"
-  },
-  "LV": {
-   "lastChecked": "2026-12-10",
-   "status": "2026-12-10: confirmed: Application and report forms page (updated 30.07.2026) and examiners page (updated 18.09.2026) agree with held notice, approval and report wording",
-   "lastAttempt": "2026-12-10"
-  },
-  "LT": {
-   "lastChecked": "2026-12-13",
-   "status": "2026-12-13: open item: tka.lt examiner page, forms page and briefing PDF returned a client error to the fetch tool; held items unchanged, PR-PEL-04 Issue 4 LAST CHECKED 30 Nov 2026",
-   "lastAttempt": "2026-12-13"
-  },
-  "LU": {
-   "lastChecked": "2026-12-10",
-   "status": "2026-12-10: confirmed in part: DAC non-Luxembourg examiner page (03.03.2026) and FAQ (48 hours advance notice) agree with held. Open item: DAC-LIC 111 and 401 PDFs have no readable text to the fetch tool",
-   "lastAttempt": "2026-12-10"
-  },
-  "MT": {
-   "lastChecked": "2026-12-13",
-   "status": "2026-12-13: confirmed: PEL Notices page lists PEL 66 Version 12 and PEL 49 Version 11, PEL 66 header dated 27.07.2026, forms page lists TM/CAD/0141 Issue 2, same as held. Forms page also lists TM/CAD/0161 Issue 22. Open item: PEL 49 text LAST CHECKED at earlier reading",
-   "lastAttempt": "2026-12-13"
-  },
-  "NL": {
-   "lastChecked": "2026-12-10",
-   "status": "2026-12-10: confirmed: Briefing EU examiners (non-Dutch) June 2025 (7 days, notification@ilent.nl) agrees (page copy retrieved 2026-12-07). Open item: ILT FAQ and Dutch-language pages rotation pending",
-   "lastAttempt": "2026-12-10"
-  },
-  "NO": {
-   "lastChecked": "2026-12-11",
-   "status": "2026-12-11: confirmed in part: NOTEX 2025/1 page (72 hours, all tests) and examiner forms list (copy retrieved 2026-11-11) agree with held. Open item: NF-1094 date on the English form page (18.02.2013) differs from the Norwegian list (01.10.2026); Flight Examiner Handbook LAST CHECKED at earlier reading",
-   "lastAttempt": "2026-12-11"
-  },
-  "PL": {
-   "lastChecked": "2026-12-14",
-   "status": "2026-12-14: confirmed: ULC Non-Polish examiner page now dated 22.11.2026 (earlier reading 20.08.2026); it states no notice period or report deadline and links the EDD (2026Q3 copy) and report forms, so held wording stands. Open item: report forms page rotation pending",
-   "lastAttempt": "2026-12-14"
-  },
-  "PT": {
-   "lastChecked": "2026-12-11",
-   "status": "2026-12-11: open item: anac.pt returned a client error to the fetch tool today (handbook PDF, handbook page, forms page, authorisations page); held items unchanged; handbook Revision 1 LAST CHECKED 30 Nov 2026",
-   "lastAttempt": "2026-12-11"
-  },
-  "RO": {
-   "lastChecked": "2026-12-08",
-   "status": "2026-12-14: open item: site refused automated access (caa.ro/en/pages/straini shows a human-verification prompt); held items unchanged",
-   "lastAttempt": "2026-12-14"
-  },
-  "SK": {
-   "lastChecked": "2026-12-11",
-   "status": "2026-12-11: confirmed: forms page lists F448-B v4 (updated 28.05.2025), F052-B v10 and F097-B v2 as held; English examiners page still links the January 2024 procedure and F093-B v8, as noted in the app. Open item: procedure PDF and F448-B text rotation pending",
-   "lastAttempt": "2026-12-11"
-  },
-  "SI": {
-   "lastChecked": "2026-12-11",
-   "status": "2026-12-11: confirmed: Foreign examiners pages (English and Slovene) agree with held notice (5 and 3 working days), second attempt and report wording. Open item: web form and forms FCL.APL-166 / 203 rotation pending",
-   "lastAttempt": "2026-12-11"
-  },
-  "ES": {
-   "lastChecked": "2026-12-14",
-   "status": "2026-12-14: partial: AESA guide LIC-PVLO-P01-GU01 Ed_02 read (page copy retrieved 2026-12-09): for other authorities it points to the EDD; aeroplane flight test page shows no rule for examiners of another authority. Open item: Flight Examiners page waited on a fetch permission; F10E Ed_02 LAST CHECKED 2026-12-08; notice period and address LAST CHECKED 30 Nov 2026",
-   "lastAttempt": "2026-12-14"
-  },
-  "SE": {
-   "lastChecked": "2026-12-11",
-   "status": "2026-12-11: confirmed in part: briefing page (updated 2026-11-13) agrees with held notification, AoC and form submission wording; forms and contact sub-pages (2025-10-31) agree. Open item: conduct of skill tests sub-page returned a client error",
-   "lastAttempt": "2026-12-11"
-  },
-  "CH": {
-   "lastChecked": "2026-12-12",
-   "status": "2026-12-12: partial: FOCA flight-examination landing page read (links to forms and checklists pages only); sub-pages rotation pending; earlier drafted difference (see 2026-12-01 draft) remains awaiting approval",
-   "lastAttempt": "2026-12-12"
-  },
-  "UK": {
-   "held": "CAA web page 'Test notification requirements' (online form SRG2126 v1, 09-Oct-2023); Doc 24(A) v6 email; IN-2016/003",
-   "lastChecked": "2026-12-09",
-   "status": "2026-12-09: CAA page now directs skill-test notification to online form SRG2126; Doc 24(A) v6 still gives testnotifications@caa.co.uk; IN-2016/003 gives testnotification@caa.co.uk. Conflict shown in app. Open: whether non-UK examiners use the form or the email, and notice period for LPC/AoC (page silent)",
-   "lastAttempt": "2026-12-09"
-  }
- }
 }
