@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "2026-12-16b",
+  "contentVersion": "2026-12-16c",
   "checkedDate": "2026-12-16",
   "eddIssue": "2026/Q4",
   "atEasa": "**No autothrottle rule.** The raw-data ILS is “manually, without flight director” only; brief your policy and note it on the form. Manual flight (3.1): no autopilot, no autothrust. EASA FEM Module 5.1 (V2021.1) gives no autothrust rule for items 3.8.3.1, 3.8.3.4 or 4.4, and does not say what to do if autothrust engages in a go-around.",
@@ -287,6 +287,22 @@
       ],
       "forms": [
         {
+          "title": "DOWNLOAD FORM: FO_LFA_ACW_045 type rating revalidation / renewal (2023)",
+          "url": "https://www.austrocontrol.at/jart/prj3/ac/data/dokumente/FO_LFA_ACW_045_EN_2023-03-23_1303256.pdf"
+        },
+        {
+          "title": "DOWNLOAD FORM: FO_LFA_ACW_036 type rating issue (2023)",
+          "url": "https://www.austrocontrol.at/jart/prj3/ac/data/dokumente/FO_LFA_ACW_036_EN_2023-03-23_1303610.pdf"
+        },
+        {
+          "title": "DOWNLOAD FORM: FO_LFA_ACW_131 EBT revalidation / renewal (2026)",
+          "url": "https://www.austrocontrol.at/jart/prj3/ac/data/dokumente/FO_LFA_ACW_131_EN_2026-06-03_0906867.pdf"
+        },
+        {
+          "title": "DOWNLOAD FORM: FO_LFA_ACW_114 combined LPC/OPC, commercial operators (2022)",
+          "url": "https://www.austrocontrol.at/jart/prj3/ac/data/dokumente/FO_LFA_ACW_114_2022-04-20_090448.pdf"
+        },
+        {
           "title": "The forms can be obtained from the Austro Control PART-FCL forms page (the page lists forms in German; English versions have the suffix _EN in the PDF name).",
           "url": "https://www.austrocontrol.at/piloten/pilotenlizenzen/formulare_part-fcl"
         },
@@ -297,22 +313,6 @@
         {
           "title": "Forms page (link as printed in EASA EDD 2026/Q4, section 5)",
           "url": "https://www.austrocontrol.at/jart/prj3/ac/main.jart?rel=en&reserve-mode=active&content-id=1364056485231&dokument_db_kategorie_id=1364056484999"
-        },
-        {
-          "title": "Type Rating MP(A) or SP(A) complex HPA - Revalidation/Renewal",
-          "url": "https://www.austrocontrol.at/jart/prj3/ac/data/dokumente/FO_LFA_ACW_045_EN_2023-03-23_1303256.pdf"
-        },
-        {
-          "title": "Type Rating MP(A) - Issuance",
-          "url": "https://www.austrocontrol.at/jart/prj3/ac/data/dokumente/FO_LFA_ACW_036_EN_2023-03-23_1303610.pdf"
-        },
-        {
-          "title": "EBT TR MP(A) Revalidation/Renewal",
-          "url": "https://www.austrocontrol.at/jart/prj3/ac/data/dokumente/FO_LFA_ACW_131_EN_2026-06-03_0906867.pdf"
-        },
-        {
-          "title": "Combined LPC/OPC Check form for commercial operators",
-          "url": "https://www.austrocontrol.at/jart/prj3/ac/data/dokumente/FO_LFA_ACW_114_2022-04-20_090448.pdf"
         },
         {
           "title": "Flight examiners page (Austro Control)",
@@ -768,6 +768,10 @@
       ],
       "forms": [
         {
+          "title": "DOWNLOAD FORM: ST/LPC/ATP/MP multi-pilot skill test / proficiency check (Issue 05, 04/11/2022)",
+          "url": "https://www.caa.bg/sites/default/files/uploads/ST%20ATPL-MP-%D0%98%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5%2005-04.11.22_0.pdf"
+        },
+        {
           "title": "The application forms can be obtained here",
           "url": "https://caa.bg/en/category/311/2641"
         },
@@ -782,10 +786,6 @@
         {
           "title": "Bulgarian CAA examiners page (list of examiners, forms, flight examiners manual; checked 30 Nov 2026)",
           "url": "https://www.caa.bg/en/category/308"
-        },
-        {
-          "title": "Skill test or proficiency check for ATPL/MPL/MULTI-PILOT AEROPLANES and single-pilot high-performance complex aeroplanes (ST_ATPL_MP, Issue 05, 04.11.2022)",
-          "url": "https://www.caa.bg/sites/default/files/uploads/ST%20ATPL-MP-%D0%98%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5%2005-04.11.22_0.pdf"
         },
         {
           "title": "Assessment of competency FE/TRE/SFE/CRE/IRE/FIE/SENIOR EXAMINER (AoC_Examiner, 15.08.2022)",
@@ -954,6 +954,10 @@
       ],
       "forms": [
         {
+          "title": "DOWNLOAD FORM: LIC-FRM-256-276-313 application and report form (Rev 8, 05/01/2023)",
+          "url": "https://www.ccaa.hr/en/file/6ca47526dd1e89374fe5414ed83c8de8"
+        },
+        {
           "title": "The forms can be obtained from the CCAA here.",
           "url": "https://www.ccaa.hr/en/forms-72237"
         }
@@ -1116,20 +1120,20 @@
       ],
       "forms": [
         {
+          "title": "DOWNLOAD FORM: LIC-056 multi-pilot training, skill test or proficiency check",
+          "url": "https://www.mcw.gov.cy/mcw/DCA/DCA.nsf/All/D9D4389C6387C5A0C2257930002B3C15/$file/LIC-056_MPA%20and%20SP%20HPCA%20Training,%20Skill%20Test%20or%20Proficiency%20Check%20for%20ATPL,%20MPL%20and%20Type%20Rating.pdf"
+        },
+        {
+          "title": "DOWNLOAD FORM: LIC-055 examiner's report",
+          "url": "https://www.mcw.gov.cy/mcw/DCA/DCA.nsf/All/D9D4389C6387C5A0C2257930002B3C15/$file/LIC-055_Examiners%20Report%20-%20for%20Class,%20Type,%20Instrument%20Ratings%20and%20ATPL%20Skill%20Test%20,Proficiency%20Check.pdf"
+        },
+        {
           "title": "The forms can be obtained here.",
           "url": "http://www.mcw.gov.cy/mcw/DCA/DCA.nsf/All/D9D4389C6387C5A0C2257930002B3C15?OpenDocument"
         },
         {
           "title": "AIC AIC_C_011_2025-Limitation of examiner’s privileges (Check Department's official website for the published AICs - Link here)",
           "url": ""
-        },
-        {
-          "title": "LIC-055 Examiners Report - for Class, Type, Instrument Ratings and ATPL Skill Test ,Proficiency Check (AUG2017)",
-          "url": "https://www.mcw.gov.cy/mcw/DCA/DCA.nsf/All/D9D4389C6387C5A0C2257930002B3C15/$file/LIC-055_Examiners%20Report%20-%20for%20Class,%20Type,%20Instrument%20Ratings%20and%20ATPL%20Skill%20Test%20,Proficiency%20Check.pdf"
-        },
-        {
-          "title": "LIC-056 MPA and SP HPCA Training, Skill Test or Proficiency Check for ATPL, MPL and Type Rating (AUG2017)",
-          "url": "https://www.mcw.gov.cy/mcw/DCA/DCA.nsf/All/D9D4389C6387C5A0C2257930002B3C15/$file/LIC-056_MPA%20and%20SP%20HPCA%20Training,%20Skill%20Test%20or%20Proficiency%20Check%20for%20ATPL,%20MPL%20and%20Type%20Rating.pdf"
         },
         {
           "title": "LIC-012 Application for Revalidation, Renewal of SPA or MPA Class or Type Rating (Aeroplanes) (AUG2017)",
@@ -1326,6 +1330,14 @@
       ],
       "forms": [
         {
+          "title": "DOWNLOAD FORM: CAA-F-ZLP-024 application and report form (Rev 3)",
+          "url": "https://www.caa.gov.cz/wp-content/uploads/2026/01/Application-and-Report-Form-ATPLA-MPL-Training-Skill-Test-and-Proficiency-check-for-Multi-pilot-aeroplanes-and-single-high-perfor.pdf"
+        },
+        {
+          "title": "DOWNLOAD FORM: Examiner report: failed test or check",
+          "url": "https://www.caa.gov.cz/wp-content/uploads/2025/10/Examiner-Report-Form-Failure-of-Flight-Test-or-Check.pdf"
+        },
+        {
           "title": "The forms can be obtained at",
           "url": "https://www.caa.cz/zpusobilost-leteckeho-personalu/examinatori/"
         },
@@ -1336,14 +1348,6 @@
         {
           "title": "CAA CZ Examiners page (English)",
           "url": "https://www.caa.gov.cz/en/aviation-personnel/examiners/"
-        },
-        {
-          "title": "CAA CZ application and report form: ATPL(A), MPL, training, skill test and proficiency check for multi-pilot aeroplanes (English)",
-          "url": "https://www.caa.gov.cz/wp-content/uploads/2026/01/Application-and-Report-Form-ATPLA-MPL-Training-Skill-Test-and-Proficiency-check-for-Multi-pilot-aeroplanes-and-single-high-perfor.pdf"
-        },
-        {
-          "title": "CAA CZ examiner report form: failure of flight test or check",
-          "url": "https://www.caa.gov.cz/wp-content/uploads/2025/10/Examiner-Report-Form-Failure-of-Flight-Test-or-Check.pdf"
         },
         {
           "title": "CAA CZ form CAA-F-ZLP-001-025, Temporary Permission to Exercise Privileges",
@@ -1689,6 +1693,10 @@
       ],
       "forms": [
         {
+          "title": "DOWNLOAD FORM: OT_243_K1_V27 multi-pilot application and report form (27/02/2025)",
+          "url": "https://www.transpordiamet.ee/sites/default/files/documents/2025-02/OT_243_K1_V27_r1_ATPL-A%20MPL%20MPA%20and%20SP%20HPA%20comp.%20skill%20test%20or%20prof.%20check%20(1).pdf"
+        },
+        {
           "title": "The forms can be obtained here.",
           "url": "https://www.transpordiamet.ee/uudised-ametist-ja-kontakt/dokumendid/blanketid#kontrollpiloot"
         },
@@ -1855,6 +1863,10 @@
         }
       ],
       "forms": [
+        {
+          "title": "DOWNLOAD FORM: LU3222e multi-pilot report form (12/2025)",
+          "url": "https://lomakkeet.traficom.fi/LU3222e"
+        },
         {
           "title": "The forms can be obtained here.",
           "url": "https://www.traficom.fi/en/transport/aviation/flight-and-language-examiners"
@@ -2150,6 +2162,18 @@
         }
       ],
       "forms": [
+        {
+          "title": "DOWNLOAD FORM: 01FORMEXA type rating report, full simulator session",
+          "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/01FORMEXA_TRF.pdf"
+        },
+        {
+          "title": "DOWNLOAD FORM: 01FORMEXA simplified (session interrupted for reasons independent of the candidate)",
+          "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/01formexa_trf_formulaire_simplifie.pdf"
+        },
+        {
+          "title": "DOWNLOAD FORM: 01FORMEXA ATPL(A) test report",
+          "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/01FORMEXA_0.pdf"
+        },
         {
           "title": "Aeroplanes forms",
           "url": "https://www.ecologie.gouv.fr/politiques-publiques/pilotes-avions-examinateurs"
@@ -2852,6 +2876,10 @@
       ],
       "forms": [
         {
+          "title": "DOWNLOAD FORM: LBA 120 multi-pilot aeroplane test report",
+          "url": "https://www.lba.de/SharedDocs/Downloads/DE/L/L3/03_01_01_A_120_E_TR_MPA_SP_complex_HPA.pdf?__blob=publicationFile&v=8"
+        },
+        {
           "title": "LBA examiner report forms for aeroplanes in English (the multi-pilot report is form 120, \"TR MPA and SP complex HPA / ATPL / MPL\", last updated 08.09.2025 on the page)",
           "url": "https://www.lba.de/DE/Luftfahrtpersonal/Pruefer/Formulare/03_01_01_Tab_Flugzeuge_E.html"
         },
@@ -3021,6 +3049,14 @@
         }
       ],
       "forms": [
+        {
+          "title": "DOWNLOAD FORM: PEL-FCL 540 multi-pilot SKILL TEST (Rev 2)",
+          "url": "https://hcaa.gov.gr/sites/default/files/documents/pel-fcl-540-multi-pilot-aeroplanes-single-pilot-high-performance-complex-aeroplanes_5.pdf"
+        },
+        {
+          "title": "DOWNLOAD FORM: PEL-FCL 540 multi-pilot REVALIDATION / RENEWAL (Rev 2)",
+          "url": "https://hcaa.gov.gr/sites/default/files/documents/pel-fcl-540-multi-pilot-aeroplanes-single-pilot-high-performance-complex-aeroplanes_6.pdf"
+        },
         {
           "title": "The forms can be obtained here.",
           "url": "https://hcaa.gov.gr/en/flight-crew-licensing-forms"
@@ -3205,6 +3241,10 @@
       ],
       "forms": [
         {
+          "title": "DOWNLOAD FORM: HUN CAA/FCL/A/03 TR and ATPL(A) report (01/04/2026)",
+          "url": "https://kozlekedesihatosag.kormany.hu/documents/66246/179907/HUN+CAA_FCL_A_03_TR_ATPL%28A%29.pdf/e14c3c65-0402-1702-24d4-3393d78f09d2?t=1606729293064&download=true"
+        },
+        {
           "title": "The forms can be obtained from the online administration interface (eHivatal).",
           "url": ""
         },
@@ -3383,6 +3423,10 @@
         }
       ],
       "forms": [
+        {
+          "title": "DOWNLOAD FORM: LF-1.240 multi-pilot training and test/check form (version 11)",
+          "url": "https://assets.ctfassets.net/8k0h54kbe6bj/4L2tIMQFu5ypWRgWNUWB5d/2e0f243b1e1409db9acbc401e5676956/LF-1.240_v11.pdf"
+        },
         {
           "title": "The forms can be obtained here.",
           "url": "https://island.is/en/o/transport-authority/transport-authority-forms"
@@ -4258,6 +4302,10 @@
       ],
       "forms": [
         {
+          "title": "DOWNLOAD FORM: Multi-pilot application and report form (updated 11/02/2026)",
+          "url": "https://www.caa.gov.lv/en/media/2956/download?attachment"
+        },
+        {
           "title": "The forms can be obtained here.",
           "url": "https://www.caa.gov.lv/en/personnel-licensing"
         },
@@ -4342,6 +4390,10 @@
         }
       ],
       "forms": [
+        {
+          "title": "DOWNLOAD FORM: FOCA 60.530 multi-pilot report form (Swiss procedures)",
+          "url": "https://www.bazl.admin.ch/dam/en/sd-web/Jsbh7mBGzaRW/60.530.pdf"
+        },
         {
           "title": "Use Swiss procedures",
           "url": ""
@@ -4501,6 +4553,10 @@
         }
       ],
       "forms": [
+        {
+          "title": "DOWNLOAD FORM: A4 multi-pilot application and report form",
+          "url": "https://tka.lt/wp-content/uploads/2019/07/A4-ATPLA-MPLA-Type-rating-2.pdf"
+        },
         {
           "title": "The forms can be obtained here.",
           "url": "https://tka.lt/oro-transportas/katalogas/application-and-report-forms/?lang=en"
@@ -4681,12 +4737,12 @@
       ],
       "forms": [
         {
-          "title": "The forms can be obtained from the DAC website here.",
-          "url": "https://guichet.public.lu/en/citoyens/formulaires/aviation-licence.html"
+          "title": "DOWNLOAD FORM: DAC-LIC 111-16 multi-pilot skill test / proficiency check",
+          "url": "https://guichet.public.lu/dam-assets/catalogue-formulaires/aviation/licence/emission-revalidation-renouvellement-fcl/avion/atpl-mpl-tr-training-skill-test-prof-check/form-111-16-atpl-mpl-tr-training-epreuve-pratique-verification-competence-en.pdf"
         },
         {
-          "title": "MPA/SPHPCA form DAC-LIC 111-16 for ATPL/MPL type rating skill test and proficiency check (the link may show an earlier revision than rev. 12, Nov 2024)",
-          "url": "https://guichet.public.lu/dam-assets/catalogue-formulaires/aviation/licence/emission-revalidation-renouvellement-fcl/avion/atpl-mpl-tr-training-skill-test-prof-check/form-111-16-atpl-mpl-tr-training-epreuve-pratique-verification-competence-en.pdf"
+          "title": "The forms can be obtained from the DAC website here.",
+          "url": "https://guichet.public.lu/en/citoyens/formulaires/aviation-licence.html"
         },
         {
           "title": "Procedure DAC-LIC 111 (PDF links are on the DAC page for non-Luxembourgish examiners)",
@@ -4891,6 +4947,10 @@
         }
       ],
       "forms": [
+        {
+          "title": "DOWNLOAD FORM: TM/CAD/0161 multi-pilot application and report form (Issue 22)",
+          "url": "https://www.transport.gov.mt/TMCAD-161-Issue-22-EASA-application-form-for-the-MPA-Proficiency-Check-GDPR.pdf-f11437"
+        },
         {
           "title": "The forms can be obtained from the Transport Malta website",
           "url": "http://www.transport.gov.mt/aviation"
@@ -6291,6 +6351,10 @@
       ],
       "forms": [
         {
+          "title": "DOWNLOAD FORM: NF-1028 multi-pilot type rating form (version 7.2, 06/2026)",
+          "url": "https://www.luftfartstilsynet.no/globalassets/dokumenter/skjema/sertifikat-og-rettigheter/fixed-wingfly/nf-1028-atpl-aeroplane-type-rating-multi-pilot-aeroplanes...-ver.-7.2-06-2026.pdf"
+        },
+        {
           "title": "The forms can be obtained by clicking this link here.",
           "url": ""
         },
@@ -6720,6 +6784,10 @@
       ],
       "forms": [
         {
+          "title": "DOWNLOAD FORM: Form 03.3 multi-pilot skill test / proficiency check, Polish and English (v6, 01/07/2024)",
+          "url": "https://ulc.gov.pl/_download/personel_lotniczy/komisja-egzaminacyjna/03.3_FCL_samoloty_MP_oraz_COMPLEX_HPA_SP_-_ST_PC_ATPL_MPL_TR_v6.pdf"
+        },
+        {
           "title": "The forms can be obtained here.",
           "url": "https://ulc.gov.pl/en/flight-crew/report-forms"
         },
@@ -7099,6 +7167,14 @@
       ],
       "forms": [
         {
+          "title": "DOWNLOAD FORM: Form 8.2.6.1.21 multi-pilot skill test / proficiency check (Rev 3)",
+          "url": "https://www.anac.pt/SiteCollectionDocuments/Pessoal_Aeronautico/8.2.6.1.21_form_edit%20(EN).pdf"
+        },
+        {
+          "title": "DOWNLOAD FORM: Form 8.2.6.1.115 Evidence-Based Training",
+          "url": "https://www.anac.pt/SiteCollectionDocuments/Pessoal_Aeronautico/8.2.6.1.115_form_edit%20(EN)_rev%200.pdf"
+        },
+        {
           "title": "The forms can be obtained here",
           "url": "https://www.anac.pt/vPT/PessoalAeronautico/Formularios/Paginas/Formularios.aspx"
         },
@@ -7121,14 +7197,6 @@
         {
           "title": "Portal dos Examinadores",
           "url": "https://casr.anac.pt/login/"
-        },
-        {
-          "title": "Skill Test or Proficiency Check Multi-Pilot Aeroplane PBN - Form 8.2.6.1.21, rev.3",
-          "url": "https://www.anac.pt/SiteCollectionDocuments/Pessoal_Aeronautico/8.2.6.1.21_form_edit%20(EN).pdf"
-        },
-        {
-          "title": "Evidence-Based Training - Form 8.2.6.1.115",
-          "url": "https://www.anac.pt/SiteCollectionDocuments/Pessoal_Aeronautico/8.2.6.1.115_form_edit%20(EN)_rev%200.pdf"
         },
         {
           "title": "Examiner Assessment of Competence - Form 8.2.6.1.79, rev.1",
@@ -7398,12 +7466,12 @@
       ],
       "forms": [
         {
-          "title": "The forms can be obtained at",
-          "url": "https://www.caa.ro/en/pages/teste-de-indemanare%20"
+          "title": "DOWNLOAD FORM: A90 multi-pilot skill test form, English (2026)",
+          "url": "https://www.caa.ro/uploads/pages/A90%20-%20(A)%20ATPL%20%20TR%20MPA%20Skill%20test%20EN%202026.pdf"
         },
         {
-          "title": "MPA and SPHPCA skill test and proficiency check form, code T-ATPL_MPL_MPA_TR(A) (English version: A90)",
-          "url": "https://www.caa.ro/uploads/pages/A90%20-%20(A)%20ATPL%20%20TR%20MPA%20Skill%20test%20EN%202026.pdf"
+          "title": "The forms can be obtained at",
+          "url": "https://www.caa.ro/en/pages/teste-de-indemanare%20"
         },
         {
           "title": "A91 - (A) ATPL,TR, MPA Skill test Ro 2026",
@@ -7416,10 +7484,6 @@
         {
           "title": "Skill-test forms page (updated 30/07/2026)",
           "url": "https://www.caa.ro/ro/pages/teste-de-indemanare%20"
-        },
-        {
-          "title": "A90 - (A) ATPL TR MPA Skill test EN 2026 (English)",
-          "url": "https://www.caa.ro/uploads/pages/A90%20-%20(A)%20ATPL%20%20TR%20MPA%20Skill%20test%20EN%202026.pdf"
         },
         {
           "title": "A100 - (A) TRI & SFI test 2026",
@@ -7592,6 +7656,10 @@
         }
       ],
       "forms": [
+        {
+          "title": "DOWNLOAD FORM: F052-B v10 multi-pilot application and report form, English",
+          "url": "https://letectvo.nsat.sk/wp-content/uploads/sites/2/2024/03/F052-B_v10-APPLICATION-AND-REPORT-FORM-%E2%80%93-ATPL-MPL-TYPE-RATINGTRAINING-SKILL-TEST-AND-PROFICIENCY-CHECK-FOR-IRs.pdf"
+        },
         {
           "title": "The forms can be obtained here.",
           "url": "https://letectvo.nsat.sk/letecky-personal-2/examinatori/formulare/"
@@ -7847,6 +7915,18 @@
         }
       ],
       "forms": [
+        {
+          "title": "DOWNLOAD FORM: FCL.APL-156 type rating revalidation application (Word)",
+          "url": "https://www.caa.si/files/www%20-%20FCL/Licence%20/%20Personnel%20Licences/EASA%20licence/Letalo%20/%20Aeroplane/Ratingi%20/%20Ratings/Vloga%20za%20podalj%C5%A1anje%20TR%20MPA%20in%20SPA(HPA)(COMPL).docx"
+        },
+        {
+          "title": "DOWNLOAD FORM: FCL.APL-216 type rating renewal application (Word)",
+          "url": "https://www.caa.si/files/www%20-%20FCL/Licence%20/%20Personnel%20Licences/EASA%20licence/Letalo%20/%20Aeroplane/Ratingi%20/%20Ratings/Vloga%20za%20obnovo%20ratinga%20za%20tip%20letala%20(MPA-SPA(HPA)COMPL)).docx"
+        },
+        {
+          "title": "DOWNLOAD FORM: FCL.APL-162 type rating issue application (Word)",
+          "url": "https://www.caa.si/files/www%20-%20FCL/Licence%20/%20Personnel%20Licences/EASA%20licence/Letalo%20/%20Aeroplane/Ratingi%20/%20Ratings/Vloga%20za%20izdajo%20ratinga%20za%20tip%20letala%20(MPA-SPA(HPA)(COMPL)).docx"
+        },
         {
           "title": "Application forms are published on CAA website and can be obtained here: LINK",
           "url": ""
@@ -8868,16 +8948,16 @@
       ],
       "forms": [
         {
-          "title": "Forms (admin.ch)",
-          "url": "https://www.bazl.admin.ch/en/forms-pilot-licences"
-        },
-        {
-          "title": "MPA – form 60.530 (TR MP and ATPL EASA)",
+          "title": "DOWNLOAD FORM: FOCA 60.530 multi-pilot TR and ATPL report form (07/2025)",
           "url": "https://www.bazl.admin.ch/dam/en/sd-web/Jsbh7mBGzaRW/60.530.pdf"
         },
         {
-          "title": "SPHPCA – form 60.526 (TR SP coml HPA EASA)",
+          "title": "DOWNLOAD FORM: FOCA 60.526 single-pilot complex HPA report form",
           "url": "https://www.bazl.admin.ch/dam/en/sd-web/MnpIft0vx-5m/60.526.pdf"
+        },
+        {
+          "title": "Forms (admin.ch)",
+          "url": "https://www.bazl.admin.ch/en/forms-pilot-licences"
         },
         {
           "title": "FOCA form 60.532 (ATPL skill-test delegation request)",
@@ -11015,6 +11095,14 @@
       ],
       "forms": [
         {
+          "title": "DOWNLOAD FORM: SRG1158 multi-pilot skill test / proficiency check (Issue 9, June 2024)",
+          "url": "https://www.caa.co.uk/publication/download/22241"
+        },
+        {
+          "title": "DOWNLOAD FORM: SRG2199 examiner's report, aeroplane (Issue 02, April 2021)",
+          "url": "https://www.caa.co.uk/publication/download/14340"
+        },
+        {
           "title": "UK CAA Standards Document 24(A)",
           "url": "https://www.caa.co.uk/our-work/publications/documents/content/standards-document-24-a/"
         },
@@ -11025,14 +11113,6 @@
         {
           "title": "UK CAA - Test notification requirements (web page)",
           "url": "https://www.caa.co.uk/commercial-industry/pilot-licences/applications/test-notification-requirements/"
-        },
-        {
-          "title": "SRG1158 - MPA and SP HPCA Training, Skill Test or Proficiency Check for ATPL, MPL and Type Ratings (Issue 9, June 2024)",
-          "url": "https://www.caa.co.uk/publication/download/22241"
-        },
-        {
-          "title": "SRG2199 - Examiners Report (Aeroplane) for Class, Type, Instrument Ratings and ATPL Skills Test (Issue 02, April 2021)",
-          "url": "https://www.caa.co.uk/publication/download/14340"
         },
         {
           "title": "SRG1100 - Temporary Certificate of Licence Privileges for Ratings and Certificates (14.1.5, 14.2)",
