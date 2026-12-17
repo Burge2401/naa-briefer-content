@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "2026-12-17c",
+  "contentVersion": "2026-12-17d",
   "checkedDate": "2026-12-17",
   "eddIssue": "2026/Q4",
   "atEasa": "**No autothrottle rule.** The raw-data ILS is “manually, without flight director” only; brief your policy and note it on the form. Manual flight (3.1): no autopilot, no autothrust. EASA FEM Module 5.1 (V2021.1) gives no autothrust rule for items 3.8.3.1, 3.8.3.4 or 4.4, and does not say what to do if autothrust engages in a go-around.",
@@ -7913,15 +7913,15 @@
       "forms": [
         {
           "title": "DOWNLOAD FORM: FCL.APL-156 type rating revalidation application (Word)",
-          "url": "https://www.caa.si/files/www%20-%20FCL/Licence%20/%20Personnel%20Licences/EASA%20licence/Letalo%20/%20Aeroplane/Ratingi%20/%20Ratings/Vloga%20za%20podalj%C5%A1anje%20TR%20MPA%20in%20SPA(HPA)(COMPL).docx"
+          "url": "https://www.caa.si/files/www%20-%20FCL/Licence%20/%20Personnel%20Licences/EASA%20licence/Letalo%20/%20Aeroplane/Ratingi%20/%20Ratings/Vloga%20za%20podalj%C5%A1anje%20TR%20MPA%20in%20SPA%28HPA%29%28COMPL%29.docx"
         },
         {
           "title": "DOWNLOAD FORM: FCL.APL-216 type rating renewal application (Word)",
-          "url": "https://www.caa.si/files/www%20-%20FCL/Licence%20/%20Personnel%20Licences/EASA%20licence/Letalo%20/%20Aeroplane/Ratingi%20/%20Ratings/Vloga%20za%20obnovo%20ratinga%20za%20tip%20letala%20(MPA-SPA(HPA)COMPL)).docx"
+          "url": "https://www.caa.si/files/www%20-%20FCL/Licence%20/%20Personnel%20Licences/EASA%20licence/Letalo%20/%20Aeroplane/Ratingi%20/%20Ratings/Vloga%20za%20obnovo%20ratinga%20za%20tip%20letala%20%28MPA-SPA%28HPA%29COMPL%29%29.docx"
         },
         {
           "title": "DOWNLOAD FORM: FCL.APL-162 type rating issue application (Word)",
-          "url": "https://www.caa.si/files/www%20-%20FCL/Licence%20/%20Personnel%20Licences/EASA%20licence/Letalo%20/%20Aeroplane/Ratingi%20/%20Ratings/Vloga%20za%20izdajo%20ratinga%20za%20tip%20letala%20(MPA-SPA(HPA)(COMPL)).docx"
+          "url": "https://www.caa.si/files/www%20-%20FCL/Licence%20/%20Personnel%20Licences/EASA%20licence/Letalo%20/%20Aeroplane/Ratingi%20/%20Ratings/Vloga%20za%20izdajo%20ratinga%20za%20tip%20letala%20%28MPA-SPA%28HPA%29%28COMPL%29%29.docx"
         },
         {
           "title": "Application forms are published on CAA website and can be obtained here: LINK",
