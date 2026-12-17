@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "2026-12-17e",
+  "contentVersion": "2026-12-17f",
   "checkedDate": "2026-12-17",
   "eddIssue": "2026/Q4",
   "atEasa": "**No autothrottle rule.** The raw-data ILS is “manually, without flight director” only; brief your policy and note it on the form. Manual flight (3.1): no autopilot, no autothrust. EASA FEM Module 5.1 (V2021.1) gives no autothrust rule for items 3.8.3.1, 3.8.3.4 or 4.4, and does not say what to do if autothrust engages in a go-around.",
@@ -159,6 +159,23 @@
       "name": "Austria",
       "source": "EDD 2026/Q4 §3.1",
       "sections": [
+        {
+          "title": "How much notice?",
+          "items": [
+            {
+              "text": "SKILL TEST (LST): 48 hours, including ATPL.",
+              "ref": null
+            },
+            {
+              "text": "PROFICIENCY CHECK (LPC): no period stated in the sources read.",
+              "ref": null
+            },
+            {
+              "text": "AoC: initial: 48 hours; later AoC: no period stated in the sources read.",
+              "ref": "Summary, not a quotation. EDD 2026/Q4 §3.1. Updated 17 Dec 2026"
+            }
+          ]
+        },
         {
           "title": "Notification",
           "items": [
@@ -325,6 +342,23 @@
       "name": "Belgium",
       "source": "EDD 2026/Q4 §3.2",
       "sections": [
+        {
+          "title": "How much notice?",
+          "items": [
+            {
+              "text": "SKILL TEST (LST): 5 calendar days, including ATPL.",
+              "ref": null
+            },
+            {
+              "text": "PROFICIENCY CHECK (LPC): 24 hours (revalidation and renewal).",
+              "ref": null
+            },
+            {
+              "text": "AoC: initial 5 days; later 24 hours.",
+              "ref": "Summary, not a quotation. EDD 2026/Q4 §3.2. Updated 17 Dec 2026"
+            }
+          ]
+        },
         {
           "title": "Notification",
           "items": [
@@ -968,6 +1002,23 @@
       "name": "Cyprus",
       "source": "EDD 2026/Q4 §3.5",
       "sections": [
+        {
+          "title": "How much notice?",
+          "items": [
+            {
+              "text": "SKILL TEST (LST): 5 days, including ATPL.",
+              "ref": null
+            },
+            {
+              "text": "PROFICIENCY CHECK (LPC): no period stated in the sources read.",
+              "ref": null
+            },
+            {
+              "text": "AoC: initial instructor: 5 days; examiner AoC needs a DCA inspector or senior examiner, no period stated in the sources read.",
+              "ref": "Summary, not a quotation. EDD 2026/Q4 §3.5. Updated 17 Dec 2026"
+            }
+          ]
+        },
         {
           "title": "Notification",
           "items": [
@@ -3443,6 +3494,23 @@
       "source": "EDD 2026/Q4 §3.15",
       "sections": [
         {
+          "title": "How much notice?",
+          "items": [
+            {
+              "text": "SKILL TEST (LST): 5 days inside the EEA and UK; 15 days outside the EEA.",
+              "ref": null
+            },
+            {
+              "text": "PROFICIENCY CHECK (LPC): 3 hours (mandatory).",
+              "ref": null
+            },
+            {
+              "text": "AoC: initial instructor 15 days; instructor revalidation, renewal or extension 5 days; examiner AoC needs prior approval, requested at least 30 days ahead. Notify on the IAA website.",
+              "ref": "Summary, not a quotation. IAA PLAM 004 Rev 02 (04.09.2025), §3 and §4. Updated 17 Dec 2026"
+            }
+          ]
+        },
+        {
           "title": "Notification",
           "items": [
             {
@@ -4409,6 +4477,23 @@
       "name": "Lithuania",
       "source": "EDD 2026/Q4 §3.19",
       "sections": [
+        {
+          "title": "How much notice?",
+          "items": [
+            {
+              "text": "SKILL TEST (LST): 5 working days, including ATPL.",
+              "ref": null
+            },
+            {
+              "text": "PROFICIENCY CHECK (LPC): no period stated in the sources read.",
+              "ref": null
+            },
+            {
+              "text": "AoC: 5 working days.",
+              "ref": "Summary, not a quotation. EDD 2026/Q4 §3.19. Updated 17 Dec 2026"
+            }
+          ]
+        },
         {
           "title": "Notification",
           "items": [
@@ -6147,6 +6232,23 @@
       "source": "CAA Norway NOTEX 2025/1 (retrieved 29 Nov 2026); EDD 2026/Q4 §3.23",
       "sections": [
         {
+          "title": "How much notice?",
+          "items": [
+            {
+              "text": "SKILL TEST (LST): 5 working days (class or type rating, foreign examiner); licence issue including ATPL: 15 working days and wait for designation.",
+              "ref": null
+            },
+            {
+              "text": "PROFICIENCY CHECK (LPC): 72 hours (NOTEX 2025/1, which covers Norwegian examiners and tests in Norway).",
+              "ref": null
+            },
+            {
+              "text": "AoC: instructor 5 working days; examiner AoC needs a Norwegian senior examiner or inspector unless specifically approved.",
+              "ref": "Summary, not a quotation. EDD 2026/Q4 §3.23; CAA Norway NOTEX 2025/1. Updated 17 Dec 2026"
+            }
+          ]
+        },
+        {
           "title": "Notification",
           "items": [
             {
@@ -6815,6 +6917,23 @@
       "source": "EDD 2026/Q4 §3.25",
       "sections": [
         {
+          "title": "How much notice?",
+          "items": [
+            {
+              "text": "SKILL TEST (LST): 5 clear days (notification day and test day do not count), including ATPL.",
+              "ref": null
+            },
+            {
+              "text": "PROFICIENCY CHECK (LPC): revalidation: 5 clear days (EDD, to endorse). The ANAC Flight Examiner Handbook says no prior notification for non-ANAC examiners. Renewal: the EDD time frame table has no line for it.",
+              "ref": null
+            },
+            {
+              "text": "AoC: instructor 5 days; examiner 15 days.",
+              "ref": "Summary, not a quotation. EDD 2026/Q4 §3.25; ANAC Flight Examiner Handbook. Updated 17 Dec 2026"
+            }
+          ]
+        },
+        {
           "title": "Notification",
           "items": [
             {
@@ -7214,6 +7333,23 @@
       "source": "EDD 2026/Q4 §3.26",
       "sections": [
         {
+          "title": "How much notice?",
+          "items": [
+            {
+              "text": "SKILL TEST (LST): 10 days, including ATPL, with prior designation.",
+              "ref": null
+            },
+            {
+              "text": "PROFICIENCY CHECK (LPC): 5 days (revalidation and renewal).",
+              "ref": null
+            },
+            {
+              "text": "AoC: 10 days.",
+              "ref": "Summary, not a quotation. EDD 2026/Q4 §3.26; PAC-FCL Ed. 2 Amendment 1, §3.2.2. Updated 17 Dec 2026"
+            }
+          ]
+        },
+        {
           "title": "Notification",
           "items": [
             {
@@ -7496,6 +7632,23 @@
       "name": "Slovakia",
       "source": "EDD 2026/Q4 §3.27",
       "sections": [
+        {
+          "title": "How much notice?",
+          "items": [
+            {
+              "text": "SKILL TEST (LST): 5 days (foreign examiner). ATPL: 5 days, with written designation.",
+              "ref": null
+            },
+            {
+              "text": "PROFICIENCY CHECK (LPC): revalidation: no notification; renewal: 5 days.",
+              "ref": null
+            },
+            {
+              "text": "AoC: 5 days; examiner AoC and initial instructor AoC also need designation or approval.",
+              "ref": "Summary, not a quotation. EDD 2026/Q4 §3.27; Foreign examiner briefing, April 2024. Updated 17 Dec 2026"
+            }
+          ]
+        },
         {
           "title": "Notification",
           "items": [
@@ -7922,6 +8075,23 @@
       "name": "Spain",
       "source": "EDD 2026/Q4 §3.29",
       "sections": [
+        {
+          "title": "How much notice?",
+          "items": [
+            {
+              "text": "SKILL TEST (LST): 5 clear calendar days, including ATPL; designation needed before the test.",
+              "ref": null
+            },
+            {
+              "text": "PROFICIENCY CHECK (LPC): no period stated in the sources read.",
+              "ref": null
+            },
+            {
+              "text": "AoC: examiner revalidation needs express authorisation; no period stated in the sources read.",
+              "ref": "Summary, not a quotation. EDD 2026/Q4 §3.29; AESA FAQ. Updated 17 Dec 2026"
+            }
+          ]
+        },
         {
           "title": "Notification",
           "items": [
@@ -8723,6 +8893,23 @@
       "name": "Switzerland",
       "source": "EDD 2026/Q4 §3.31",
       "sections": [
+        {
+          "title": "How much notice?",
+          "items": [
+            {
+              "text": "SKILL TEST (LST): 48 hours notification; initial skill test designation 5 calendar days; ATPL 10 calendar days (form 60.532). Aircraft check where no FSTD is available: 10 calendar days (EDD), 14 days (FOCA guide).",
+              "ref": null
+            },
+            {
+              "text": "PROFICIENCY CHECK (LPC): 48 hours, via FLEXCO or dLIS. Same aircraft rule as above.",
+              "ref": null
+            },
+            {
+              "text": "AoC: 48 hours; examiner AoC subject to eligibility and FOCA authorisation.",
+              "ref": "Summary, not a quotation. EDD 2026/Q4 §3.31; FOCA Aeroplane Examination Guide v3.7. Updated 17 Dec 2026"
+            }
+          ]
+        },
         {
           "title": "Notification",
           "items": [
