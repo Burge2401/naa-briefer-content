@@ -93,13 +93,15 @@ function render(){const out=$("out");out.textContent="";
       if(q.own&&q.own.length){card.append(el("h3",null,q.ownTitle||"National document"));for(const s of q.own)card.append(section(s.title,s.items))}
     }
     if(q.note)card.append(el("div","note",q.note));
+    if(tt!=="AoC"&&k!=="US")card.append(genBox());
     out.append(card)}}
-function common(){const box=$("common");box.textContent="";if(tt==="AoC")return;const p=el("details","panel gen");
+function genBox(){const p=el("details","gen");p.style.marginTop="16px";
   p.append(el("summary",null,"General information: EASA rules for every NAA"));
   if(C.common&&C.common.failReasons){const s=el("div","sec");s.append(el("h3",null,"Fail: any one of these (AMC2 FCL.1015(o)(2))"));const ol=el("ol");for(const r of C.common.failReasons)ol.append(el("li",null,r));s.append(ol);if(C.common.passNote)s.append(el("p","src",C.common.passNote));p.append(s)}
   for(const s of (C.common&&C.common.sections)||[])p.append(section(s.title,s.items));
   for(const s of C.commonQuoted||[])p.append(section(s.title,s.items));
-  if(C.common&&C.common.source)p.append(el("p","src",C.common.source));box.append(p)}
+  if(C.common&&C.common.source)p.append(el("p","src",C.common.source));return p}
+function common(){$("common").textContent=""}
 
 let qs={part:-1,i:0,score:0,done:false,picked:null,list:[]};
 function qStart(part){const Q=C.quiz;qs={part:part,i:0,score:0,done:false,picked:null,list:Q.questions.filter(q=>part<0||q.part===part)};qDraw()}
