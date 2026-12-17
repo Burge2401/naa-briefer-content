@@ -36,6 +36,8 @@ select{font:inherit;max-width:100%;padding:6px;border-radius:8px;border:1px soli
 .seg{display:flex;gap:0;border:1px solid var(--line);border-radius:10px;overflow:hidden}
 .seg button{flex:1;font:inherit;font-weight:600;background:var(--chip);color:var(--ink);border:0;padding:10px;cursor:pointer;min-height:44px}
 .seg button[aria-pressed=true]{background:var(--acc);color:#fff}
+.gen summary{font-weight:700;font-size:1.05rem;cursor:pointer;min-height:44px;display:flex;align-items:center;gap:8px;color:var(--acc)}
+.gen summary::before{content:"\25B8"}.gen[open] summary::before{content:"\25BE"}.gen summary::-webkit-details-marker{display:none}
 </style>
 </head>
 <body>
@@ -92,8 +94,8 @@ function render(){const out=$("out");out.textContent="";
     }
     if(q.note)card.append(el("div","note",q.note));
     out.append(card)}}
-function common(){const box=$("common");box.textContent="";if(tt==="AoC")return;const p=el("section","panel");
-  p.append(el("h2",null,"EASA rules that apply for every NAA"));
+function common(){const box=$("common");box.textContent="";if(tt==="AoC")return;const p=el("details","panel gen");
+  p.append(el("summary",null,"General information: EASA rules for every NAA"));
   if(C.common&&C.common.failReasons){const s=el("div","sec");s.append(el("h3",null,"Fail: any one of these (AMC2 FCL.1015(o)(2))"));const ol=el("ol");for(const r of C.common.failReasons)ol.append(el("li",null,r));s.append(ol);if(C.common.passNote)s.append(el("p","src",C.common.passNote));p.append(s)}
   for(const s of (C.common&&C.common.sections)||[])p.append(section(s.title,s.items));
   for(const s of C.commonQuoted||[])p.append(section(s.title,s.items));

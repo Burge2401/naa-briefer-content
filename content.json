@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "2026-12-17f",
+  "contentVersion": "2026-12-17g",
   "checkedDate": "2026-12-17",
   "eddIssue": "2026/Q4",
   "atEasa": "**No autothrottle rule.** The raw-data ILS is “manually, without flight director” only; brief your policy and note it on the form. Manual flight (3.1): no autopilot, no autothrust. EASA FEM Module 5.1 (V2021.1) gives no autothrust rule for items 3.8.3.1, 3.8.3.4 or 4.4, and does not say what to do if autothrust engages in a go-around.",
@@ -201,7 +201,7 @@
           "title": "Conducting the check",
           "items": [
             {
-              "text": "▸ REPEAT, RETRAIN, RETEST AND SAME EXAMINER (this authority): each line is quoted exactly from the source named under it. The EASA rules that apply in every authority are on the last page (EASA rules for every NAA).",
+              "text": "▸ REPEAT, RETRAIN, RETEST AND SAME EXAMINER (this authority): each line is quoted exactly from the source named under it. The EASA rules that apply in every authority are in the General information box at the bottom (EASA rules for every NAA).",
               "ref": "Heading (explanatory note, not a quotation)"
             },
             {
@@ -412,7 +412,7 @@
           "title": "Conducting the check",
           "items": [
             {
-              "text": "▸ REPEAT, RETRAIN, RETEST AND SAME EXAMINER (this authority): each line is quoted exactly from the source named under it. The EASA rules that apply in every authority are on the last page (EASA rules for every NAA).",
+              "text": "▸ REPEAT, RETRAIN, RETEST AND SAME EXAMINER (this authority): each line is quoted exactly from the source named under it. The EASA rules that apply in every authority are in the General information box at the bottom (EASA rules for every NAA).",
               "ref": "Heading (explanatory note, not a quotation)"
             },
             {
@@ -626,6 +626,23 @@
       "source": "EDD 2026/Q4 §3.3",
       "sections": [
         {
+          "title": "How much notice?",
+          "items": [
+            {
+              "text": "SKILL TEST (LST): 5 days.",
+              "ref": null
+            },
+            {
+              "text": "PROFICIENCY CHECK (LPC): no notification required.",
+              "ref": null
+            },
+            {
+              "text": "AoC: initial: 5 days, and wait for written acknowledgement.",
+              "ref": "Summary, not a quotation. EDD 2026/Q4 §3.3. Updated 17 Dec 2026"
+            }
+          ]
+        },
+        {
           "title": "Notification",
           "items": [
             {
@@ -658,7 +675,7 @@
               "ref": "Abbreviations (explanatory note, not a quotation)"
             },
             {
-              "text": "▸ REPEAT, RETRAIN, RETEST AND SAME EXAMINER (this authority): each line is quoted exactly from the source named under it. The EASA rules that apply in every authority are on the last page (EASA rules for every NAA).",
+              "text": "▸ REPEAT, RETRAIN, RETEST AND SAME EXAMINER (this authority): each line is quoted exactly from the source named under it. The EASA rules that apply in every authority are in the General information box at the bottom (EASA rules for every NAA).",
               "ref": "Heading (explanatory note, not a quotation)"
             },
             {
@@ -841,6 +858,23 @@
       "source": "EDD 2026/Q4 §3.4",
       "sections": [
         {
+          "title": "How much notice?",
+          "items": [
+            {
+              "text": "SKILL TEST (LST): 5 working days.",
+              "ref": null
+            },
+            {
+              "text": "PROFICIENCY CHECK (LPC): no notification required.",
+              "ref": null
+            },
+            {
+              "text": "AoC: notify before the assessment; the 5 working days is stated for the skill test.",
+              "ref": "Summary, not a quotation. EDD 2026/Q4 §3.4. Updated 17 Dec 2026"
+            }
+          ]
+        },
+        {
           "title": "Notification",
           "items": [
             {
@@ -861,11 +895,11 @@
           "title": "Conducting the check",
           "items": [
             {
-              "text": "▸ REPEAT, RETRAIN, RETEST AND SAME EXAMINER (this authority): each line is quoted exactly from the source named under it. The EASA rules that apply in every authority are on the last page (EASA rules for every NAA).",
+              "text": "▸ REPEAT, RETRAIN, RETEST AND SAME EXAMINER (this authority): each line is quoted exactly from the source named under it. The EASA rules that apply in every authority are in the General information box at the bottom (EASA rules for every NAA).",
               "ref": "Heading (explanatory note, not a quotation)"
             },
             {
-              "text": "▸ RETEST AND RETRAINING (national): Croatian Civil Aviation Agency forms LIC-FRM-256 Rev. 9, LIC-FRM-276 Rev. 3 and LIC-FRM-313 Rev. 3 (all 01.09.2026) and the examiner standardisation application LIC-FRM-424 Rev. 2 searched: no national rule on retest, retraining or same examiner found. The EASA rules on the last page (EASA rules for every NAA) apply.",
+              "text": "▸ RETEST AND RETRAINING (national): Croatian Civil Aviation Agency forms LIC-FRM-256 Rev. 9, LIC-FRM-276 Rev. 3 and LIC-FRM-313 Rev. 3 (all 01.09.2026) and the examiner standardisation application LIC-FRM-424 Rev. 2 searched: no national rule on retest, retraining or same examiner found. The EASA rules in the General information box (EASA rules for every NAA) apply.",
               "ref": "Search result, 19 Nov 2026 (not a quotation)"
             },
             {
@@ -1048,11 +1082,11 @@
           "title": "Conducting the check",
           "items": [
             {
-              "text": "▸ REPEAT, RETRAIN, RETEST AND SAME EXAMINER (this authority): each line is quoted exactly from the source named under it. The EASA rules that apply in every authority are on the last page (EASA rules for every NAA).",
+              "text": "▸ REPEAT, RETRAIN, RETEST AND SAME EXAMINER (this authority): each line is quoted exactly from the source named under it. The EASA rules that apply in every authority are in the General information box at the bottom (EASA rules for every NAA).",
               "ref": "Heading (explanatory note, not a quotation)"
             },
             {
-              "text": "▸ RETEST AND RETRAINING (national): Cyprus DCA information notice LIC 2024/01 searched: no national rule on retest, retraining or same examiner found. The EASA rules on the last page (EASA rules for every NAA) apply.",
+              "text": "▸ RETEST AND RETRAINING (national): Cyprus DCA information notice LIC 2024/01 searched: no national rule on retest, retraining or same examiner found. The EASA rules in the General information box (EASA rules for every NAA) apply.",
               "ref": "Search result, 19 Nov 2026 (not a quotation)"
             },
             {
@@ -1198,6 +1232,23 @@
       "source": "CAA CZ web page (retrieved 27 Nov 2026); EDD 2026/Q4 §3.6",
       "sections": [
         {
+          "title": "How much notice?",
+          "items": [
+            {
+              "text": "SKILL TEST (LST): 5 days, including ATPL.",
+              "ref": null
+            },
+            {
+              "text": "PROFICIENCY CHECK (LPC): no prior notification.",
+              "ref": null
+            },
+            {
+              "text": "AoC: TRI, SFI, MCCI, STI initial: 5 days; FI, CRI, IRI initial and examiner AoC: 15 days; other than initial instructor: no prior notification.",
+              "ref": "Summary, not a quotation. EDD 2026/Q4 §3.6; CAA CZ examiners page. Updated 17 Dec 2026"
+            }
+          ]
+        },
+        {
           "title": "Notification",
           "items": [
             {
@@ -1234,7 +1285,7 @@
               "ref": "Abbreviations (explanatory note, not a quotation)"
             },
             {
-              "text": "▸ REPEAT, RETRAIN, RETEST AND SAME EXAMINER (this authority): each line is an unofficial English translation of the Czech text of the source named under it (not a quotation). The EASA rules that apply in every authority are on the last page (EASA rules for every NAA).",
+              "text": "▸ REPEAT, RETRAIN, RETEST AND SAME EXAMINER (this authority): each line is an unofficial English translation of the Czech text of the source named under it (not a quotation). The EASA rules that apply in every authority are in the General information box at the bottom (EASA rules for every NAA).",
               "ref": "Heading (explanatory note, not a quotation)"
             },
             {
@@ -1416,6 +1467,23 @@
       "source": "EDD 2026/Q4 §3.7",
       "sections": [
         {
+          "title": "How much notice?",
+          "items": [
+            {
+              "text": "SKILL TEST (LST): 5 days; ATPL: 14 days.",
+              "ref": null
+            },
+            {
+              "text": "PROFICIENCY CHECK (LPC): no period stated in the sources read.",
+              "ref": null
+            },
+            {
+              "text": "AoC: initial instructor: notify before the assessment, no period stated in the sources read; examiner AoC: specifically approved senior examiners only.",
+              "ref": "Summary, not a quotation. EDD 2026/Q4 §3.7. Updated 17 Dec 2026"
+            }
+          ]
+        },
+        {
           "title": "Notification",
           "items": [
             {
@@ -1436,7 +1504,7 @@
               "ref": "Abbreviations (explanatory note, not a quotation)"
             },
             {
-              "text": "▸ REPEAT, RETRAIN, RETEST AND SAME EXAMINER (this authority): each line is quoted exactly from the source named under it. The EASA rules that apply in every authority are on the last page (EASA rules for every NAA).",
+              "text": "▸ REPEAT, RETRAIN, RETEST AND SAME EXAMINER (this authority): each line is quoted exactly from the source named under it. The EASA rules that apply in every authority are in the General information box at the bottom (EASA rules for every NAA).",
               "ref": "Heading (explanatory note, not a quotation)"
             },
             {
@@ -1659,6 +1727,23 @@
       "source": "EDD 2026/Q4 §3.8",
       "sections": [
         {
+          "title": "How much notice?",
+          "items": [
+            {
+              "text": "SKILL TEST (LST): 5 days.",
+              "ref": null
+            },
+            {
+              "text": "PROFICIENCY CHECK (LPC): no period stated in the sources read.",
+              "ref": null
+            },
+            {
+              "text": "AoC: no period stated in the sources read.",
+              "ref": "Summary, not a quotation. EDD 2026/Q4 §3.8. Updated 17 Dec 2026"
+            }
+          ]
+        },
+        {
           "title": "Notification",
           "items": [
             {
@@ -1679,7 +1764,7 @@
           "title": "Conducting the check",
           "items": [
             {
-              "text": "▸ REPEAT, RETRAIN, RETEST AND SAME EXAMINER (this authority): each line is quoted exactly from the source named under it. The EASA rules that apply in every authority are on the last page (EASA rules for every NAA).",
+              "text": "▸ REPEAT, RETRAIN, RETEST AND SAME EXAMINER (this authority): each line is quoted exactly from the source named under it. The EASA rules that apply in every authority are in the General information box at the bottom (EASA rules for every NAA).",
               "ref": "Heading (explanatory note, not a quotation)"
             },
             {
@@ -1763,6 +1848,23 @@
       "source": "Traficom web pages (retrieved 27 Nov 2026); EDD 2026/Q4 §3.9",
       "sections": [
         {
+          "title": "How much notice?",
+          "items": [
+            {
+              "text": "SKILL TEST (LST): 14 days, including ATPL.",
+              "ref": null
+            },
+            {
+              "text": "PROFICIENCY CHECK (LPC): no period stated in the sources read.",
+              "ref": null
+            },
+            {
+              "text": "AoC: 14 days.",
+              "ref": "Summary, not a quotation. EDD 2026/Q4 §3.9; Traficom designation page. Updated 17 Dec 2026"
+            }
+          ]
+        },
+        {
           "title": "Notification",
           "items": [
             {
@@ -1791,11 +1893,11 @@
           "title": "Conducting the check",
           "items": [
             {
-              "text": "▸ REPEAT, RETRAIN, RETEST AND SAME EXAMINER (this authority): each line is quoted exactly from the source named under it. The EASA rules that apply in every authority are on the last page (EASA rules for every NAA).",
+              "text": "▸ REPEAT, RETRAIN, RETEST AND SAME EXAMINER (this authority): each line is quoted exactly from the source named under it. The EASA rules that apply in every authority are in the General information box at the bottom (EASA rules for every NAA).",
               "ref": "Heading (explanatory note, not a quotation)"
             },
             {
-              "text": "▸ RETEST AND RETRAINING (national): Traficom report forms LU3222e and LU3235e searched: no national rule on retest, retraining or same examiner found. The EASA rules on the last page (EASA rules for every NAA) apply.",
+              "text": "▸ RETEST AND RETRAINING (national): Traficom report forms LU3222e and LU3235e searched: no national rule on retest, retraining or same examiner found. The EASA rules in the General information box (EASA rules for every NAA) apply.",
               "ref": "Search result, 19 Nov 2026 (not a quotation)"
             },
             {
@@ -1934,6 +2036,23 @@
       "source": "DGAC Procedures for Examiners v2.0 (retrieved 27 Nov 2026); EDD 2026/Q4 §3.10",
       "sections": [
         {
+          "title": "How much notice?",
+          "items": [
+            {
+              "text": "SKILL TEST (LST): class or type rating: 5 calendar days; CPL, IR and ATPL: 15 calendar days (tests outside a French-approved ATO; you must be on the non-French examiner list).",
+              "ref": null
+            },
+            {
+              "text": "PROFICIENCY CHECK (LPC): no notification required.",
+              "ref": null
+            },
+            {
+              "text": "AoC: initial instructor or extension of privileges: 15 calendar days.",
+              "ref": "Summary, not a quotation. EDD 2026/Q4 §3.10; DGAC Procedures for Examiners v2.0. Updated 17 Dec 2026"
+            }
+          ]
+        },
+        {
           "title": "Notification",
           "items": [
             {
@@ -1986,7 +2105,7 @@
               "ref": "Abbreviations (explanatory note, not a quotation)"
             },
             {
-              "text": "▸ REPEAT, RETRAIN, RETEST AND SAME EXAMINER (this authority): each line is an unofficial English translation of the French text of the source named under it (not a quotation). The EASA rules that apply in every authority are on the last page (EASA rules for every NAA).",
+              "text": "▸ REPEAT, RETRAIN, RETEST AND SAME EXAMINER (this authority): each line is an unofficial English translation of the French text of the source named under it (not a quotation). The EASA rules that apply in every authority are in the General information box at the bottom (EASA rules for every NAA).",
               "ref": "Heading (explanatory note, not a quotation)"
             },
             {
@@ -2755,6 +2874,23 @@
       "source": "LBA web pages (retrieved 28 Nov 2026); EDD 2026/Q4 §3.11",
       "sections": [
         {
+          "title": "How much notice?",
+          "items": [
+            {
+              "text": "SKILL TEST (LST): class or type rating: no test notification; PPL(As), CPL, MPL, ATPL or IR: at least 1 week.",
+              "ref": null
+            },
+            {
+              "text": "PROFICIENCY CHECK (LPC): no notification required.",
+              "ref": null
+            },
+            {
+              "text": "AoC: no notification required.",
+              "ref": "Summary, not a quotation. EDD 2026/Q4 §3.11; LBA foreign examiner pages. Updated 17 Dec 2026"
+            }
+          ]
+        },
+        {
           "title": "Notification",
           "items": [
             {
@@ -2791,7 +2927,7 @@
           "title": "Conducting the check",
           "items": [
             {
-              "text": "▸ REPEAT, RETRAIN, RETEST AND SAME EXAMINER (this authority): each line is quoted exactly from the source named under it. The EASA rules that apply in every authority are on the last page (EASA rules for every NAA).",
+              "text": "▸ REPEAT, RETRAIN, RETEST AND SAME EXAMINER (this authority): each line is quoted exactly from the source named under it. The EASA rules that apply in every authority are in the General information box at the bottom (EASA rules for every NAA).",
               "ref": "Heading (explanatory note, not a quotation)"
             },
             {
@@ -2962,6 +3098,23 @@
       "source": "EDD 2026/Q4 §3.12",
       "sections": [
         {
+          "title": "How much notice?",
+          "items": [
+            {
+              "text": "SKILL TEST (LST): 10 days.",
+              "ref": null
+            },
+            {
+              "text": "PROFICIENCY CHECK (LPC): 10 days.",
+              "ref": null
+            },
+            {
+              "text": "AoC: 10 days.",
+              "ref": "Summary, not a quotation. EDD 2026/Q4 §3.12. Updated 17 Dec 2026"
+            }
+          ]
+        },
+        {
           "title": "Notification",
           "items": [
             {
@@ -2982,7 +3135,7 @@
           "title": "Conducting the check",
           "items": [
             {
-              "text": "▸ REPEAT, RETRAIN, RETEST AND SAME EXAMINER (this authority): each line is quoted exactly from the source named under it. The EASA rules that apply in every authority are on the last page (EASA rules for every NAA).",
+              "text": "▸ REPEAT, RETRAIN, RETEST AND SAME EXAMINER (this authority): each line is quoted exactly from the source named under it. The EASA rules that apply in every authority are in the General information box at the bottom (EASA rules for every NAA).",
               "ref": "Heading (explanatory note, not a quotation)"
             },
             {
@@ -3128,6 +3281,23 @@
       "source": "EDD 2026/Q4 §3.13",
       "sections": [
         {
+          "title": "How much notice?",
+          "items": [
+            {
+              "text": "SKILL TEST (LST): 48 hours, via eHivatal.",
+              "ref": null
+            },
+            {
+              "text": "PROFICIENCY CHECK (LPC): 48 hours, via eHivatal.",
+              "ref": null
+            },
+            {
+              "text": "AoC: 48 hours, via eHivatal.",
+              "ref": "Summary, not a quotation. EDD 2026/Q4 §3.13. Updated 17 Dec 2026"
+            }
+          ]
+        },
+        {
           "title": "Notification",
           "items": [
             {
@@ -3152,11 +3322,11 @@
           "title": "Conducting the check",
           "items": [
             {
-              "text": "▸ REPEAT, RETRAIN, RETEST AND SAME EXAMINER (this authority): each line is quoted exactly from the source named under it. The EASA rules that apply in every authority are on the last page (EASA rules for every NAA).",
+              "text": "▸ REPEAT, RETRAIN, RETEST AND SAME EXAMINER (this authority): each line is quoted exactly from the source named under it. The EASA rules that apply in every authority are in the General information box at the bottom (EASA rules for every NAA).",
               "ref": "Heading (explanatory note, not a quotation)"
             },
             {
-              "text": "▸ RETEST AND RETRAINING (national): Hungarian authority examiner documents (EX-01 examiner certificate and report forms) searched: no national rule on retest, retraining or same examiner found. The EASA rules on the last page (EASA rules for every NAA) apply.",
+              "text": "▸ RETEST AND RETRAINING (national): Hungarian authority examiner documents (EX-01 examiner certificate and report forms) searched: no national rule on retest, retraining or same examiner found. The EASA rules in the General information box (EASA rules for every NAA) apply.",
               "ref": "Search result, 19 Nov 2026 (not a quotation)"
             },
             {
@@ -3315,6 +3485,23 @@
       "source": "EDD 2026/Q4 §3.14",
       "sections": [
         {
+          "title": "How much notice?",
+          "items": [
+            {
+              "text": "SKILL TEST (LST): 5 days.",
+              "ref": null
+            },
+            {
+              "text": "PROFICIENCY CHECK (LPC): no period stated in the sources read.",
+              "ref": null
+            },
+            {
+              "text": "AoC: initial instructor: notify before the assessment; the 5 days is stated for the skill test.",
+              "ref": "Summary, not a quotation. EDD 2026/Q4 §3.14. Updated 17 Dec 2026"
+            }
+          ]
+        },
+        {
           "title": "Notification",
           "items": [
             {
@@ -3351,7 +3538,7 @@
           "title": "Conducting the check",
           "items": [
             {
-              "text": "▸ REPEAT, RETRAIN, RETEST AND SAME EXAMINER (this authority): each line is quoted exactly from the source named under it. The EASA rules that apply in every authority are on the last page (EASA rules for every NAA).",
+              "text": "▸ REPEAT, RETRAIN, RETEST AND SAME EXAMINER (this authority): each line is quoted exactly from the source named under it. The EASA rules that apply in every authority are in the General information box at the bottom (EASA rules for every NAA).",
               "ref": "Heading (explanatory note, not a quotation)"
             },
             {
@@ -3531,7 +3718,7 @@
           "title": "Conducting the check",
           "items": [
             {
-              "text": "▸ REPEAT, RETRAIN, RETEST AND SAME EXAMINER (this authority): each line is quoted exactly from the source named under it. The EASA rules that apply in every authority are on the last page (EASA rules for every NAA).",
+              "text": "▸ REPEAT, RETRAIN, RETEST AND SAME EXAMINER (this authority): each line is quoted exactly from the source named under it. The EASA rules that apply in every authority are in the General information box at the bottom (EASA rules for every NAA).",
               "ref": "Heading (explanatory note, not a quotation)"
             },
             {
@@ -3915,6 +4102,23 @@
       "source": "ENAC web page (retrieved 26 Nov 2026); EDD 2026/Q4 §3.16",
       "sections": [
         {
+          "title": "How much notice?",
+          "items": [
+            {
+              "text": "SKILL TEST (LST): 7 days, including ATPL.",
+              "ref": null
+            },
+            {
+              "text": "PROFICIENCY CHECK (LPC): 1 day.",
+              "ref": null
+            },
+            {
+              "text": "AoC: 7 days; initial or extension of an examiner certificate: also request designation at least 15 days ahead.",
+              "ref": "Summary, not a quotation. EDD 2026/Q4 §3.16; ENAC web page. Updated 17 Dec 2026"
+            }
+          ]
+        },
+        {
           "title": "Notification",
           "items": [
             {
@@ -3963,11 +4167,11 @@
           "title": "Conducting the check",
           "items": [
             {
-              "text": "▸ REPEAT, RETRAIN, RETEST AND SAME EXAMINER (this authority): each line is quoted exactly from the source named under it. The EASA rules that apply in every authority are on the last page (EASA rules for every NAA).",
+              "text": "▸ REPEAT, RETRAIN, RETEST AND SAME EXAMINER (this authority): each line is quoted exactly from the source named under it. The EASA rules that apply in every authority are in the General information box at the bottom (EASA rules for every NAA).",
               "ref": "Heading (explanatory note, not a quotation)"
             },
             {
-              "text": "▸ RETEST AND RETRAINING (national): ENAC ITO 2024/03-LIC (Ed. 1, 18 Dec 2024) searched: no national rule on retest, retraining or same examiner found for multi-pilot aeroplanes. The EASA rules on the last page (EASA rules for every NAA) apply.",
+              "text": "▸ RETEST AND RETRAINING (national): ENAC ITO 2024/03-LIC (Ed. 1, 18 Dec 2024) searched: no national rule on retest, retraining or same examiner found for multi-pilot aeroplanes. The EASA rules in the General information box (EASA rules for every NAA) apply.",
               "ref": "Search result, 19 Nov 2026 (not a quotation)"
             },
             {
@@ -4178,6 +4382,23 @@
       "source": "CAA Latvia web pages (retrieved 28 Nov 2026); EDD 2026/Q4 §3.18",
       "sections": [
         {
+          "title": "How much notice?",
+          "items": [
+            {
+              "text": "SKILL TEST (LST): 5 business days, and wait for CAA approval.",
+              "ref": null
+            },
+            {
+              "text": "PROFICIENCY CHECK (LPC): no CAA approval needed; no period stated in the sources read for a check without designation.",
+              "ref": null
+            },
+            {
+              "text": "AoC: 5 business days.",
+              "ref": "Summary, not a quotation. EDD 2026/Q4 §3.18; CAA Latvia web pages. Updated 17 Dec 2026"
+            }
+          ]
+        },
+        {
           "title": "Notification",
           "items": [
             {
@@ -4210,7 +4431,7 @@
           "title": "Conducting the check",
           "items": [
             {
-              "text": "▸ REPEAT, RETRAIN, RETEST AND SAME EXAMINER (this authority): each line is quoted exactly from the source named under it. The EASA rules that apply in every authority are on the last page (EASA rules for every NAA).",
+              "text": "▸ REPEAT, RETRAIN, RETEST AND SAME EXAMINER (this authority): each line is quoted exactly from the source named under it. The EASA rules that apply in every authority are in the General information box at the bottom (EASA rules for every NAA).",
               "ref": "Heading (explanatory note, not a quotation)"
             },
             {
@@ -4405,6 +4626,23 @@
       "source": "EDD 2026/Q4 §3.17",
       "sections": [
         {
+          "title": "How much notice?",
+          "items": [
+            {
+              "text": "SKILL TEST (LST): no period of its own stated; the EDD applies the Swiss FOCA national administrative procedures (see Switzerland: 48 hours).",
+              "ref": null
+            },
+            {
+              "text": "PROFICIENCY CHECK (LPC): as for the skill test.",
+              "ref": null
+            },
+            {
+              "text": "AoC: as for the skill test.",
+              "ref": "Summary, not a quotation. EDD 2026/Q4 §3.17 and §3.31. Updated 17 Dec 2026"
+            }
+          ]
+        },
+        {
           "title": "Notification",
           "items": [
             {
@@ -4417,11 +4655,11 @@
           "title": "Conducting the check",
           "items": [
             {
-              "text": "▸ REPEAT, RETRAIN, RETEST AND SAME EXAMINER (this authority): each line is quoted exactly from the source named under it. The EASA rules that apply in every authority are on the last page (EASA rules for every NAA).",
+              "text": "▸ REPEAT, RETRAIN, RETEST AND SAME EXAMINER (this authority): each line is quoted exactly from the source named under it. The EASA rules that apply in every authority are in the General information box at the bottom (EASA rules for every NAA).",
               "ref": "Heading (explanatory note, not a quotation)"
             },
             {
-              "text": "▸ RETEST AND RETRAINING (national): no separate Liechtenstein document with a retest, retraining or same-examiner rule was read. The EDD note above says the Swiss FOCA information applies to Liechtenstein for the topics it lists; the FOCA rules are on the Switzerland card. The EASA rules on the last page (EASA rules for every NAA) apply.",
+              "text": "▸ RETEST AND RETRAINING (national): no separate Liechtenstein document with a retest, retraining or same-examiner rule was read. The EDD note above says the Swiss FOCA information applies to Liechtenstein for the topics it lists; the FOCA rules are on the Switzerland card. The EASA rules in the General information box (EASA rules for every NAA) apply.",
               "ref": "Search result, 19 Nov 2026 (not a quotation)"
             },
             {
@@ -4527,7 +4765,7 @@
           "title": "Conducting the check",
           "items": [
             {
-              "text": "▸ REPEAT, RETRAIN, RETEST AND SAME EXAMINER (this authority): each line is quoted exactly from the source named under it. The EASA rules that apply in every authority are on the last page (EASA rules for every NAA).",
+              "text": "▸ REPEAT, RETRAIN, RETEST AND SAME EXAMINER (this authority): each line is quoted exactly from the source named under it. The EASA rules that apply in every authority are in the General information box at the bottom (EASA rules for every NAA).",
               "ref": "Heading (explanatory note, not a quotation)"
             },
             {
@@ -4678,6 +4916,23 @@
       "source": "EDD 2026/Q4 §3.20",
       "sections": [
         {
+          "title": "How much notice?",
+          "items": [
+            {
+              "text": "SKILL TEST (LST): 2 days.",
+              "ref": null
+            },
+            {
+              "text": "PROFICIENCY CHECK (LPC): no prior notification.",
+              "ref": null
+            },
+            {
+              "text": "AoC: initial instructor or examiner: 2 days; revalidation or renewal: no prior notification.",
+              "ref": "Summary, not a quotation. EDD 2026/Q4 §3.20; DAC pages. Updated 17 Dec 2026"
+            }
+          ]
+        },
+        {
           "title": "Notification",
           "items": [
             {
@@ -4694,11 +4949,11 @@
           "title": "Conducting the check",
           "items": [
             {
-              "text": "▸ REPEAT, RETRAIN, RETEST AND SAME EXAMINER (this authority): each line is quoted exactly from the source named under it. The EASA rules that apply in every authority are on the last page (EASA rules for every NAA).",
+              "text": "▸ REPEAT, RETRAIN, RETEST AND SAME EXAMINER (this authority): each line is quoted exactly from the source named under it. The EASA rules that apply in every authority are in the General information box at the bottom (EASA rules for every NAA).",
               "ref": "Heading (explanatory note, not a quotation)"
             },
             {
-              "text": "▸ RETEST AND RETRAINING (national): Luxembourg DAC form 111-16 rev. 12 (November 2024) searched: no national rule on retest, retraining or same examiner found. The EASA rules on the last page (EASA rules for every NAA) apply.",
+              "text": "▸ RETEST AND RETRAINING (national): Luxembourg DAC form 111-16 rev. 12 (November 2024) searched: no national rule on retest, retraining or same examiner found. The EASA rules in the General information box (EASA rules for every NAA) apply.",
               "ref": "Search result, 19 Nov 2026 (not a quotation)"
             },
             {
@@ -4849,6 +5104,23 @@
       "source": "EDD 2026/Q4 §3.21",
       "sections": [
         {
+          "title": "How much notice?",
+          "items": [
+            {
+              "text": "SKILL TEST (LST): 5 days.",
+              "ref": null
+            },
+            {
+              "text": "PROFICIENCY CHECK (LPC): no period stated in the sources read.",
+              "ref": null
+            },
+            {
+              "text": "AoC: 5 days.",
+              "ref": "Summary, not a quotation. EDD 2026/Q4 §3.21. Updated 17 Dec 2026"
+            }
+          ]
+        },
+        {
           "title": "Notification",
           "items": [
             {
@@ -4869,7 +5141,7 @@
               "ref": "Abbreviations (explanatory note, not a quotation)"
             },
             {
-              "text": "▸ REPEAT, RETRAIN, RETEST AND SAME EXAMINER (this authority): each line is quoted exactly from the source named under it. The EASA rules that apply in every authority are on the last page (EASA rules for every NAA).",
+              "text": "▸ REPEAT, RETRAIN, RETEST AND SAME EXAMINER (this authority): each line is quoted exactly from the source named under it. The EASA rules that apply in every authority are in the General information box at the bottom (EASA rules for every NAA).",
               "ref": "Heading (explanatory note, not a quotation)"
             },
             {
@@ -5675,6 +5947,23 @@
       "source": "EDD 2026/Q4 §3.22",
       "sections": [
         {
+          "title": "How much notice?",
+          "items": [
+            {
+              "text": "SKILL TEST (LST): 7 days (initial issue).",
+              "ref": null
+            },
+            {
+              "text": "PROFICIENCY CHECK (LPC): 7 days when notification applies (checks in the Netherlands, or Dutch licence holders when CAA NL asks).",
+              "ref": null
+            },
+            {
+              "text": "AoC: 7 days (initial instructor, or in the Netherlands).",
+              "ref": "Summary, not a quotation. EDD 2026/Q4 §3.22. Updated 17 Dec 2026"
+            }
+          ]
+        },
+        {
           "title": "Notification",
           "items": [
             {
@@ -5731,7 +6020,7 @@
               "ref": "Abbreviations (explanatory note, not a quotation)"
             },
             {
-              "text": "▸ REPEAT, RETRAIN, RETEST AND SAME EXAMINER (this authority): each line is quoted exactly from the source named under it. The EASA rules that apply in every authority are on the last page (EASA rules for every NAA).",
+              "text": "▸ REPEAT, RETRAIN, RETEST AND SAME EXAMINER (this authority): each line is quoted exactly from the source named under it. The EASA rules that apply in every authority are in the General information box at the bottom (EASA rules for every NAA).",
               "ref": "Heading (explanatory note, not a quotation)"
             },
             {
@@ -6301,7 +6590,7 @@
           "title": "Conducting the check",
           "items": [
             {
-              "text": "▸ REPEAT, RETRAIN, RETEST AND SAME EXAMINER (this authority): each line is quoted exactly from the source named under it. The EASA rules that apply in every authority are on the last page (EASA rules for every NAA).",
+              "text": "▸ REPEAT, RETRAIN, RETEST AND SAME EXAMINER (this authority): each line is quoted exactly from the source named under it. The EASA rules that apply in every authority are in the General information box at the bottom (EASA rules for every NAA).",
               "ref": "Heading (explanatory note, not a quotation)"
             },
             {
@@ -6321,7 +6610,7 @@
               "ref": "CAA Norway (Luftfartstilsynet) Flight Examiner Handbook v.2.0/2024 (30.09.2024), read 30 Nov 2026, section 4.5.11"
             },
             {
-              "text": "▸ RETEST, RETRAINING, SAME EXAMINER (Norway): the Handbook sections read for this card (4.4, 4.5) give no national rule for multi-pilot aeroplanes. Sections 4.6 (CPL) and 4.7 (ATPL) are marked “Intentionally left blank”. The EASA rules on the last page (EASA rules for every NAA) apply.",
+              "text": "▸ RETEST, RETRAINING, SAME EXAMINER (Norway): the Handbook sections read for this card (4.4, 4.5) give no national rule for multi-pilot aeroplanes. Sections 4.6 (CPL) and 4.7 (ATPL) are marked “Intentionally left blank”. The EASA rules in the General information box (EASA rules for every NAA) apply.",
               "ref": "CAA Norway (Luftfartstilsynet) Flight Examiner Handbook v.2.0/2024 (30.09.2024), read 30 Nov 2026, sections 4.6 and 4.7"
             }
           ]
@@ -6770,6 +7059,23 @@
       "source": "EDD 2026/Q4 §3.24",
       "sections": [
         {
+          "title": "How much notice?",
+          "items": [
+            {
+              "text": "SKILL TEST (LST): 3 working days.",
+              "ref": null
+            },
+            {
+              "text": "PROFICIENCY CHECK (LPC): 3 working days.",
+              "ref": null
+            },
+            {
+              "text": "AoC: 3 working days.",
+              "ref": "Summary, not a quotation. EDD 2026/Q4 §3.24. Updated 17 Dec 2026"
+            }
+          ]
+        },
+        {
           "title": "Notification",
           "items": [
             {
@@ -6782,7 +7088,7 @@
           "title": "Conducting the check",
           "items": [
             {
-              "text": "▸ REPEAT, RETRAIN, RETEST AND SAME EXAMINER (this authority): each line is quoted exactly from the source named under it. The EASA rules that apply in every authority are on the last page (EASA rules for every NAA).",
+              "text": "▸ REPEAT, RETRAIN, RETEST AND SAME EXAMINER (this authority): each line is quoted exactly from the source named under it. The EASA rules that apply in every authority are in the General information box at the bottom (EASA rules for every NAA).",
               "ref": "Heading (explanatory note, not a quotation)"
             },
             {
@@ -6974,7 +7280,7 @@
           "title": "Conducting the check",
           "items": [
             {
-              "text": "▸ REPEAT, RETRAIN, RETEST AND SAME EXAMINER (this authority): each line is quoted exactly from the source named under it. The EASA rules that apply in every authority are on the last page (EASA rules for every NAA).",
+              "text": "▸ REPEAT, RETRAIN, RETEST AND SAME EXAMINER (this authority): each line is quoted exactly from the source named under it. The EASA rules that apply in every authority are in the General information box at the bottom (EASA rules for every NAA).",
               "ref": "Heading (explanatory note, not a quotation)"
             },
             {
@@ -7370,7 +7676,7 @@
           "title": "Conducting the check",
           "items": [
             {
-              "text": "▸ REPEAT, RETRAIN, RETEST AND SAME EXAMINER (this authority): each line is quoted exactly from the source named under it. The EASA rules that apply in every authority are on the last page (EASA rules for every NAA).",
+              "text": "▸ REPEAT, RETRAIN, RETEST AND SAME EXAMINER (this authority): each line is quoted exactly from the source named under it. The EASA rules that apply in every authority are in the General information box at the bottom (EASA rules for every NAA).",
               "ref": "Heading (explanatory note, not a quotation)"
             },
             {
@@ -7686,7 +7992,7 @@
           "title": "Conducting the check",
           "items": [
             {
-              "text": "▸ REPEAT, RETRAIN, RETEST AND SAME EXAMINER (this authority): each line is quoted exactly from the source named under it. The EASA rules that apply in every authority are on the last page (EASA rules for every NAA).",
+              "text": "▸ REPEAT, RETRAIN, RETEST AND SAME EXAMINER (this authority): each line is quoted exactly from the source named under it. The EASA rules that apply in every authority are in the General information box at the bottom (EASA rules for every NAA).",
               "ref": "Heading (explanatory note, not a quotation)"
             },
             {
@@ -7837,6 +8143,23 @@
       "source": "CAA-SI “Foreign examiners” page (retrieved 30 Nov 2026); EDD 2026/Q4 §3.28",
       "sections": [
         {
+          "title": "How much notice?",
+          "items": [
+            {
+              "text": "SKILL TEST (LST): 5 working days.",
+              "ref": null
+            },
+            {
+              "text": "PROFICIENCY CHECK (LPC): 3 working days.",
+              "ref": null
+            },
+            {
+              "text": "AoC: initial instructor: 5 working days; instructor revalidation or renewal: 3 working days; examiner AoC: the designated Senior Examiner notifies, no number of days given.",
+              "ref": "Summary, not a quotation. CAA-SI Foreign examiners page; EDD 2026/Q4 §3.28. Updated 17 Dec 2026"
+            }
+          ]
+        },
+        {
           "title": "Notification",
           "items": [
             {
@@ -7857,7 +8180,7 @@
           "title": "Conducting the check",
           "items": [
             {
-              "text": "▸ REPEAT, RETRAIN, RETEST AND SAME EXAMINER (this authority): each line is quoted exactly from the source named under it. The EASA rules that apply in every authority are on the last page (EASA rules for every NAA).",
+              "text": "▸ REPEAT, RETRAIN, RETEST AND SAME EXAMINER (this authority): each line is quoted exactly from the source named under it. The EASA rules that apply in every authority are in the General information box at the bottom (EASA rules for every NAA).",
               "ref": "Heading (explanatory note, not a quotation)"
             },
             {
@@ -7865,7 +8188,7 @@
               "ref": "CAA-SI web page “Foreign examiners” (caa.si/en/foreign-examiners.html), English, no page date shown; retrieved 30 Nov 2026, Assessment System, following the ‘partial pass’ entry"
             },
             {
-              "text": "▸ RETRAINING (national): LAST CHECKED: no national retraining rule was found on the CAA-SI “Foreign examiners” page. The EASA rules on the last page (EASA rules for every NAA) apply.",
+              "text": "▸ RETRAINING (national): LAST CHECKED: no national retraining rule was found on the CAA-SI “Foreign examiners” page. The EASA rules in the General information box (EASA rules for every NAA) apply.",
               "ref": "Search result, 30 Nov 2026 (not a quotation)"
             },
             {
@@ -8133,7 +8456,7 @@
           "title": "Conducting the check",
           "items": [
             {
-              "text": "▸ REPEAT, RETRAIN, RETEST AND SAME EXAMINER (this authority): each line is quoted exactly from the source named under it. The EASA rules that apply in every authority are on the last page (EASA rules for every NAA).",
+              "text": "▸ REPEAT, RETRAIN, RETEST AND SAME EXAMINER (this authority): each line is quoted exactly from the source named under it. The EASA rules that apply in every authority are in the General information box at the bottom (EASA rules for every NAA).",
               "ref": "Heading (explanatory note, not a quotation)"
             },
             {
@@ -8279,6 +8602,23 @@
       "source": "Transportstyrelsen briefing pages (retrieved 30 Nov 2026); EDD 2026/Q4 §3.30",
       "sections": [
         {
+          "title": "How much notice?",
+          "items": [
+            {
+              "text": "SKILL TEST (LST): 5 days.",
+              "ref": null
+            },
+            {
+              "text": "PROFICIENCY CHECK (LPC): no notification required.",
+              "ref": null
+            },
+            {
+              "text": "AoC: 20 working days.",
+              "ref": "Summary, not a quotation. EDD 2026/Q4 §3.30; Transportstyrelsen briefing pages. Updated 17 Dec 2026"
+            }
+          ]
+        },
+        {
           "title": "Notification",
           "items": [
             {
@@ -8311,7 +8651,7 @@
           "title": "Conducting the check",
           "items": [
             {
-              "text": "▸ REPEAT, RETRAIN, RETEST AND SAME EXAMINER (this authority): each line is quoted exactly from the source named under it. The EASA rules that apply in every authority are on the last page (EASA rules for every NAA).",
+              "text": "▸ REPEAT, RETRAIN, RETEST AND SAME EXAMINER (this authority): each line is quoted exactly from the source named under it. The EASA rules that apply in every authority are in the General information box at the bottom (EASA rules for every NAA).",
               "ref": "Heading (explanatory note, not a quotation)"
             },
             {
@@ -8955,7 +9295,7 @@
           "title": "Conducting the check",
           "items": [
             {
-              "text": "▸ REPEAT, RETRAIN, RETEST AND SAME EXAMINER (this authority): each line is quoted exactly from the source named under it. The EASA rules that apply in every authority are on the last page (EASA rules for every NAA).",
+              "text": "▸ REPEAT, RETRAIN, RETEST AND SAME EXAMINER (this authority): each line is quoted exactly from the source named under it. The EASA rules that apply in every authority are in the General information box at the bottom (EASA rules for every NAA).",
               "ref": "Heading (explanatory note, not a quotation)"
             },
             {
@@ -9860,6 +10200,23 @@
       "source": "UK CAA Standards Document 24(A), Version 6 (Nov 2024)",
       "sections": [
         {
+          "title": "How much notice?",
+          "items": [
+            {
+              "text": "SKILL TEST (LST): online form SRG2126 before the test; the CAA web page shows no notice period. IN-2016/003 (non-UK examiners): at least 3 working days.",
+              "ref": null
+            },
+            {
+              "text": "PROFICIENCY CHECK (LPC): designation does not apply; notify when required to. Use of an aircraft: at least 4 weeks.",
+              "ref": null
+            },
+            {
+              "text": "AoC: examiner AoC application: initial at least 16 weeks ahead; revalidation at least 8 weeks ahead.",
+              "ref": "Summary, not a quotation. CAA test notification page; IN-2016/003; Doc 24(A) v6. Updated 17 Dec 2026"
+            }
+          ]
+        },
+        {
           "title": "Notification",
           "items": [
             {
@@ -10134,7 +10491,7 @@
               "ref": "Abbreviations (explanatory note, not a quotation)"
             },
             {
-              "text": "▸ REPEAT, RETRAIN, RETEST AND SAME EXAMINER (this authority): each line is quoted exactly from the source named under it. The EASA rules that apply in every authority are on the last page (EASA rules for every NAA).",
+              "text": "▸ REPEAT, RETRAIN, RETEST AND SAME EXAMINER (this authority): each line is quoted exactly from the source named under it. The EASA rules that apply in every authority are in the General information box at the bottom (EASA rules for every NAA).",
               "ref": "Heading (explanatory note, not a quotation)"
             },
             {
@@ -11296,6 +11653,23 @@
       "name": "United States (FAA)",
       "source": "FAA ATP and Type Rating for Airplane Category ACS (FAA-S-ACS-11A, Nov 2023; the FAA ACS page lists it as effective May 31, 2024, checked 20 Nov 2026); 14 CFR 61.43 (as of 29 Oct 2026); 14 CFR 121.433, 121.440, 121.441 (as of 17 Nov 2026); 14 CFR 61.58 (as of 25 Nov 2026); FAA Order 8000.95E (15 Sep 2026); FAA Notice N 8900.755 (16 Dec 2025)",
       "sections": [
+        {
+          "title": "How much notice?",
+          "items": [
+            {
+              "text": "SKILL TEST (LST): no period stated in the sources read.",
+              "ref": null
+            },
+            {
+              "text": "PROFICIENCY CHECK (LPC): no period stated in the sources read.",
+              "ref": null
+            },
+            {
+              "text": "AoC: no period stated in the sources read.",
+              "ref": "Summary, not a quotation. FAA Order 8000.95E and Notice N 8900.755 (FAA Order 8900.1 still to be read). Updated 17 Dec 2026"
+            }
+          ]
+        },
         {
           "title": "Notification",
           "items": [
