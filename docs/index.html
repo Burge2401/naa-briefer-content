@@ -21,7 +21,7 @@ h1{font-size:1.7rem;margin:0}h2{font-size:1.3rem;margin:0}h3{font-size:.85rem;te
 .sec{display:grid;gap:4px}.sec ul{margin:0;padding-left:1.2em}.sec li{margin:4px 0}
 .ref{color:var(--muted);font-size:.8em}
 .note,.err{background:var(--warnbg);border:1px solid var(--warn);border-radius:8px;padding:10px 12px;font-size:.92rem}
-a{color:var(--acc);overflow-wrap:anywhere}
+a{color:var(--acc);overflow-wrap:anywhere}li.dl a{color:var(--mag);font-weight:600}
 details{border-top:1px solid var(--line);padding-top:8px}summary{cursor:pointer;font-weight:600}
 .row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
 .empty{color:var(--muted);text-align:center;padding:24px}
@@ -69,7 +69,7 @@ function chips(){const box=$("chips");box.textContent="";for(const k of C.order)
   const b=el("button","chip",q.name||k);b.type="button";b.setAttribute("aria-pressed",sel.includes(k));
   b.onclick=()=>{sel=sel.includes(k)?sel.filter(x=>x!==k):[...sel,k];save();chips();render()};box.append(b)}}
 function formsBox(q){if(!(q.forms&&q.forms.length))return null;const s=el("div","sec");s.append(el("h3",null,"Forms and documents"));const ul=el("ul");
-  for(const f of q.forms){const li=el("li");const u=safeUrl(f.url);if(u){const a=el("a",null,f.title||u);a.href=u;a.target="_blank";a.rel="noopener";li.append(a)}else li.textContent=f.title||"";ul.append(li)}
+  for(const f of q.forms){const li=el("li");const u=safeUrl(f.url);if((f.title||"").startsWith("DOWNLOAD FORM"))li.className="dl";if(u){const a=el("a",null,f.title||u);a.href=u;a.target="_blank";a.rel="noopener";li.append(a)}else li.textContent=f.title||"";ul.append(li)}
   s.append(ul);return s}
 function render(){const out=$("out");out.textContent="";
   if(!sel.length){out.append(el("div","empty","Select one or more NAAs above."));return}
@@ -84,8 +84,10 @@ function render(){const out=$("out");out.textContent="";
       if(groups.length)for(const s of groups)card.append(section(s.title,s.items));
       else card.append(el("div","note",(C.aoc&&C.aoc.notFound)||"No AoC entry found."));
     }else{
-      const f=formsBox(q);if(f)card.append(f);
-      for(const s of q.sections||[])card.append(section(s.title,s.items));
+      const f=formsBox(q),top=s=>["Notification","How much notice?"].includes(s.title);
+      for(const s of (q.sections||[]).filter(top))card.append(section(s.title,s.items));
+      if(f)card.append(f);
+      for(const s of (q.sections||[]).filter(s=>!top(s)))card.append(section(s.title,s.items));
       if(q.own&&q.own.length){card.append(el("h3",null,q.ownTitle||"National document"));for(const s of q.own)card.append(section(s.title,s.items))}
     }
     if(q.note)card.append(el("div","note",q.note));
