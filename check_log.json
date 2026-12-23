@@ -26,13 +26,13 @@
    "lastAttempt": "2026-12-23"
   },
   "14 CFR 121.424/.427/.433/.440/.441": {
-   "lastChecked": "2026-12-16",
-   "status": "2026-12-23: open item: Federal Register API not reached this run; FAA recently-published rulemaking page (copy retrieved 2026-12-21) lists no December 2026 document naming Parts 61, 121 or 142; LAST CHECKED 2026-12-21 (partial) | prior: 2026-12-22: open item: Federal Register contents from 2026-12-16 onward rotation pending (official pages not reached this run); LAST CHECKED 2026-12-16",
+   "lastChecked": "2026-12-23",
+   "status": "2026-12-23: confirmed - Federal Register API returned 0 documents published on or after 2026-12-16 affecting 14 CFR 121; eCFR direct fetch not attempted | prior: 2026-12-23: open item: Federal Register API not reached this run; FAA recently-published rulemaking page (copy retrieved 2026-12-21) lists no December 2026 document naming Parts 61, 121 or 142; LAST CHECKED 2026-12-21 (partial) | prior: 2026-12-22: open item: Federal Register contents from 2026-12-16 onward rotation pending (official pages not reac",
    "lastAttempt": "2026-12-23"
   },
   "14 CFR Part 142": {
-   "lastChecked": "2026-12-16",
-   "status": "2026-12-23: open item: Federal Register API not reached this run; FAA recently-published rulemaking page (copy retrieved 2026-12-21) lists no December 2026 document naming Parts 61, 121 or 142; LAST CHECKED 2026-12-21 (partial) | prior: 2026-12-22: open item: Federal Register contents from 2026-12-16 onward rotation pending (official pages not reached this run); LAST CHECKED 2026-12-16",
+   "lastChecked": "2026-12-23",
+   "status": "2026-12-23: confirmed - Federal Register API returned 0 documents published on or after 2026-12-16 affecting 14 CFR 142; eCFR direct fetch not attempted | prior: 2026-12-23: open item: Federal Register API not reached this run; FAA recently-published rulemaking page (copy retrieved 2026-12-21) lists no December 2026 document naming Parts 61, 121 or 142; LAST CHECKED 2026-12-21 (partial) | prior: 2026-12-22: open item: Federal Register contents from 2026-12-16 onward rotation pending (official pages not reac",
    "lastAttempt": "2026-12-23"
   },
   "EASA Part-FCL Subpart K, AMC/GM, FEM Module 5.1 vs Dropbox copies": {
@@ -59,7 +59,7 @@
   },
   "AT": {
    "lastChecked": "2026-12-13",
-   "status": "2026-12-23: rotation pending (official pages not reached this run; held content LAST CHECKED 2026-12-13) | prior: 2026-12-13: open item: site refused automated access (austrocontrol.at robots.txt unreadable); held items unchanged, content LAST CHECKED at earlier reading | 2026-12-20: rotation pending (official pages not reached this run; held content LAST CHECKED 2026-12-13) | 2026-12-21: rotation pending (offi",
+   "status": "2026-12-23: open item: site refused automated access (austrocontrol.at robots.txt unreadable); held content LAST CHECKED 2026-12-13 | prior: 2026-12-23: rotation pending (official pages not reached this run; held content LAST CHECKED 2026-12-13) | prior: 2026-12-13: open item: site refused automated access (austrocontrol.at robots.txt unreadable); held items unchanged, content LAST CHECKED at earlier reading | 2026-12-20: rotation pendin",
    "lastAttempt": "2026-12-23"
   },
   "BE": {
@@ -164,7 +164,7 @@
   },
   "PT": {
    "lastChecked": "2026-12-11",
-   "status": "2026-12-23: rotation pending (official pages not reached this run; held content LAST CHECKED 2026-12-11) | prior: 2026-12-22: rotation pending (official pages not reached this run; held content LAST CHECKED 2026-12-11)",
+   "status": "2026-12-23: open item: site refused automated access (anac.pt page returned a client error); held content LAST CHECKED 2026-12-11 | prior: 2026-12-23: rotation pending (official pages not reached this run; held content LAST CHECKED 2026-12-11) | prior: 2026-12-22: rotation pending (official pages not reached this run; held content LAST CHECKED 2026-12-11)",
    "lastAttempt": "2026-12-23"
   },
   "RO": {
@@ -173,13 +173,13 @@
    "lastAttempt": "2026-12-20"
   },
   "SK": {
-   "lastChecked": "2026-12-11",
-   "status": "2026-12-23: rotation pending (official pages not reached this run; held content LAST CHECKED 2026-12-11) | prior: 2026-12-22: rotation pending (official pages not reached this run; held content LAST CHECKED 2026-12-11)",
+   "lastChecked": "2026-12-23",
+   "status": "2026-12-23: confirmed: NSAT forms page lists F448-B_v4 (updated 28.05.2025), F052-B_v10, F097-B_v2 - same as held | prior: 2026-12-23: rotation pending (official pages not reached this run; held content LAST CHECKED 2026-12-11) | prior: 2026-12-22: rotation pending (official pages not reached this run; held content LAST CHECKED 2026-12-11)",
    "lastAttempt": "2026-12-23"
   },
   "SI": {
-   "lastChecked": "2026-12-11",
-   "status": "2026-12-23: rotation pending (official pages not reached this run; held content LAST CHECKED 2026-12-11) | prior: 2026-12-22: rotation pending (official pages not reached this run; held content LAST CHECKED 2026-12-11)",
+   "lastChecked": "2026-12-23",
+   "status": "2026-12-23: confirmed: caa.si foreign examiners page states FCL.APL-166 at least 5 working days before the test (initial), 3 working days for PC/AoC, examiner@caa.si, EDD chapter 3.28 - same as held | prior: 2026-12-23: rotation pending (official pages not reached this run; held content LAST CHECKED 2026-12-11) | prior: 2026-12-22: rotation pending (official pages not reached this run; held content LAST CHECKED 2026-12-11)",
    "lastAttempt": "2026-12-23"
   },
   "ES": {
