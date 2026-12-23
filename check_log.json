@@ -3,37 +3,37 @@
  "core": {
   "EASA EDD": {
    "held": "2026/Q4 (01.10.2026)",
-   "lastChecked": "2026-12-22",
-   "status": "2026-12-22: LAST CHECKED 2026-12-22: fetch tool copy of download page 16659 (stored copy 2026-10-17) shows Version 2026/Q4 dated 01.10.2026, same as held; new quarter issue expected from 01.01.2027 | prior: 2026-12-21: rotation pending (EASA download page 16659 not reached this run; web search found no newer issue than 2026/Q4); LAST CHECKED 2026-12-20: Version 2026/Q4 dated 01.10.2026, same as held. New quarter issue expected from 01.01.2027",
-   "lastAttempt": "2026-12-22"
+   "lastChecked": "2026-12-23",
+   "status": "2026-12-23: LAST CHECKED 2026-12-23: fetch tool copy of download page 16659 (stored copy 2026-10-17) shows Version 2026/Q4 dated 01.10.2026, same as held; new quarter issue expected from 01.01.2027 | prior: 2026-12-22: LAST CHECKED 2026-12-22: fetch tool copy of download page 16659 (stored copy 2026-10-17) shows Version 2026/Q4 dated 01.10.2026, same as held; new quarter issue expected from 01.01.2027 | prior: 2026-12-21: rotation pending (EASA download page 16659 not reached this run; web search found no newer issue than 2026/Q4); LAST CHECKED 2026-12-20: Version 2026/Q4 dated 01.10.2026, same as he",
+   "lastAttempt": "2026-12-23"
   },
   "UK CAA Doc 24(A)": {
    "held": "Version 6 (28-Nov-2024)",
-   "lastChecked": "2026-12-22",
-   "status": "2026-12-22: confirmed - CAA publication page shows Version 6, 28 November 2024, status Current, same as held | prior: 2026-12-21: confirmed - CAA publication page (found via search) shows Version 6, 28 November 2024, status Current, same as held",
-   "lastAttempt": "2026-12-22"
+   "lastChecked": "2026-12-23",
+   "status": "2026-12-23: confirmed - CAA publication page shows Version 6, 28 November 2024, status Current, same as held | prior: 2026-12-22: confirmed - CAA publication page shows Version 6, 28 November 2024, status Current, same as held | prior: 2026-12-21: confirmed - CAA publication page (found via search) shows Version 6, 28 November 2024, status Current, same as held",
+   "lastAttempt": "2026-12-23"
   },
   "FAA ATP ACS": {
    "held": "FAA-S-ACS-11A",
-   "lastChecked": "2026-12-22",
-   "status": "2026-12-22: confirmed - FAA ACS page lists FAA-S-ACS-11A, 11/2023, effective 5/31/2024 (page copy retrieved 2026-12-21) | prior: 2026-12-21: confirmed - FAA ACS page lists FAA-S-ACS-11A, published 11/2023, effective 5/31/2024, same as held (fetch tool page copy retrieved 2026-12-20)",
-   "lastAttempt": "2026-12-22"
+   "lastChecked": "2026-12-23",
+   "status": "2026-12-23: confirmed - FAA ACS page lists FAA-S-ACS-11A, 11/2023, effective 5/31/2024; no newer ATP airplane ACS listed | prior: 2026-12-22: confirmed - FAA ACS page lists FAA-S-ACS-11A, 11/2023, effective 5/31/2024 (page copy retrieved 2026-12-21) | prior: 2026-12-21: confirmed - FAA ACS page lists FAA-S-ACS-11A, published 11/2023, effective 5/31/2024, same as held (fetch tool page copy retrieved 2026-12-20)",
+   "lastAttempt": "2026-12-23"
   },
   "14 CFR 61.43": {
    "held": "Amdt 61-157 (Nov 21 2024)",
-   "lastChecked": "2026-12-22",
-   "status": "2026-12-22: confirmed - eCFR page copy (retrieved 2026-10-25, current as of 10/22/2026) shows Amdt. 61-157, 89 FR 92484, Nov. 21, 2024, same as held; rotation pending for a newer copy | prior: 2026-12-21: LAST CHECKED 2026-12-20 (confirmed Amdt. 61-157, 89 FR 92484, Nov. 21, 2024, same as held); this run the eCFR page copy read carries retrieval date 2026-10-25 and shows the same citation; rotation pending",
-   "lastAttempt": "2026-12-22"
+   "lastChecked": "2026-12-23",
+   "status": "2026-12-23: confirmed - eCFR page copy (retrieved 2026-10-25, current as of 10/22/2026) shows Amdt. 61-157, 89 FR 92484, Nov. 21, 2024, same as held; rotation pending for a newer copy | prior: 2026-12-22: confirmed - eCFR page copy (retrieved 2026-10-25, current as of 10/22/2026) shows Amdt. 61-157, 89 FR 92484, Nov. 21, 2024, same as held; rotation pending for a newer copy | prior: 2026-12-21: LAST CHECKED 2026-12-20 (confirmed Amdt. 61-157, 89 FR 92484, Nov. 21, 2024, same as held); this run the eCFR page copy read carries retrieval date 2026-10-25 and shows the same citation; rotatio",
+   "lastAttempt": "2026-12-23"
   },
   "14 CFR 121.424/.427/.433/.440/.441": {
    "lastChecked": "2026-12-16",
-   "status": "2026-12-22: open item: Federal Register contents from 2026-12-16 onward rotation pending (official pages not reached this run); LAST CHECKED 2026-12-16",
-   "lastAttempt": "2026-12-22"
+   "status": "2026-12-23: open item: Federal Register API not reached this run; FAA recently-published rulemaking page (copy retrieved 2026-12-21) lists no December 2026 document naming Parts 61, 121 or 142; LAST CHECKED 2026-12-21 (partial) | prior: 2026-12-22: open item: Federal Register contents from 2026-12-16 onward rotation pending (official pages not reached this run); LAST CHECKED 2026-12-16",
+   "lastAttempt": "2026-12-23"
   },
   "14 CFR Part 142": {
    "lastChecked": "2026-12-16",
-   "status": "2026-12-22: open item: Federal Register contents from 2026-12-16 onward rotation pending (official pages not reached this run); LAST CHECKED 2026-12-16",
-   "lastAttempt": "2026-12-22"
+   "status": "2026-12-23: open item: Federal Register API not reached this run; FAA recently-published rulemaking page (copy retrieved 2026-12-21) lists no December 2026 document naming Parts 61, 121 or 142; LAST CHECKED 2026-12-21 (partial) | prior: 2026-12-22: open item: Federal Register contents from 2026-12-16 onward rotation pending (official pages not reached this run); LAST CHECKED 2026-12-16",
+   "lastAttempt": "2026-12-23"
   },
   "EASA Part-FCL Subpart K, AMC/GM, FEM Module 5.1 vs Dropbox copies": {
    "lastChecked": "2026-12-14",
@@ -59,13 +59,13 @@
   },
   "AT": {
    "lastChecked": "2026-12-13",
-   "status": "2026-12-13: open item: site refused automated access (austrocontrol.at robots.txt unreadable); held items unchanged, content LAST CHECKED at earlier reading | 2026-12-20: rotation pending (official pages not reached this run; held content LAST CHECKED 2026-12-13) | 2026-12-21: rotation pending (official pages not reached this run; held content LAST CHECKED 2026-12-13)",
-   "lastAttempt": "2026-12-21"
+   "status": "2026-12-23: rotation pending (official pages not reached this run; held content LAST CHECKED 2026-12-13) | prior: 2026-12-13: open item: site refused automated access (austrocontrol.at robots.txt unreadable); held items unchanged, content LAST CHECKED at earlier reading | 2026-12-20: rotation pending (official pages not reached this run; held content LAST CHECKED 2026-12-13) | 2026-12-21: rotation pending (offi",
+   "lastAttempt": "2026-12-23"
   },
   "BE": {
    "lastChecked": "2026-12-13",
-   "status": "2026-12-13: open item: site refused automated access (mobilit.belgium.be shows human-verification prompt on the Flight Examiners Difference Document link); held items unchanged | 2026-12-21: rotation pending (official pages not reached this run; held content LAST CHECKED 2026-12-13)",
-   "lastAttempt": "2026-12-21"
+   "status": "2026-12-23: rotation pending (official pages not reached this run; held content LAST CHECKED 2026-12-13) | prior: 2026-12-13: open item: site refused automated access (mobilit.belgium.be shows human-verification prompt on the Flight Examiners Difference Document link); held items unchanged | 2026-12-21: rotation pending (official pages not reached this run; held content LAST CHECKED 2026-12-13)",
+   "lastAttempt": "2026-12-23"
   },
   "BG": {
    "lastChecked": "2026-12-14",
@@ -164,8 +164,8 @@
   },
   "PT": {
    "lastChecked": "2026-12-11",
-   "status": "2026-12-22: rotation pending (official pages not reached this run; held content LAST CHECKED 2026-12-11)",
-   "lastAttempt": "2026-12-22"
+   "status": "2026-12-23: rotation pending (official pages not reached this run; held content LAST CHECKED 2026-12-11) | prior: 2026-12-22: rotation pending (official pages not reached this run; held content LAST CHECKED 2026-12-11)",
+   "lastAttempt": "2026-12-23"
   },
   "RO": {
    "lastChecked": "2026-12-20",
@@ -174,13 +174,13 @@
   },
   "SK": {
    "lastChecked": "2026-12-11",
-   "status": "2026-12-22: rotation pending (official pages not reached this run; held content LAST CHECKED 2026-12-11)",
-   "lastAttempt": "2026-12-22"
+   "status": "2026-12-23: rotation pending (official pages not reached this run; held content LAST CHECKED 2026-12-11) | prior: 2026-12-22: rotation pending (official pages not reached this run; held content LAST CHECKED 2026-12-11)",
+   "lastAttempt": "2026-12-23"
   },
   "SI": {
    "lastChecked": "2026-12-11",
-   "status": "2026-12-22: rotation pending (official pages not reached this run; held content LAST CHECKED 2026-12-11)",
-   "lastAttempt": "2026-12-22"
+   "status": "2026-12-23: rotation pending (official pages not reached this run; held content LAST CHECKED 2026-12-11) | prior: 2026-12-22: rotation pending (official pages not reached this run; held content LAST CHECKED 2026-12-11)",
+   "lastAttempt": "2026-12-23"
   },
   "ES": {
    "lastChecked": "2026-12-14",
@@ -193,9 +193,9 @@
    "lastAttempt": "2026-12-18"
   },
   "CH": {
-   "lastChecked": "2026-12-12",
-   "status": "2026-12-22: rotation pending (official pages not reached this run; held content LAST CHECKED 2026-12-12)",
-   "lastAttempt": "2026-12-22"
+   "lastChecked": "2026-12-23",
+   "status": "2026-12-23: confirmed in part: FOCA forms page (copy retrieved 2026-11-30) lists 60.530 (10 July 2025) and 60.526 (8 January 2024); examiners page (copy retrieved 2026-12-10) lists Examination Guide Aeroplane Version 3.7 (1 September 2026), same as held. Open item: notice periods LAST CHECKED at earlier reading (2026-12-12) | prior: 2026-12-22: rotation pending (official pages not reached this run; held content LAST CHECKED 2026-12-12)",
+   "lastAttempt": "2026-12-23"
   },
   "UK": {
    "held": "CAA web page 'Test notification requirements' (online form SRG2126 v1, 09-Oct-2023); Doc 24(A) v6 email; IN-2016/003",
